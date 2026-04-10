@@ -661,3 +661,3313 @@ Solving report
                     0 (strong br.)
                     503 (separation)
                     1408 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       607      43       244   0.47%   0               inf                  inf     2959    139   2896     26448     5.0s
+      1125      71       478   0.79%   0               inf                  inf     3529    138   5470     56993    11.1s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288    11.4s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372    11.4s
+      2827      64       701   1.86%   0               inf                  inf     4683     56   8281     89452    16.4s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    17.2s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    17.2s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.1s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.6s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.6s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.60
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     2.2s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     2.2s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            2.20
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_49402 has 226 rows; 194 cols; 756 nonzeros; 156 integer variables (156 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 4e+01]
+  RHS     [1e+00, 4e+01]
+Presolving model
+226 rows, 194 cols, 756 nonzeros  0s
+226 rows, 194 cols, 756 nonzeros  0s
+Presolve reductions: rows 226(-0); columns 194(-0); nonzeros 756(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   226 rows
+   194 cols (156 binary, 0 integer, 0 implied int., 38 continuous, 0 domain fixed)
+   756 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       117     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_51433 has 154 rows; 134 cols; 516 nonzeros; 108 integer variables (108 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+154 rows, 134 cols, 516 nonzeros  0s
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 154(-0); columns 134(-0); nonzeros 516(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   154 rows
+   134 cols (108 binary, 0 integer, 0 implied int., 26 continuous, 0 domain fixed)
+   516 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+ L       0       0         0 100.00%   0               0                  0.00%     1282     55     15       247     0.2s
+         1       0         1 100.00%   0               0                  0.00%     1282     55     15       252     0.2s
+
+Solving report
+  Model             polyhedral_graph_51433
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.15
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0
+  LP iterations     252
+                    0 (strong br.)
+                    175 (separation)
+                    5 (heuristics)
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      2388       0         0   0.00%   0               inf                  inf       78      0      0     25556     3.9s
+      2388       0         0   0.00%   0               inf                  inf       78      9      4     25580     3.9s
+      4948     122      1136  29.44%   0               inf                  inf     3444     44   9244     51934     8.9s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      5305       0         0   0.00%   0               inf                  inf       43      0      0     55240     9.4s
+      5305       0         0   0.00%   0               inf                  inf       43      5      3     55255     9.5s
+      8014     102      1222  14.75%   0               inf                  inf     3226     90   9847     81654    14.5s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     11199       0         0   0.00%   0               inf                  inf       50      0      0    110157    17.9s
+     11199       0         0   0.00%   0               inf                  inf       50      8      4    110167    17.9s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52162 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       272     0.1s
+ L       0       0         0 100.00%   0               0                  0.00%     1382    188     71      1057     0.6s
+         1       0         1 100.00%   0               0                  0.00%     1382    188     71      1704     0.6s
+
+Solving report
+  Model             polyhedral_graph_52162
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.60
+  Max sub-MIP depth 5
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1704
+                    0 (strong br.)
+                    785 (separation)
+                    647 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52164 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       283     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+        29       0         1   0.00%   0               inf                  inf     1252     80    211     13189     5.2s
+ L     321       0       107 100.00%   0               0                  0.00%     1786    160   1006     17567     7.8s
+       321       0       107 100.00%   0               0                  0.00%     1786    160   1006     19533     7.8s
+
+Solving report
+  Model             polyhedral_graph_52164
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            7.79
+  Max sub-MIP depth 5
+  Nodes             321
+  Repair LPs        0
+  LP iterations     19533
+                    0 (strong br.)
+                    1178 (separation)
+                    13339 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52377 has 788 rows; 699 cols; 2964 nonzeros; 600 integer variables (600 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+788 rows, 699 cols, 2964 nonzeros  0s
+788 rows, 699 cols, 2964 nonzeros  0s
+Presolve reductions: rows 788(-0); columns 699(-0); nonzeros 2964(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   788 rows
+   699 cols (600 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   2964 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       318     0.1s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       208      88        54   0.05%   0               inf                  inf     2097    125    542     16784     5.9s
+ L     523       0       160 100.00%   0               0                  0.00%     2679    118   1668     25921     9.1s
+       523       0       160 100.00%   0               0                  0.00%     2679    118   1668     27082     9.1s
+
+Solving report
+  Model             polyhedral_graph_52377
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    2.22044604925e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            9.10
+  Max sub-MIP depth 4
+  Nodes             523
+  Repair LPs        0
+  LP iterations     27082
+                    0 (strong br.)
+                    1569 (separation)
+                    17166 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_981 has 134 rows; 111 cols; 402 nonzeros; 84 integer variables (84 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+134 rows, 111 cols, 402 nonzeros  0s
+134 rows, 111 cols, 402 nonzeros  0s
+Presolve reductions: rows 134(-0); columns 111(-0); nonzeros 402(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   134 rows
+   111 cols (84 binary, 0 integer, 0 implied int., 27 continuous, 0 domain fixed)
+   402 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+       923       0       431 100.00%   inf             inf                  inf     2585     71   4143     11655     1.3s
+
+Solving report
+  Model             polyhedral_graph_981
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            1.26
+  Max sub-MIP depth 2
+  Nodes             923
+  Repair LPs        0
+  LP iterations     11655
+                    0 (strong br.)
+                    503 (separation)
+                    1408 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.5s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288     9.5s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372     9.5s
+      2743      64       664   1.75%   0               inf                  inf     4528    152   7741     87593    14.5s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    15.9s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    15.9s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.4s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.4s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.39
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     1.7s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     1.7s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            1.74
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_49402 has 226 rows; 194 cols; 756 nonzeros; 156 integer variables (156 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 4e+01]
+  RHS     [1e+00, 4e+01]
+Presolving model
+226 rows, 194 cols, 756 nonzeros  0s
+226 rows, 194 cols, 756 nonzeros  0s
+Presolve reductions: rows 226(-0); columns 194(-0); nonzeros 756(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   226 rows
+   194 cols (156 binary, 0 integer, 0 implied int., 38 continuous, 0 domain fixed)
+   756 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       117     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_51433 has 154 rows; 134 cols; 516 nonzeros; 108 integer variables (108 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+154 rows, 134 cols, 516 nonzeros  0s
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 154(-0); columns 134(-0); nonzeros 516(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   154 rows
+   134 cols (108 binary, 0 integer, 0 implied int., 26 continuous, 0 domain fixed)
+   516 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+ L       0       0         0 100.00%   0               0                  0.00%     1282     55     15       247     0.2s
+         1       0         1 100.00%   0               0                  0.00%     1282     55     15       252     0.2s
+
+Solving report
+  Model             polyhedral_graph_51433
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.17
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0
+  LP iterations     252
+                    0 (strong br.)
+                    175 (separation)
+                    5 (heuristics)
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      2388       0         0   0.00%   0               inf                  inf       78      0      0     25556     3.5s
+      2388       0         0   0.00%   0               inf                  inf       78      9      4     25580     3.5s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      5305       0         0   0.00%   0               inf                  inf       43      0      0     55240     8.0s
+      5305       0         0   0.00%   0               inf                  inf       43      5      3     55255     8.0s
+      9242     145      1750  15.32%   0               inf                  inf     3568    108   9967     92740    13.0s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     11199       0         0   0.00%   0               inf                  inf       50      0      0    110157    15.2s
+     11199       0         0   0.00%   0               inf                  inf       50      8      4    110167    15.2s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52162 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       272     0.1s
+ L       0       0         0 100.00%   0               0                  0.00%     1382    188     71      1057     0.6s
+         1       0         1 100.00%   0               0                  0.00%     1382    188     71      1704     0.6s
+
+Solving report
+  Model             polyhedral_graph_52162
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.62
+  Max sub-MIP depth 5
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1704
+                    0 (strong br.)
+                    785 (separation)
+                    647 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.6s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288     9.5s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372     9.5s
+      2783      64       681   1.83%   0               inf                  inf     4542    152   7922     88426    14.5s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    15.5s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    15.5s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.4s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.4s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.40
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     1.9s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     1.9s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            1.91
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.4s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288     9.6s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372     9.6s
+      2795      64       685   1.84%   0               inf                  inf     4544    152   7962     88611    14.6s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    15.6s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    15.6s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.5s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.5s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.46
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     1.8s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     1.8s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            1.85
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.8s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288    10.2s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372    10.2s
+      2563      49       589   1.45%   0               inf                  inf     4297     74   6704     84438    15.2s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    17.0s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    17.0s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.6s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.6s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.62
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     1.9s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     1.9s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            1.86
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_49402 has 226 rows; 194 cols; 756 nonzeros; 156 integer variables (156 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 4e+01]
+  RHS     [1e+00, 4e+01]
+Presolving model
+226 rows, 194 cols, 756 nonzeros  0s
+226 rows, 194 cols, 756 nonzeros  0s
+Presolve reductions: rows 226(-0); columns 194(-0); nonzeros 756(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   226 rows
+   194 cols (156 binary, 0 integer, 0 implied int., 38 continuous, 0 domain fixed)
+   756 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       117     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_51433 has 154 rows; 134 cols; 516 nonzeros; 108 integer variables (108 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+154 rows, 134 cols, 516 nonzeros  0s
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 154(-0); columns 134(-0); nonzeros 516(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   154 rows
+   134 cols (108 binary, 0 integer, 0 implied int., 26 continuous, 0 domain fixed)
+   516 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+ L       0       0         0 100.00%   0               0                  0.00%     1282     55     15       247     0.2s
+         1       0         1 100.00%   0               0                  0.00%     1282     55     15       252     0.2s
+
+Solving report
+  Model             polyhedral_graph_51433
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.17
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0
+  LP iterations     252
+                    0 (strong br.)
+                    175 (separation)
+                    5 (heuristics)
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      2388       0         0   0.00%   0               inf                  inf       78      0      0     25556     3.7s
+      2388       0         0   0.00%   0               inf                  inf       78      9      4     25580     3.7s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      5305       0         0   0.00%   0               inf                  inf       43      0      0     55240     8.0s
+      5305       0         0   0.00%   0               inf                  inf       43      5      3     55255     8.0s
+      9431     155      1828  15.56%   0               inf                  inf     3567     59   9618     94434    13.0s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     11199       0         0   0.00%   0               inf                  inf       50      0      0    110157    14.9s
+     11199       0         0   0.00%   0               inf                  inf       50      8      4    110167    14.9s
+     14405     128      1405  10.97%   0               inf                  inf     3517     53   9860    145147    19.9s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52162 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       272     0.1s
+ L       0       0         0 100.00%   0               0                  0.00%     1382    188     71      1057     0.6s
+         1       0         1 100.00%   0               0                  0.00%     1382    188     71      1704     0.6s
+
+Solving report
+  Model             polyhedral_graph_52162
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.63
+  Max sub-MIP depth 5
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1704
+                    0 (strong br.)
+                    785 (separation)
+                    647 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52164 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       283     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+       282      51        89   0.00%   0               inf                  inf     1810    153    808     16822     5.1s
+ L     321       0       107 100.00%   0               0                  0.00%     1786    160   1006     17567     5.7s
+       321       0       107 100.00%   0               0                  0.00%     1786    160   1006     19533     5.7s
+
+Solving report
+  Model             polyhedral_graph_52164
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            5.70
+  Max sub-MIP depth 5
+  Nodes             321
+  Repair LPs        0
+  LP iterations     19533
+                    0 (strong br.)
+                    1178 (separation)
+                    13339 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52377 has 788 rows; 699 cols; 2964 nonzeros; 600 integer variables (600 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+788 rows, 699 cols, 2964 nonzeros  0s
+788 rows, 699 cols, 2964 nonzeros  0s
+Presolve reductions: rows 788(-0); columns 699(-0); nonzeros 2964(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   788 rows
+   699 cols (600 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   2964 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       318     0.1s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       255      82        65   0.10%   0               inf                  inf     2459    182    646     17932     5.1s
+ L     523       0       160 100.00%   0               0                  0.00%     2679    118   1668     25921     7.8s
+       523       0       160 100.00%   0               0                  0.00%     2679    118   1668     27082     7.8s
+
+Solving report
+  Model             polyhedral_graph_52377
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    2.22044604925e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            7.82
+  Max sub-MIP depth 4
+  Nodes             523
+  Repair LPs        0
+  LP iterations     27082
+                    0 (strong br.)
+                    1569 (separation)
+                    17166 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_981 has 134 rows; 111 cols; 402 nonzeros; 84 integer variables (84 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+134 rows, 111 cols, 402 nonzeros  0s
+134 rows, 111 cols, 402 nonzeros  0s
+Presolve reductions: rows 134(-0); columns 111(-0); nonzeros 402(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   134 rows
+   111 cols (84 binary, 0 integer, 0 implied int., 27 continuous, 0 domain fixed)
+   402 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+       923       0       431 100.00%   inf             inf                  inf     2585     71   4143     11655     1.1s
+
+Solving report
+  Model             polyhedral_graph_981
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            1.11
+  Max sub-MIP depth 2
+  Nodes             923
+  Repair LPs        0
+  LP iterations     11655
+                    0 (strong br.)
+                    503 (separation)
+                    1408 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.6s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288    10.0s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372    10.0s
+      2712      64       652   1.71%   0               inf                  inf     4519    152   7635     86771    15.0s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    16.4s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    16.4s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.4s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.4s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.37
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+MIP polyhedral_graph_49402 has 226 rows; 194 cols; 756 nonzeros; 156 integer variables (156 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 4e+01]
+  RHS     [1e+00, 4e+01]
+Presolving model
+226 rows, 194 cols, 756 nonzeros  0s
+226 rows, 194 cols, 756 nonzeros  0s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Presolve reductions: rows 226(-0); columns 194(-0); nonzeros 756(-0) - Not reduced
+Set option log_file to "HiGHS.log"
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   226 rows
+   194 cols (156 binary, 0 integer, 0 implied int., 38 continuous, 0 domain fixed)
+   756 nonzeros
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+364 rows, 295 cols, 1092 nonzeros  0s
+MIP polyhedral_graph_51433 has 154 rows; 134 cols; 516 nonzeros; 108 integer variables (108 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+Presolving model
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 154(-0); columns 134(-0); nonzeros 516(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   154 rows
+   134 cols (108 binary, 0 integer, 0 implied int., 26 continuous, 0 domain fixed)
+   516 nonzeros
+         0       0         0   0.00%   0               inf                  inf        0      0      0       117     0.0s
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+ L       0       0         0 100.00%   0               0                  0.00%     1282     55     15       247     0.1s
+         1       0         1 100.00%   0               0                  0.00%     1282     55     15       252     0.1s
+
+Solving report
+  Model             polyhedral_graph_51433
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.14
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0
+  LP iterations     252
+                    0 (strong br.)
+                    175 (separation)
+                    5 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52162 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       272     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     1382    188     71      1057     0.6s
+         1       0         1 100.00%   0               0                  0.00%     1382    188     71      1704     0.6s
+
+Solving report
+  Model             polyhedral_graph_52162
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.61
+  Max sub-MIP depth 5
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1704
+                    0 (strong br.)
+                    785 (separation)
+                    647 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52164 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       283     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.4s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.4s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.36
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52377 has 788 rows; 699 cols; 2964 nonzeros; 600 integer variables (600 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+788 rows, 699 cols, 2964 nonzeros  0s
+788 rows, 699 cols, 2964 nonzeros  0s
+Presolve reductions: rows 788(-0); columns 699(-0); nonzeros 2964(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   788 rows
+   699 cols (600 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   2964 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       318     0.1s
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     1.7s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     1.7s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            1.71
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      2388       0         0   0.00%   0               inf                  inf       78      0      0     25556     3.6s
+      2388       0         0   0.00%   0               inf                  inf       78      9      4     25580     3.6s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.1s
+ L     321       0       107 100.00%   0               0                  0.00%     1786    160   1006     17567     4.8s
+       321       0       107 100.00%   0               0                  0.00%     1786    160   1006     19533     4.8s
+
+Solving report
+  Model             polyhedral_graph_52164
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            4.83
+  Max sub-MIP depth 5
+  Nodes             321
+  Repair LPs        0
+  LP iterations     19533
+                    0 (strong br.)
+                    1178 (separation)
+                    13339 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_981 has 134 rows; 111 cols; 402 nonzeros; 84 integer variables (84 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+134 rows, 111 cols, 402 nonzeros  0s
+134 rows, 111 cols, 402 nonzeros  0s
+Presolve reductions: rows 134(-0); columns 111(-0); nonzeros 402(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   134 rows
+   111 cols (84 binary, 0 integer, 0 implied int., 27 continuous, 0 domain fixed)
+   402 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+       227      81        63   0.10%   0               inf                  inf     2457    182    634     17452     5.1s
+       923       0       431 100.00%   inf             inf                  inf     2585     71   4143     11655     1.1s
+
+Solving report
+  Model             polyhedral_graph_981
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            1.13
+  Max sub-MIP depth 2
+  Nodes             923
+  Repair LPs        0
+  LP iterations     11655
+                    0 (strong br.)
+                    503 (separation)
+                    1408 (heuristics)
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      5305       0         0   0.00%   0               inf                  inf       43      0      0     55240     7.9s
+      5305       0         0   0.00%   0               inf                  inf       43      5      3     55255     7.9s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288     8.6s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372     8.6s
+ L     523       0       160 100.00%   0               0                  0.00%     2679    118   1668     25921     7.5s
+       523       0       160 100.00%   0               0                  0.00%     2679    118   1668     27082     7.5s
+
+Solving report
+  Model             polyhedral_graph_52377
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    2.22044604925e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            7.55
+  Max sub-MIP depth 4
+  Nodes             523
+  Repair LPs        0
+  LP iterations     27082
+                    0 (strong br.)
+                    1569 (separation)
+                    17166 (heuristics)
+      9647     155      1927  15.60%   0               inf                  inf     3931     32   9813     96306    12.9s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    13.6s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    13.6s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     11199       0         0   0.00%   0               inf                  inf       50      0      0    110157    13.8s
+     11199       0         0   0.00%   0               inf                  inf       50      8      4    110167    13.8s
+      5065      96       801   4.26%   0               inf                  inf     4141     89   9586    133899    18.6s
+     16804     186      2494  12.58%   0               inf                  inf     3448     63   9673    168233    18.8s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_1158 has 52 rows; 46 cols; 162 nonzeros; 36 integer variables (36 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+01]
+  RHS     [1e+00, 1e+01]
+Presolving model
+52 rows, 46 cols, 162 nonzeros  0s
+52 rows, 46 cols, 162 nonzeros  0s
+Presolve reductions: rows 52(-0); columns 46(-0); nonzeros 162(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   52 rows
+   46 cols (36 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   162 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         1       0         1 100.00%   inf             inf                  inf        0      0      0        21     0.0s
+
+Solving report
+  Model             polyhedral_graph_1158
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     21
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_34596 has 364 rows; 295 cols; 1092 nonzeros; 222 integer variables (222 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 7e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 7e+01]
+  RHS     [1e+00, 7e+01]
+Presolving model
+364 rows, 295 cols, 1092 nonzeros  0s
+364 rows, 295 cols, 1092 nonzeros  0s
+Presolve reductions: rows 364(-0); columns 295(-0); nonzeros 1092(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   364 rows
+   295 cols (222 binary, 0 integer, 0 implied int., 73 continuous, 0 domain fixed)
+   1092 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       202     0.0s
+       622      53       254   0.47%   0               inf                  inf     3123     55   2984     32855     5.6s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      1220       0         0   0.00%   0               inf                  inf      136      0      0     58288     9.6s
+      1220       0         0   0.00%   0               inf                  inf      136     27      9     58372     9.6s
+      2743      64       664   1.75%   0               inf                  inf     4528    152   7741     87593    14.6s
+
+Restarting search from the root node
+Model after restart has 364 rows, 295 cols (222 bin., 0 int., 0 impl., 73 cont., 0 dom.fix.), and 1092 nonzeros
+
+      3197       0         0   0.00%   0               inf                  inf       95      0      0     95402    15.8s
+      3197       0         0   0.00%   0               inf                  inf       95     21     11     95474    15.8s
+      4435      58       542   2.31%   0               inf                  inf     3211     52   7563    122455    20.8s
+      6875     142      1585   7.77%   0               inf                  inf     4080     69   9751    164761    25.8s
+     10636     226      3191  15.00%   0               inf                  inf     5246     90   9895    228652    30.8s
+     13613     261      4460  20.65%   0               inf                  inf     5499    144   9950    279750    35.8s
+     16013     297      5474  22.68%   0               inf                  inf     5246     77   9817    322403    40.8s
+     18611     349      6553  25.31%   0               inf                  inf     5396    118   9892    367227    45.8s
+     20864     380      7518  26.22%   0               inf                  inf     6336    141   9935    405028    50.8s
+     23099     403      8467  28.64%   0               inf                  inf     5060    133   9914    442907    55.8s
+     25335     437      9418  30.18%   0               inf                  inf     5132    166   9872    482791    60.8s
+     27929     460     10526  33.75%   0               inf                  inf     4826     51   9941    528171    65.8s
+     30466     504     11617  34.18%   0               inf                  inf     5198     70   9967    568721    70.8s
+     33061     546     12732  35.67%   0               inf                  inf     4902    121   9544    612418    75.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     35536     564     13804  38.39%   0               inf                  inf     5637     86   9970    656019    80.8s
+     37992     591     14897  39.63%   0               inf                  inf     5019    107   9925    698247    85.8s
+     40220     598     15880  40.61%   0               inf                  inf     5526    172   9881    738572    90.8s
+     42467     636     16864  44.05%   0               inf                  inf     5372     99   9664    778297    95.8s
+     45049     672     17969  44.34%   0               inf                  inf     5957     47   9900    822151   100.8s
+     47295     700     18931  44.78%   0               inf                  inf     4993     63   9807    862291   106.0s
+     49035     715     19708  45.05%   0               inf                  inf     4662     62   9862    895135   111.0s
+     51132     723     20632  45.84%   0               inf                  inf     4965    146   9925    933368   116.0s
+     53128     737     21496  46.39%   0               inf                  inf     5103    128  10003    973560   121.0s
+     55401     746     22504  46.95%   0               inf                  inf     5835     96   9870     1013k   126.0s
+     57343     741     23349  47.87%   0               inf                  inf     6004    160   9949     1055k   131.0s
+     58656     722     23931  48.54%   0               inf                  inf     5500    138   9768     1090k   136.0s
+     60936     720     24902  50.72%   0               inf                  inf     5599    160   9926     1134k   141.0s
+     63055     712     25850  51.75%   0               inf                  inf     6220     51   9961     1174k   146.0s
+     65322     712     26849  53.62%   0               inf                  inf     4752     89   9933     1215k   151.0s
+     67315     724     27710  55.65%   0               inf                  inf     4733    164   9735     1258k   156.1s
+     69572     714     28704  56.69%   0               inf                  inf     5640    140   9912     1298k   161.1s
+     71429     700     29523  57.83%   0               inf                  inf     5323    141   9880     1338k   166.1s
+     73476     694     30429  58.79%   0               inf                  inf     5534     96   9566     1378k   171.1s
+     75460     675     31313  60.51%   0               inf                  inf     5160     99   9998     1414k   176.1s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     77258     672     32113  61.57%   0               inf                  inf     5033     67   9808     1446k   181.1s
+     79145     703     32939  62.30%   0               inf                  inf     4851    104   9944     1483k   186.1s
+     81337     711     33897  63.00%   0               inf                  inf     6428    164   9759     1524k   191.1s
+     83127     703     34677  63.71%   0               inf                  inf     6054     84   9992     1561k   196.1s
+     84993     704     35507  65.44%   0               inf                  inf     4966    126   9686     1594k   201.1s
+     86784     701     36306  66.13%   0               inf                  inf     5338    110   9961     1631k   206.1s
+     88985     698     37275  66.40%   0               inf                  inf     5787    176   9850     1675k   211.1s
+     91150     701     38230  67.02%   0               inf                  inf     5387    103   9965     1723k   216.9s
+     93532     721     39285  67.63%   0               inf                  inf     4629     61   9873     1765k   221.9s
+     95659     709     40220  68.69%   0               inf                  inf     6174    170   9911     1809k   226.9s
+     97092     696     40862  69.62%   0               inf                  inf     5433     61   9855     1845k   231.9s
+     99189     685     41809  70.58%   0               inf                  inf     5324     56   9773     1883k   236.9s
+    101403     670     42798  74.44%   0               inf                  inf     5528    104   9688     1922k   242.0s
+    103065     653     43537  75.01%   0               inf                  inf     6758    313   9724     1957k   247.0s
+    104943     636     44376  75.94%   0               inf                  inf     5621    283   9757     1996k   252.0s
+    106041     629     44879  76.84%   0               inf                  inf     6531    248   9702     2031k   257.0s
+    107830     610     45681  77.30%   0               inf                  inf     5737    144   9770     2069k   262.0s
+    109903     604     46639  77.89%   0               inf                  inf     5215    116   9903     2108k   267.0s
+    112055     598     47605  79.73%   0               inf                  inf     4989    187   9925     2147k   272.0s
+    114002     592     48478  81.71%   0               inf                  inf     5469     94   9912     2186k   277.0s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    115995     564     49384  82.18%   0               inf                  inf     5242    143   9832     2224k   282.0s
+    117758     528     50178  84.48%   0               inf                  inf     6196    180   9872     2262k   287.0s
+    119492     500     50949  85.48%   0               inf                  inf     5596    249   9984     2301k   292.0s
+    121223     476     51730  86.14%   0               inf                  inf     5540    211   9846     2338k   297.0s
+    123269     453     52652  87.12%   0               inf                  inf     5704    249   9968     2377k   302.0s
+    125081     425     53499  88.46%   0               inf                  inf     5861    200   9795     2416k   307.0s
+    127117     421     54438  89.20%   0               inf                  inf     5560    253   9995     2453k   312.0s
+    128762     393     55181  89.72%   0               inf                  inf     5448    232   9882     2489k   317.0s
+    130573     383     55991  90.07%   0               inf                  inf     5283    101   9991     2526k   322.0s
+    132364     345     56799  91.58%   0               inf                  inf     5728    173   9774     2564k   327.0s
+    134298     324     57676  92.73%   0               inf                  inf     5042    246   9952     2603k   332.0s
+    136082     304     58481  93.44%   0               inf                  inf     4791    189   9608     2641k   337.0s
+    137938     263     59339  94.46%   0               inf                  inf     5105    104   9803     2681k   342.0s
+    139819     228     60201  95.03%   0               inf                  inf     5730    127   9738     2719k   347.0s
+    141671     219     61046  95.33%   0               inf                  inf     5346    254   9716     2755k   352.1s
+    143619     204     61932  95.90%   0               inf                  inf     5838    122   9778     2793k   357.1s
+    145559     176     62810  96.31%   0               inf                  inf     6030    195   9759     2833k   362.1s
+    147597     152     63753  96.89%   0               inf                  inf     5413    265   9998     2881k   368.8s
+    149398     116     64585  97.54%   0               inf                  inf     6036    208   9931     2915k   373.8s
+    151102      76     65365  98.24%   0               inf                  inf     5470    120   9945     2950k   378.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    153170      63     66324  98.55%   0               inf                  inf     4773    229   9911     2985k   383.8s
+    155005       4     67189  99.94%   0               inf                  inf     5447    231   9992     3022k   388.8s
+    155024       0     67200 100.00%   inf             inf                  inf     5286    238   9783     3023k   389.0s
+
+Solving report
+  Model             polyhedral_graph_34596
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            389.00
+  Max sub-MIP depth 4
+  Nodes             155024
+  Repair LPs        0
+  LP iterations     3023201
+                    0 (strong br.)
+                    138130 (separation)
+                    159237 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37439 has 474 rows; 383 cols; 1422 nonzeros; 288 integer variables (288 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+474 rows, 383 cols, 1422 nonzeros  0s
+474 rows, 383 cols, 1422 nonzeros  0s
+Presolve reductions: rows 474(-0); columns 383(-0); nonzeros 1422(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   474 rows
+   383 cols (288 binary, 0 integer, 0 implied int., 95 continuous, 0 domain fixed)
+   1422 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       261     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+ L       0       0         0 100.00%   0               0                  0.00%     2063     78     12      4406     1.4s
+         0       0         0 100.00%   0               0                  0.00%     2063     78     12      5666     1.4s
+
+Solving report
+  Model             polyhedral_graph_37439
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.40
+  Max sub-MIP depth 4
+  Nodes             0
+  Repair LPs        0
+  LP iterations     5666
+                    0 (strong br.)
+                    965 (separation)
+                    4440 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_37501 has 484 rows; 391 cols; 1452 nonzeros; 294 integer variables (294 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+484 rows, 391 cols, 1452 nonzeros  0s
+484 rows, 391 cols, 1452 nonzeros  0s
+Presolve reductions: rows 484(-0); columns 391(-0); nonzeros 1452(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   484 rows
+   391 cols (294 binary, 0 integer, 0 implied int., 97 continuous, 0 domain fixed)
+   1452 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       264     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ T     100       0        33 100.00%   0               0                  0.00%     1372     80    276      9896     2.1s
+       101       0        34 100.00%   0               0                  0.00%     1372     80    276     10032     2.1s
+
+Solving report
+  Model             polyhedral_graph_37501
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            2.09
+  Max sub-MIP depth 4
+  Nodes             101
+  Repair LPs        0
+  LP iterations     10032
+                    0 (strong br.)
+                    726 (separation)
+                    7437 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_49402 has 226 rows; 194 cols; 756 nonzeros; 156 integer variables (156 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 4e+01]
+  RHS     [1e+00, 4e+01]
+Presolving model
+226 rows, 194 cols, 756 nonzeros  0s
+226 rows, 194 cols, 756 nonzeros  0s
+Presolve reductions: rows 226(-0); columns 194(-0); nonzeros 756(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   226 rows
+   194 cols (156 binary, 0 integer, 0 implied int., 38 continuous, 0 domain fixed)
+   756 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       117     0.0s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      2388       0         0   0.00%   0               inf                  inf       78      0      0     25556     3.8s
+      2388       0         0   0.00%   0               inf                  inf       78      9      4     25580     3.8s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+      5305       0         0   0.00%   0               inf                  inf       43      0      0     55240     7.7s
+      5305       0         0   0.00%   0               inf                  inf       43      5      3     55255     7.7s
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_51433 has 154 rows; 134 cols; 516 nonzeros; 108 integer variables (108 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+154 rows, 134 cols, 516 nonzeros  0s
+154 rows, 134 cols, 516 nonzeros  0s
+Presolve reductions: rows 154(-0); columns 134(-0); nonzeros 516(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   154 rows
+   134 cols (108 binary, 0 integer, 0 implied int., 26 continuous, 0 domain fixed)
+   516 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+ L       0       0         0 100.00%   0               0                  0.00%     1282     55     15       247     0.2s
+         1       0         1 100.00%   0               0                  0.00%     1282     55     15       252     0.2s
+
+Solving report
+  Model             polyhedral_graph_51433
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.18
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0
+  LP iterations     252
+                    0 (strong br.)
+                    175 (separation)
+                    5 (heuristics)
+      9158     144      1713  15.32%   0               inf                  inf     3543    108   9709     92254    12.7s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     11199       0         0   0.00%   0               inf                  inf       50      0      0    110157    14.7s
+     11199       0         0   0.00%   0               inf                  inf       50      8      4    110167    14.7s
+     14819     133      1594  11.11%   0               inf                  inf     3568     85   9594    149107    19.7s
+     19802     255      3852  16.33%   0               inf                  inf     4189     45  10007    197433    24.7s
+     23648     385      5512  17.19%   0               inf                  inf     3730     70   9916    237482    29.7s
+
+Restarting search from the root node
+Model after restart has 225 rows, 193 cols (155 bin., 0 int., 0 impl., 38 cont., 0 dom.fix.), and 751 nonzeros
+
+     26504       0         0   0.00%   0               inf                  inf       84      0      0    265353    32.8s
+     26504       0         0   0.00%   0               inf                  inf       84     16      4    265386    32.8s
+     30096     166      1592  16.15%   0               inf                  inf     3750    109   9551    300908    37.8s
+     34865     336      3766  22.06%   0               inf                  inf     4024     96   9712    348650    42.8s
+     39408     449      5792  27.94%   0               inf                  inf     4415     57   9568    393958    47.8s
+     43844     538      7798  30.97%   0               inf                  inf     3384    128   9999    441717    52.8s
+     48403     622      9881  33.06%   0               inf                  inf     4023    150   9937    488768    57.8s
+     52864     739     11898  34.37%   0               inf                  inf     3759     59   9923    534926    62.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     57022     829     13767  35.41%   0               inf                  inf     3937     96   9854    579506    67.8s
+     59453     861     14873  35.84%   0               inf                  inf     3817     61   9707    615477    72.8s
+     63861     919     16892  37.27%   0               inf                  inf     3821     90   9904    659303    77.8s
+     68159     997     18841  37.75%   0               inf                  inf     4112     95   9889    704091    82.8s
+     72721    1066     20894  38.62%   0               inf                  inf     4393     68   9785    750265    87.8s
+     76748    1137     22691  39.47%   0               inf                  inf     4003    103   9774    794691    92.8s
+     79878    1198     24118  39.66%   0               inf                  inf     4087    114   9961    840111    98.9s
+     84174    1240     26091  39.99%   0               inf                  inf     3825    110   9922    886572   103.9s
+     88372    1298     28030  41.42%   0               inf                  inf     4014     79   9992    931611   108.9s
+     92654    1400     29991  44.00%   0               inf                  inf     3925     85   9858    974754   113.9s
+     96868    1461     31925  45.46%   0               inf                  inf     3763     58   9754     1018k   118.9s
+    100592    1501     33609  47.23%   0               inf                  inf     4125    123   9882     1058k   123.9s
+    103797    1530     35076  47.58%   0               inf                  inf     4199     82   9992     1095k   129.0s
+    107944    1569     36972  47.93%   0               inf                  inf     3428     77   9941     1140k   134.3s
+    112149    1608     38894  48.32%   0               inf                  inf     4021    118   9979     1185k   139.3s
+    116187    1645     40740  48.98%   0               inf                  inf     3729     89   9863     1228k   144.3s
+    119465    1676     42256  49.30%   0               inf                  inf     3975     57   9916     1268k   149.3s
+    123612    1715     44172  50.54%   0               inf                  inf     4158    121   9848     1311k   154.3s
+    127625    1748     45998  50.86%   0               inf                  inf     4066    187   9769     1355k   159.6s
+    131395    1801     47735  51.59%   0               inf                  inf     3721     83   9952     1399k   165.2s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    135039    1836     49442  53.65%   0               inf                  inf     3751    130   9831     1438k   170.2s
+    139294    1866     51437  55.13%   0               inf                  inf     3697    124   9941     1482k   175.2s
+    142918    1843     53110  55.64%   0               inf                  inf     4444    137   9982     1524k   180.2s
+    147141    1882     55065  55.96%   0               inf                  inf     3536     73   9921     1569k   185.2s
+    150768    1924     56698  56.50%   0               inf                  inf     3830     76   9921     1609k   190.2s
+    154247    1936     58276  57.45%   0               inf                  inf     3963    155   9771     1649k   195.2s
+    158302    1958     60155  58.65%   0               inf                  inf     3954    129   9907     1692k   200.2s
+    162096    1975     61882  58.82%   0               inf                  inf     4067     64   9888     1734k   205.2s
+    165741    1985     63544  59.30%   0               inf                  inf     4151     44   9750     1780k   211.4s
+    169830    1992     65412  59.69%   0               inf                  inf     4294    110   9705     1825k   216.4s
+    173624    2009     67131  59.87%   0               inf                  inf     4282    113   9997     1870k   221.4s
+    177390    2033     68857  60.51%   0               inf                  inf     4018    154   9881     1912k   226.4s
+    181774    2041     70885  60.87%   0               inf                  inf     3670    144   9967     1958k   231.4s
+    185136    2043     72404  61.14%   0               inf                  inf     4287    105   9750     1999k   236.4s
+    189280    2072     74304  62.32%   0               inf                  inf     3955     55   9841     2042k   241.7s
+    192754    2080     75890  62.61%   0               inf                  inf     3905    125   9999     2084k   246.8s
+    197014    2095     77847  63.01%   0               inf                  inf     3650     70   9731     2129k   251.8s
+    200626    2109     79526  63.39%   0               inf                  inf     3979     77   9877     2177k   258.4s
+    204811    2134     81434  63.76%   0               inf                  inf     4376    120   9993     2221k   263.4s
+    208843    2153     83266  64.32%   0               inf                  inf     3775    106   9919     2265k   268.4s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    212790    2192     85048  66.11%   0               inf                  inf     4547    122   9905     2308k   273.4s
+    216308    2188     86666  67.81%   0               inf                  inf     3677     57   9921     2346k   278.4s
+    220014    2184     88382  68.08%   0               inf                  inf     4466     98   9811     2388k   283.4s
+    223309    2184     89882  68.39%   0               inf                  inf     4129     52   9804     2429k   288.4s
+    227616    2205     91836  68.80%   0               inf                  inf     4555    111   9961     2473k   293.4s
+    231175    2232     93478  69.41%   0               inf                  inf     3865     50   9919     2512k   298.4s
+    234896    2255     95137  69.93%   0               inf                  inf     3217     90   9882     2550k   303.4s
+    238946    2287     96977  70.24%   0               inf                  inf     4209     83   9891     2593k   308.4s
+    242317    2282     98500  70.49%   0               inf                  inf     3570    114   9925     2634k   313.4s
+    246562    2286    100467  71.09%   0               inf                  inf     4232    110   9873     2681k   318.4s
+    250368    2303    102194  71.70%   0               inf                  inf     3955     50   9851     2725k   323.4s
+    254204    2326    103955  71.91%   0               inf                  inf     4144     94   9873     2765k   328.4s
+    257875    2322    105661  72.73%   0               inf                  inf     4067    139   9811     2808k   333.4s
+    260900    2334    107032  73.25%   0               inf                  inf     4328     74   9791     2844k   338.4s
+    265101    2325    108944  74.10%   0               inf                  inf     3968     65   9856     2887k   343.4s
+    268679    2326    110595  74.23%   0               inf                  inf     4040     79   9964     2929k   348.4s
+    272596    2303    112402  74.50%   0               inf                  inf     4775    121   9894     2974k   353.6s
+    276483    2308    114178  74.65%   0               inf                  inf     3236    116   9934     3017k   359.3s
+    280469    2317    116022  74.90%   0               inf                  inf     3595    129   9973     3060k   364.3s
+    282615    2316    117018  74.98%   0               inf                  inf     4118    142   9944     3095k   369.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    287029    2328    119075  75.21%   0               inf                  inf     3937    140   9941     3142k   374.8s
+    291321    2338    121087  75.32%   0               inf                  inf     3927    150   9973     3188k   379.8s
+    295481    2345    123026  75.69%   0               inf                  inf     4005     42   9922     3234k   384.8s
+    299237    2319    124787  75.98%   0               inf                  inf     4043    100   9887     3278k   389.8s
+    302249    2311    126195  76.35%   0               inf                  inf     3875    100   9814     3314k   394.8s
+    306525    2326    128187  76.82%   0               inf                  inf     3642     59   9979     3357k   399.8s
+    310414    2340    130005  77.17%   0               inf                  inf     3930    146   9914     3398k   404.8s
+    313902    2346    131647  77.80%   0               inf                  inf     3756    101   9948     3438k   409.8s
+    317823    2363    133476  78.42%   0               inf                  inf     4360    172   9878     3481k   414.8s
+    320804    2332    134875  78.76%   0               inf                  inf     4403    175   9938     3520k   419.8s
+    325275    2328    136959  80.72%   0               inf                  inf     4164     85   9900     3565k   424.8s
+    329495    2347    138897  81.04%   0               inf                  inf     3698    120   9916     3609k   429.8s
+    333487    2340    140749  81.17%   0               inf                  inf     3939     67   9920     3667k   437.3s
+    337536    2350    142600  81.71%   0               inf                  inf     3788    101   9914     3709k   442.3s
+    341554    2332    144467  82.15%   0               inf                  inf     3812    117   9888     3753k   447.3s
+    345858    2318    146448  82.36%   0               inf                  inf     3760    142   9770     3799k   452.3s
+    350143    2284    148444  82.81%   0               inf                  inf     3891     93   9830     3845k   457.3s
+    354493    2287    150454  83.08%   0               inf                  inf     3485     70   9789     3888k   462.3s
+    358896    2278    152516  83.45%   0               inf                  inf     4047    134   9932     3932k   467.3s
+    362421    2283    154140  84.12%   0               inf                  inf     4182    140   9943     3973k   472.3s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    366804    2275    156159  84.37%   0               inf                  inf     4106    135   9836     4018k   477.3s
+    370928    2266    158068  84.58%   0               inf                  inf     4146    105   9708     4063k   482.3s
+    374584    2283    159755  85.24%   0               inf                  inf     4183    101   9835     4102k   487.3s
+    378772    2253    161713  85.59%   0               inf                  inf     3811     83   9833     4145k   492.3s
+    382965    2227    163636  86.11%   0               inf                  inf     4009     76   9858     4188k   497.3s
+    385890    2220    164965  86.37%   0               inf                  inf     3394     51   9994     4225k   502.3s
+    390002    2183    166872  86.95%   0               inf                  inf     4260    144   9994     4269k   507.3s
+    394207    2156    168815  87.16%   0               inf                  inf     3921     69   9992     4312k   512.3s
+    398076    2146    170625  87.26%   0               inf                  inf     3506    129   9966     4354k   517.4s
+    402685    2145    172789  87.36%   0               inf                  inf     3917     73   9959     4398k   522.4s
+    405349    2137    174037  87.49%   0               inf                  inf     4050     78   9880     4433k   527.4s
+    409560    2127    175981  87.60%   0               inf                  inf     4346    124   9842     4478k   532.4s
+    413779    2109    177960  87.82%   0               inf                  inf     3701    141   9932     4522k   537.4s
+    417813    2090    179810  88.25%   0               inf                  inf     3971     74   9982     4563k   542.4s
+    422139    2067    181805  88.35%   0               inf                  inf     3506     74   9998     4605k   547.4s
+    425086    2039    183168  88.40%   0               inf                  inf     3933     50   9851     4643k   552.4s
+    428961    2023    184996  88.71%   0               inf                  inf     3290    126   9724     4686k   557.4s
+    433121    2002    186948  89.04%   0               inf                  inf     4111    133   9989     4730k   562.4s
+    437488    1991    188956  89.41%   0               inf                  inf     4117     77   9862     4774k   567.4s
+    441460    1980    190827  89.68%   0               inf                  inf     4221    135   9889     4817k   572.4s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    445238    1946    192607  89.91%   0               inf                  inf     4129     57   9835     4860k   577.4s
+    446067    1949    192990  89.94%   0               inf                  inf     4254    137   9870     4885k   582.4s
+    450207    1905    194914  90.08%   0               inf                  inf     3894     88   9890     4930k   587.4s
+    454459    1881    196894  91.11%   0               inf                  inf     3857    103   9777     4973k   592.4s
+    458713    1862    198879  91.29%   0               inf                  inf     3952     80   9970     5016k   597.4s
+    463011    1814    200886  91.50%   0               inf                  inf     4013    105   9846     5060k   602.4s
+    467290    1783    202887  91.85%   0               inf                  inf     3857    165   9971     5105k   607.4s
+    471761    1775    204953  91.97%   0               inf                  inf     3542     89   9950     5150k   612.4s
+    476055    1743    206957  92.45%   0               inf                  inf     4075    154   9931     5195k   617.4s
+    480553    1696    209064  92.63%   0               inf                  inf     3801     75   9902     5240k   622.4s
+    484729    1651    211032  92.84%   0               inf                  inf     4164     71   9876     5284k   627.4s
+    489049    1619    213054  93.32%   0               inf                  inf     3457     49   9907     5328k   632.4s
+    492655    1581    214728  93.55%   0               inf                  inf     3372    111   9937     5367k   637.4s
+    496981    1532    216763  93.75%   0               inf                  inf     3469     40   9909     5412k   642.4s
+    501006    1527    218636  93.89%   0               inf                  inf     4004    113   9906     5452k   647.4s
+    504588    1492    220326  94.02%   0               inf                  inf     3974     80   9959     5493k   652.4s
+    508619    1451    222191  94.17%   0               inf                  inf     4006    160   9925     5537k   657.4s
+    511914    1408    223727  94.26%   0               inf                  inf     4264    121   9889     5575k   662.4s
+    515806    1371    225531  94.75%   0               inf                  inf     3807     54   9871     5618k   667.4s
+    519688    1318    227353  94.90%   0               inf                  inf     3517     71   9778     5660k   672.4s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    521387    1307    228154  94.92%   0               inf                  inf     3115     34   9945     5694k   678.2s
+    525431    1258    230068  95.42%   0               inf                  inf     4127    115   9928     5737k   683.2s
+    529577    1213    232002  95.72%   0               inf                  inf     4273     97   9896     5780k   688.2s
+    533877    1169    234016  95.84%   0               inf                  inf     4072    120   9907     5827k   693.2s
+    538042    1113    235974  96.02%   0               inf                  inf     4088    166   9991     5871k   698.2s
+    541851    1049    237747  96.18%   0               inf                  inf     3969     72   9921     5913k   703.2s
+    545902     991    239601  96.53%   0               inf                  inf     4417     82   9999     5956k   708.2s
+    550215     954    241604  96.63%   0               inf                  inf     3471     67   9928     6001k   713.2s
+    554518     920    243611  96.81%   0               inf                  inf     3481    116   9963     6046k   718.2s
+    558656     843    245568  97.06%   0               inf                  inf     4365    107   9879     6089k   723.2s
+    562536     791    247407  97.21%   0               inf                  inf     4184    149   9863     6133k   728.2s
+    565409     741    248749  97.45%   0               inf                  inf     3884    137   9950     6169k   733.2s
+    569876     702    250834  98.08%   0               inf                  inf     3751     66  10000     6215k   738.3s
+    574306     651    252917  98.22%   0               inf                  inf     3990    101   9873     6260k   743.3s
+    578745     572    254978  98.42%   0               inf                  inf     3995    139   9824     6305k   748.3s
+    580583     553    255835  98.45%   0               inf                  inf     4160     79   9865     6339k   753.3s
+    584907     492    257863  98.76%   0               inf                  inf     4429    129   9849     6382k   758.3s
+    588900     445    259702  98.87%   0               inf                  inf     3798     68   9922     6425k   763.3s
+    592849     393    261574  99.21%   0               inf                  inf     3689    117   9708     6466k   768.3s
+    597074     329    263557  99.40%   0               inf                  inf     3666    143   9838     6509k   773.3s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+    601200     252    265512  99.56%   0               inf                  inf     3846    115   9837     6552k   778.3s
+    605546     170    267589  99.68%   0               inf                  inf     4114    194   9903     6598k   783.3s
+    609844     101    269624  99.84%   0               inf                  inf     4076    102   9867     6642k   788.3s
+    613515       0    271372 100.00%   inf             inf                  inf     4172     52   9847     6683k   793.0s
+
+Solving report
+  Model             polyhedral_graph_49402
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            792.99
+  Max sub-MIP depth 6
+  Nodes             613515
+  Repair LPs        0
+  LP iterations     6683347
+                    0 (strong br.)
+                    370973 (separation)
+                    334964 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52162 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       272     0.1s
+ L       0       0         0 100.00%   0               0                  0.00%     1382    188     71      1057     0.6s
+         1       0         1 100.00%   0               0                  0.00%     1382    188     71      1704     0.6s
+
+Solving report
+  Model             polyhedral_graph_52162
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.60
+  Max sub-MIP depth 5
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1704
+                    0 (strong br.)
+                    785 (separation)
+                    647 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52164 has 592 rows; 499 cols; 1976 nonzeros; 400 integer variables (400 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+592 rows, 499 cols, 1976 nonzeros  0s
+592 rows, 499 cols, 1976 nonzeros  0s
+Presolve reductions: rows 592(-0); columns 499(-0); nonzeros 1976(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   592 rows
+   499 cols (400 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   1976 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       283     0.1s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+ L     321       0       107 100.00%   0               0                  0.00%     1786    160   1006     17567     4.9s
+       321       0       107 100.00%   0               0                  0.00%     1786    160   1006     19533     4.9s
+
+Solving report
+  Model             polyhedral_graph_52164
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            4.87
+  Max sub-MIP depth 5
+  Nodes             321
+  Repair LPs        0
+  LP iterations     19533
+                    0 (strong br.)
+                    1178 (separation)
+                    13339 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_52377 has 788 rows; 699 cols; 2964 nonzeros; 600 integer variables (600 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 1e+02]
+Presolving model
+788 rows, 699 cols, 2964 nonzeros  0s
+788 rows, 699 cols, 2964 nonzeros  0s
+Presolve reductions: rows 788(-0); columns 699(-0); nonzeros 2964(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   788 rows
+   699 cols (600 binary, 0 integer, 0 implied int., 99 continuous, 0 domain fixed)
+   2964 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.1s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       318     0.1s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       280      84        72   0.10%   0               inf                  inf     2463    182    689     18373     5.1s
+ L     523       0       160 100.00%   0               0                  0.00%     2679    118   1668     25921     7.4s
+       523       0       160 100.00%   0               0                  0.00%     2679    118   1668     27082     7.4s
+
+Solving report
+  Model             polyhedral_graph_52377
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    2.22044604925e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            7.36
+  Max sub-MIP depth 4
+  Nodes             523
+  Repair LPs        0
+  LP iterations     27082
+                    0 (strong br.)
+                    1569 (separation)
+                    17166 (heuristics)
+Running HiGHS 1.12.0 (git hash: 755a8e027): Copyright (c) 2025 HiGHS under MIT licence terms
+Set option log_file to "HiGHS.log"
+MIP polyhedral_graph_981 has 134 rows; 111 cols; 402 nonzeros; 84 integer variables (84 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 3e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 3e+01]
+  RHS     [1e+00, 3e+01]
+Presolving model
+134 rows, 111 cols, 402 nonzeros  0s
+134 rows, 111 cols, 402 nonzeros  0s
+Presolve reductions: rows 134(-0); columns 111(-0); nonzeros 402(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   134 rows
+   111 cols (84 binary, 0 integer, 0 implied int., 27 continuous, 0 domain fixed)
+   402 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0        72     0.0s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+       923       0       431 100.00%   inf             inf                  inf     2585     71   4143     11655     1.2s
+
+Solving report
+  Model             polyhedral_graph_981
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            1.18
+  Max sub-MIP depth 2
+  Nodes             923
+  Repair LPs        0
+  LP iterations     11655
+                    0 (strong br.)
+                    503 (separation)
+                    1408 (heuristics)

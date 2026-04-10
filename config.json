@@ -79,7 +79,7 @@
   "triplet_mode": false,
   
   "max_threads": 12,
-  "timeout": 300,
+  "timeout": 3600,
   "working_dir": "/tmp/solver_comparison",
   "delete_working_dir": true,
   
