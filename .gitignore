@@ -30,3 +30,8 @@ affinity_*/
 /results_test/
 /analysis/
 /results_short_*/
+
+# Committed solver binary (rebuild via solver_exec/fetch_solvers.sh)
+/breakid/
+# Personal scratch notes
+/text/
