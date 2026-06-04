@@ -1,0 +1,100 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+
+    "status": true,
+
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+
+    "cores_used": true,
+
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "branches": true,
+      "decisions": true,
+      "propagations": true
+    },
+
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+
+  "formulators": {
+    "circular_edge_SAT":         {"type": "SAT", "cmd": "./../../formulator/circular_SAT/circular_SAT", "enabled": true,  "options": ["--mode=edge", "--pq={p}/{q}", "{input}", "{output}"], "output_mode": "directory"},
+    "circular_edge_SAT_no_tight": {"type": "SAT", "cmd": "./../../formulator/circular_SAT/circular_SAT", "enabled": false, "options": ["--mode=edge", "--without-tight-cycles", "--pq={p}/{q}", "{input}", "{output}"], "output_mode": "directory"}
+  },
+  "breakers": {
+    "breakid": {"type": "SAT", "cmd": "./../breakid/breakid", "enabled": true, "options": []}
+  },
+  "solvers": {
+    "Glucose":     {"type": "SAT", "cmd": "./../../solver_exec/glucose_static", "enabled": true,  "parser": "Glucose"},
+    "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
+    "kissat_cmd":  {"type": "SAT", "cmd": "kissat",  "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"}
+  },
+  "files": {
+    "polyhedral":       {"path": "./../problems/polyhedral",       "enabled": true,  "parameters": [
+      {"p": 3,  "q": 1},
+      {"p": 10, "q": 3},
+      {"p": 7,  "q": 2},
+      {"p": 11, "q": 3},
+      {"p": 4,  "q": 1}
+    ]},
+    "polyhedral_short": {"path": "./../problems/polyhedral_short", "enabled": false, "parameters": [
+      {"p": 3, "q": 1},
+      {"p": 7, "q": 2},
+      {"p": 4, "q": 1}
+    ]},
+    "hypo_snarks":      {"path": "./../problems/hypo_snarks",      "enabled": true, "parameters": [
+      {"p": 3,  "q": 1},
+      {"p": 10, "q": 3},
+      {"p": 7,  "q": 2},
+      {"p": 11, "q": 3},
+      {"p": 4,  "q": 1}
+    ]}
+  },
+  "triplet_mode": false,
+
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": [6, 7, 8, 9, 10, 11],
+    "ensure_cleanup_on_crash": false
+  },
+  "timeout": 200,
+  "working_dir": "/tmp/circular",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+
+  "results_csv":   "./results_circular/results.csv",
+  "results_json":  "./results_circular/results.json",
+  "results_jsonl": "./results_circular/results.jsonl",
+  "results_html": "./results_circular/results.html",
+
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./results_circular/plots"
+  }
+}

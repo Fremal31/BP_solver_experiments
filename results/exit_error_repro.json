@@ -1,0 +1,1942 @@
+{
+  "unique_hamilton_UHGs_10v_girth5_0000": {
+    "ham_v2_edge": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008662923006340861,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20981354799005203,
+            "conversion_cpu_time": 0.19999999999999998,
+            "conversion_memory_mb": 32.26953125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007951501000206918,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2264279719965998
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.01028252299875021,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20981354799005203,
+            "conversion_cpu_time": 0.19999999999999998,
+            "conversion_memory_mb": 32.26953125,
+            "status": "EXIT_ERROR",
+            "error": "Process terminated by SIGNAL 11",
+            "exit_code": -11,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.11935628502396867,
+            "cpu_time": 0.0,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.3394523560127709
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.0160626319993753,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.19223289500223473,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 27.99609375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.006405441003153101,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.21470096800476313
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012643254012800753,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.19223289500223473,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 27.99609375,
+            "status": "EXIT_ERROR",
+            "error": "Process terminated by SIGNAL 11",
+            "exit_code": -11,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.12393293899367563,
+            "cpu_time": 0.0,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.3288090880087111
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.010791697015520185,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0028691049956250936,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008943760010879487,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.022604562022024766
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.010996833996614441,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0028691049956250936,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "EXIT_ERROR",
+            "error": "Process terminated by SIGNAL 11",
+            "exit_code": -11,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.11131338501581922,
+            "cpu_time": 0.0,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.12517932400805876
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0001": {
+    "ham_pos_naive": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.00873254198813811,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2080670699942857,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 28.02734375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00713058200199157,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.22393019398441538
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012387056980514899,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2080670699942857,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 28.02734375,
+            "status": "EXIT_ERROR",
+            "error": "Process terminated by SIGNAL 11",
+            "exit_code": -11,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.09867715099244379,
+            "cpu_time": 0.0,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.3191312779672444
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.007737345003988594,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.22094898999785073,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 32.23828125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008080939995124936,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.23676727499696426
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008173668989911675,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.22094898999785073,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 32.23828125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007483926980057731,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.23660658596782014
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.008307828014949337,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.003005142993060872,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007200080988695845,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.018513051996706054
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.012004430987872183,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.003005142993060872,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00589758699061349,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.020907160971546546
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0002": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.011380228999769315,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.204867258988088,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 28.08984375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010032256977865472,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.22627974496572278
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.011346209008479491,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.204867258988088,
+            "conversion_cpu_time": 0.11,
+            "conversion_memory_mb": 28.08984375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00831894698785618,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.22453241498442367
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.011127562989713624,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2621403209923301,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 23.4921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008116290002362803,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.2813841739844065
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008524044998921454,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2621403209923301,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 23.4921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00792445198749192,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.27858881797874346
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.012156970013165846,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0029783940117340535,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.006965034001041204,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.022100398025941104
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0002",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.010135155025636777,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0029783940117340535,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007867072010412812,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.020980621047783643
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0003": {
+    "ham_pos_naive": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.011985572025878355,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21308074702392332,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 27.9140625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00924075601506047,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.23430707506486215
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.011086412996519357,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21308074702392332,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 27.9140625,
+            "status": "EXIT_ERROR",
+            "error": "Process terminated by SIGNAL 11",
+            "exit_code": -11,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.09968384797684848,
+            "cpu_time": 0.0,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.32385100799729116
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008673962991451845,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25281333600287326,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 23.79296875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010084756009746343,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.27157205500407144
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008109100017463788,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25281333600287326,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 23.79296875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007056703005218878,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2679791390255559
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.006485980004072189,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0025084890075959265,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007470148004358634,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.01646461701602675
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0003",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.006826325989095494,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0025084890075959265,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.006545709999045357,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.015880524995736778
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0004": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.009107668010983616,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21214134898036718,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 31.9765625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0079146419884637,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2291636589798145
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.01095506499405019,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21214134898036718,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 31.9765625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008515205001458526,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.2316116189758759
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.006212984008016065,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2658050460158847,
+            "conversion_cpu_time": 0.25,
+            "conversion_memory_mb": 20.40625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008104959997581318,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.2801229900214821
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.006912994984304532,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2658050460158847,
+            "conversion_cpu_time": 0.25,
+            "conversion_memory_mb": 20.40625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007604065991472453,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2803221069916617
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.008401886007050052,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0022320030257105827,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.006222543015610427,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.01685643204837106
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0004",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.008076550991972908,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0022320030257105827,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.00804010100546293,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.01834865502314642
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0005": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.010674677992938086,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21189069200772792,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 31.9375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007189291005488485,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2297546610061545
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.015131193009437993,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21189069200772792,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 31.9375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.014143585023703054,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.24116547004086897
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.011103002994786948,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.22421545899123885,
+            "conversion_cpu_time": 0.09,
+            "conversion_memory_mb": 20.52734375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.012071300996467471,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.24738976298249327
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.01100065399077721,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.22421545899123885,
+            "conversion_cpu_time": 0.09,
+            "conversion_memory_mb": 20.52734375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.009572092007147148,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2447882049891632
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.010797085997182876,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0028767139883711934,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.015187432989478111,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.02886123297503218
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0005",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.016349748009815812,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0028767139883711934,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010150493995752186,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.02937695599393919
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0006": {
+    "ham_pos_naive": {
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.013547941984143108,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20488032899447717,
+            "conversion_cpu_time": 0.15000000000000002,
+            "conversion_memory_mb": 31.921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007730514014838263,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.22615878499345854
+          }
+        }
+      },
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.018860487005440518,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20488032899447717,
+            "conversion_cpu_time": 0.15000000000000002,
+            "conversion_memory_mb": 31.921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008852680010022596,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.23259349600994028
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.014672518998850137,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25601846701465547,
+            "conversion_cpu_time": 0.13999999999999999,
+            "conversion_memory_mb": 25.94921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.011797885003034025,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.28248887101653963
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.010600078996503726,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25601846701465547,
+            "conversion_cpu_time": 0.13999999999999999,
+            "conversion_memory_mb": 25.94921875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.011445359006756917,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.2780639050179161
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.009134127001743764,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0026608869957271963,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.012109111004974693,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.023904125002445653
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0006",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.007744204020127654,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0026608869957271963,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010940205014776438,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.02134529603063129
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0007": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.01435933299944736,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21103699298691936,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 31.03515625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010223983990726992,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.2356203099770937
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012721903010969982,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.21103699298691936,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 31.03515625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.015209631994366646,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.23896852799225599
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.008234517998062074,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25277621697750874,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 24.140625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.013222826994024217,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.27423356196959503
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.009362033975776285,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.25277621697750874,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 24.140625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010930165008176118,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.27306841596146114
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.00988398797926493,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0024171200057026,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.009229285991750658,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.021530393976718187
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0007",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.009799099003430456,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0024171200057026,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.009841908002272248,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.022058127011405304
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0008": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.014126166002824903,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.200463713001227,
+            "conversion_cpu_time": 0.06999999999999999,
+            "conversion_memory_mb": 19.01953125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.008591134013840929,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.22318101301789284
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012702163978246972,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.200463713001227,
+            "conversion_cpu_time": 0.06999999999999999,
+            "conversion_memory_mb": 19.01953125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010270603001117706,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.22343647998059168
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.01092344499193132,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.24709116699523292,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 24.4140625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.010485370003152639,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.2684999819903169
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.00951857297332026,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.24709116699523292,
+            "conversion_cpu_time": 0.13,
+            "conversion_memory_mb": 24.4140625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.009078607021365315,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2656883469899185
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.01242155599175021,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0027355259808246046,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.01083876600023359,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.025995847972808406
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0008",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.0076497760019265115,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0027355259808246046,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007850442983908579,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.018235744966659695
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_UHGs_10v_girth5_0009": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012171718990430236,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20384408099926077,
+            "conversion_cpu_time": 0.06999999999999999,
+            "conversion_memory_mb": 17.703125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.007943811011500657,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.22395961100119166
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "satsuma",
+            "break_time": 0.012209559004986659,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.20384408099926077,
+            "conversion_cpu_time": 0.06999999999999999,
+            "conversion_memory_mb": 17.703125,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.006917644001077861,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2229712840053253
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.011905983003089204,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23942999201244675,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 22.671875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.01205502200173214,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.2633909970172681
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "satsuma",
+            "break_time": 0.011090522981248796,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23942999201244675,
+            "conversion_cpu_time": 0.12000000000000001,
+            "conversion_memory_mb": 22.671875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.01106322297709994,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 0.2615837379707955
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.008296267013065517,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.002072184986900538,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0069639340217690915,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.017332386021735147
+          }
+        }
+      },
+      "CaDiCaL_nof": {
+        "satsuma": {
+          "none": {
+            "solver": "CaDiCaL_nof",
+            "problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parent_problem": "unique_hamilton_UHGs_10v_girth5_0009",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "satsuma",
+            "break_time": 0.008400105987675488,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.002072184986900538,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.005895337002584711,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.016367627977160737
+          }
+        }
+      }
+    }
+  }
+}

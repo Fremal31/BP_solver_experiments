@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+.chip { padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; cursor: pointer; }
+.chip { background: #f5f5f5; color: inherit; font: inherit; font-size: 0.82rem; }
+.chip:hover { border-color: #888; }
+.chip.active { background: #0d6efd; color: #fff; border-color: #0d6efd; }
+.chip .chip-count { opacity: 0.65; margin-left: 0.3rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+table.sortable th { cursor: pointer; }
+table.sortable th:focus-visible { outline: 2px solid #0d6efd; outline-offset: -2px; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary h3 { margin: 1rem 0 0.25rem; }
+.run-info { color: #555; font-size: 0.95rem; margin: 0 0 0.6rem; }
+.run-info .outcome-ok { color: #155724; font-weight: 600; }
+.run-info .outcome-warn { color: #856404; font-weight: 600; }
+.run-info .outcome-error { color: #721c24; font-weight: 600; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.verdict-details { margin-top: 1rem; }
+.verdict-details > summary { cursor: pointer; font-size: 1.05rem; font-weight: 600; }
+.verdict-details > summary:hover { color: #0d6efd; }
+.verdict-details .summary-table { width: 100%; }
+.summary-table tr.has-plot { cursor: pointer; }
+.summary-table tr.has-plot:hover > td { background: #eef4ff; }
+.summary-table .toggle { color: #888; font-size: 0.8em; }
+.summary-table tr.detail-row > td { white-space: normal; max-width: none; overflow: visible; background: #fafafa; }
+.summary-table tr.detail-row img { max-width: 1200px; width: 100%; height: auto; display: block; margin: 0.5rem auto; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.conflict-list { margin: 0.25rem 0 0.75rem; padding-left: 1.4rem; font-size: 0.9rem; }
+.conflict-list li { margin: 0.15rem 0; }
+.conflict-list .status-sat, .conflict-list .status-unsat { padding: 0 0.25rem; border-radius: 3px; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot img, .plot svg { max-width: 100%; height: auto; display: block; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+  .chip { background: #2d2d2d; border-color: #555; }
+  .chip:hover { border-color: #888; }
+  .chip.active { background: #0d6efd; border-color: #0d6efd; }
+  .summary-table tr.has-plot:hover > td { background: #2a3a4a; }
+  .summary-table tr.detail-row > td { background: #252525; }
+  .run-info { color: #aaa; }
+  .run-info .outcome-ok { color: #4ade80; }
+  .run-info .outcome-warn { color: #fbbf24; }
+  .run-info .outcome-error { color: #f87171; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-22 16:46:49 · 15 results</div>
+<section class="summary"><h2>Summary</h2><div class="run-info"><span class="outcome-ok">Completed</span> · Finished in 1m 05s</div><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table sortable"><thead><tr><th>Method</th><th data-numeric="1">Solved</th><th data-numeric="1">Timeouts</th><th data-numeric="1">Errors</th><th data-numeric="1">PAR-2</th><th data-numeric="1">Median&nbsp;s<br><small>(solved only)</small></th></tr></thead><tbody><tr><td>Glucose [ham_pos_naive]</td><td>3</td><td>2</td><td>0</td><td>28.184</td><td>14.439</td></tr><tr><td>Kissat_MAB [ham_pos_naive]</td><td>0</td><td>5</td><td>0</td><td>50.000</td><td>0.000</td></tr><tr><td>CaDiCaL [ham_pos_naive]</td><td>0</td><td>5</td><td>0</td><td>50.000</td><td>0.000</td></tr></tbody></table><details class="verdict-details" open><summary>Per-instance verdicts (5 instances)</summary><table class="summary-table sortable"><thead><tr><th>Problem</th><th>Parameters</th><th data-numeric="1">Verdict</th><th>Fastest</th><th data-numeric="1">Time&nbsp;s</th><th data-numeric="1">Agreeing&nbsp;/&nbsp;runs</th></tr></thead><tbody><tr><td>cubic_cub58g9_0000</td><td>-</td><td class="status-unknown" data-sort="2">UNKNOWN</td><td>-</td><td data-sort="">-</td><td data-sort="0">0/3 (3 inconclusive)</td></tr><tr><td>cubic_cub58g9_0001</td><td>-</td><td class="status-unknown" data-sort="2">UNKNOWN</td><td>-</td><td data-sort="">-</td><td data-sort="0">0/3 (3 inconclusive)</td></tr><tr><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>Glucose [ham_pos_naive]</td><td data-sort="14.439033042028314">14.439</td><td data-sort="1">1/3 (2 inconclusive)</td></tr><tr><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>Glucose [ham_pos_naive]</td><td data-sort="12.040719397016801">12.041</td><td data-sort="1">1/3 (2 inconclusive)</td></tr><tr><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>Glucose [ham_pos_naive]</td><td data-sort="14.442697038000915">14.443</td><td data-sort="1">1/3 (2 inconclusive)</td></tr></tbody></table></details></section>
+
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<div class="controls chips"><button type="button" class="chip" data-status="TIMEOUT">TIMEOUT<span class="chip-count">12</span></button><button type="button" class="chip" data-status="UNSAT">UNSAT<span class="chip-count">3</span></button></div>
+<table id="results-table" class="sortable">
+<thead><tr><th data-field="problem" data-numeric="0">problem</th><th data-field="formulator" data-numeric="0">formulator</th><th data-field="breaker" data-numeric="0">breaker</th><th data-field="solver" data-numeric="0">solver</th><th data-field="parent_problem" data-numeric="0">parent_problem</th><th data-field="parameters" data-numeric="0">parameters</th><th data-field="status" data-numeric="1">status</th><th data-field="cpu_usage_avg" data-numeric="1">cpu_usage_avg</th><th data-field="memory_peak_mb" data-numeric="1">memory_peak_mb</th><th data-field="time" data-numeric="1">time</th><th data-field="cpu_time" data-numeric="1">cpu_time</th><th data-field="total_time" data-numeric="1">total_time</th><th data-field="exit_code" data-numeric="1">exit_code</th><th data-field="conversion_time" data-numeric="1">conversion_time</th><th data-field="conversion_cpu_time" data-numeric="1">conversion_cpu_time</th><th data-field="conversion_memory_mb" data-numeric="1">conversion_memory_mb</th><th data-field="cores_used" data-numeric="0">cores_used</th><th data-field="error" data-numeric="0">error</th></tr></thead>
+<tbody>
+<tr data-search="cubic_cub58g9_0000 ham_pos_naive none kissat_mab cubic_cub58g9_0000  timeout 98.02959713000055 25.3828125 25.227075010014232 24.73 25.779997183009982 -1 0.5529221729957499 0.49 33.6796875 []" data-status="TIMEOUT"><td>cubic_cub58g9_0000</td><td>ham_pos_naive</td><td>None</td><td>Kissat_MAB</td><td>cubic_cub58g9_0000</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="98.02959713000055">98.03</td><td data-sort="25.3828125">25.38</td><td data-sort="25.227075010014232">25.2271</td><td data-sort="24.73">24.7300</td><td data-sort="25.779997183009982">25.7800</td><td data-sort="-1.0">-1</td><td data-sort="0.5529221729957499">0.5529</td><td data-sort="0.49">0.49</td><td data-sort="33.6796875">33.68</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="cubic_cub58g9_0001 ham_pos_naive none kissat_mab cubic_cub58g9_0001  timeout 97.95223066450143 25.421875 25.22658221499296 24.709999999999997 25.766854314977536 -1 0.5402720999845769 0.48 33.59375 []" data-status="TIMEOUT"><td>cubic_cub58g9_0001</td><td>ham_pos_naive</td><td>None</td><td>Kissat_MAB</td><td>cubic_cub58g9_0001</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.95223066450143">97.95</td><td data-sort="25.421875">25.42</td><td data-sort="25.22658221499296">25.2266</td><td data-sort="24.709999999999997">24.7100</td><td data-sort="25.766854314977536">25.7669</td><td data-sort="-1.0">-1</td><td data-sort="0.5402720999845769">0.5403</td><td data-sort="0.48">0.48</td><td data-sort="33.59375">33.59</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="cubic_cub58g9_0001 ham_pos_naive none cadical cubic_cub58g9_0001  timeout 97.75353146855561 58.3125 25.22671010400518 24.66 25.766982203989755 -1 0.5402720999845769 0.48 33.59375 []" data-status="TIMEOUT"><td>cubic_cub58g9_0001</td><td>ham_pos_naive</td><td>None</td><td>CaDiCaL</td><td>cubic_cub58g9_0001</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.75353146855561">97.75</td><td data-sort="58.3125">58.31</td><td data-sort="25.22671010400518">25.2267</td><td data-sort="24.66">24.6600</td><td data-sort="25.766982203989755">25.7670</td><td data-sort="-1.0">-1</td><td data-sort="0.5402720999845769">0.5403</td><td data-sort="0.48">0.48</td><td data-sort="33.59375">33.59</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="cubic_cub58g9_0001 ham_pos_naive none glucose cubic_cub58g9_0001  timeout 97.63411562941751 102.67578125 25.226837813010206 24.630000000000003 25.767109912994783 -1 0.5402720999845769 0.48 33.59375 []" data-status="TIMEOUT"><td>cubic_cub58g9_0001</td><td>ham_pos_naive</td><td>None</td><td>Glucose</td><td>cubic_cub58g9_0001</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.63411562941751">97.63</td><td data-sort="102.67578125">102.68</td><td data-sort="25.226837813010206">25.2268</td><td data-sort="24.630000000000003">24.6300</td><td data-sort="25.767109912994783">25.7671</td><td data-sort="-1.0">-1</td><td data-sort="0.5402720999845769">0.5403</td><td data-sort="0.48">0.48</td><td data-sort="33.59375">33.59</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="cubic_cub58g9_0000 ham_pos_naive none cadical cubic_cub58g9_0000  timeout 98.06551498680176 56.234375 25.228032507991884 24.740000000000002 25.780954680987634 -1 0.5529221729957499 0.49 33.6796875 []" data-status="TIMEOUT"><td>cubic_cub58g9_0000</td><td>ham_pos_naive</td><td>None</td><td>CaDiCaL</td><td>cubic_cub58g9_0000</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="98.06551498680176">98.07</td><td data-sort="56.234375">56.23</td><td data-sort="25.228032507991884">25.2280</td><td data-sort="24.740000000000002">24.7400</td><td data-sort="25.780954680987634">25.7810</td><td data-sort="-1.0">-1</td><td data-sort="0.5529221729957499">0.5529</td><td data-sort="0.49">0.49</td><td data-sort="33.6796875">33.68</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="cubic_cub58g9_0000 ham_pos_naive none glucose cubic_cub58g9_0000  timeout 97.82891653651859 107.12890625 25.227714742999524 24.68 25.780636915995274 -1 0.5529221729957499 0.49 33.6796875 []" data-status="TIMEOUT"><td>cubic_cub58g9_0000</td><td>ham_pos_naive</td><td>None</td><td>Glucose</td><td>cubic_cub58g9_0000</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.82891653651859">97.83</td><td data-sort="107.12890625">107.13</td><td data-sort="25.227714742999524">25.2277</td><td data-sort="24.68">24.6800</td><td data-sort="25.780636915995274">25.7806</td><td data-sort="-1.0">-1</td><td data-sort="0.5529221729957499">0.5529</td><td data-sort="0.49">0.49</td><td data-sort="33.6796875">33.68</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001 ham_pos_naive none glucose snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001  unsat 96.11344978390414 31.4140625 11.777748093998525 11.32 12.040719397016801 20 0.26297130301827565 0.0 0.0 []" data-status="UNSAT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td>ham_pos_naive</td><td>None</td><td>Glucose</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="96.11344978390414">96.11</td><td data-sort="31.4140625">31.41</td><td data-sort="11.777748093998525">11.7777</td><td data-sort="11.32">11.3200</td><td data-sort="12.040719397016801">12.0407</td><td data-sort="20.0">20</td><td data-sort="0.26297130301827565">0.2630</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000 ham_pos_naive none glucose snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000  unsat 98.03882496225329 31.16796875 14.178056505013956 13.899999999999999 14.439033042028314 20 0.26097653701435775 0.0 0.0 []" data-status="UNSAT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td>ham_pos_naive</td><td>None</td><td>Glucose</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="98.03882496225329">98.04</td><td data-sort="31.16796875">31.17</td><td data-sort="14.178056505013956">14.1781</td><td data-sort="13.899999999999999">13.9000</td><td data-sort="14.439033042028314">14.4390</td><td data-sort="20.0">20</td><td data-sort="0.26097653701435775">0.2610</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000 ham_pos_naive none kissat_mab snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000  timeout 97.31628895865119 14.1328125 25.227020329999505 24.549999999999997 25.487996867013862 -1 0.26097653701435775 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td>ham_pos_naive</td><td>None</td><td>Kissat_MAB</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.31628895865119">97.32</td><td data-sort="14.1328125">14.13</td><td data-sort="25.227020329999505">25.2270</td><td data-sort="24.549999999999997">24.5500</td><td data-sort="25.487996867013862">25.4880</td><td data-sort="-1.0">-1</td><td data-sort="0.26097653701435775">0.2610</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001 ham_pos_naive none cadical snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001  timeout 96.64060587635055 17.95703125 25.227490844990825 24.38 25.4904621480091 -1 0.26297130301827565 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td>ham_pos_naive</td><td>None</td><td>CaDiCaL</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="96.64060587635055">96.64</td><td data-sort="17.95703125">17.96</td><td data-sort="25.227490844990825">25.2275</td><td data-sort="24.38">24.3800</td><td data-sort="25.4904621480091">25.4905</td><td data-sort="-1.0">-1</td><td data-sort="0.26297130301827565">0.2630</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001 ham_pos_naive none kissat_mab snark_hypohamiltonian_graphs.26.05.sn.cyc5_0001  timeout 96.87724078282194 14.234375 25.22780356099247 24.44 25.490774864010746 -1 0.26297130301827565 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td>ham_pos_naive</td><td>None</td><td>Kissat_MAB</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="96.87724078282194">96.88</td><td data-sort="14.234375">14.23</td><td data-sort="25.22780356099247">25.2278</td><td data-sort="24.44">24.4400</td><td data-sort="25.490774864010746">25.4908</td><td data-sort="-1.0">-1</td><td data-sort="0.26297130301827565">0.2630</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000 ham_pos_naive none cadical snark_hypohamiltonian_graphs.26.05.sn.cyc5_0000  timeout 96.9519990804432 23.66015625 25.228979528008495 24.46 25.489956065022852 -1 0.26097653701435775 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td>ham_pos_naive</td><td>None</td><td>CaDiCaL</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="96.9519990804432">96.95</td><td data-sort="23.66015625">23.66</td><td data-sort="25.228979528008495">25.2290</td><td data-sort="24.46">24.4600</td><td data-sort="25.489956065022852">25.4900</td><td data-sort="-1.0">-1</td><td data-sort="0.26097653701435775">0.2610</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002 ham_pos_naive none cadical snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002  timeout 97.91383219722304 23.33984375 25.226262159005273 24.7 25.486719820997678 -1 0.2604576619924046 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td>ham_pos_naive</td><td>None</td><td>CaDiCaL</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.91383219722304">97.91</td><td data-sort="23.33984375">23.34</td><td data-sort="25.226262159005273">25.2263</td><td data-sort="24.7">24.7000</td><td data-sort="25.486719820997678">25.4867</td><td data-sort="-1.0">-1</td><td data-sort="0.2604576619924046">0.2605</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002 ham_pos_naive none kissat_mab snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002  timeout 97.00358850966046 14.5859375 25.22587089400622 24.47 25.486328555998625 -1 0.2604576619924046 0.0 0.0 []" data-status="TIMEOUT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td>ham_pos_naive</td><td>None</td><td>Kissat_MAB</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td></td><td class="status-timeout" data-sort="1">TIMEOUT</td><td data-sort="97.00358850966046">97.00</td><td data-sort="14.5859375">14.59</td><td data-sort="25.22587089400622">25.2259</td><td data-sort="24.47">24.4700</td><td data-sort="25.486328555998625">25.4863</td><td data-sort="-1.0">-1</td><td data-sort="0.2604576619924046">0.2605</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td>Process killed due to timeout.</td></tr>
+<tr data-search="snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002 ham_pos_naive none glucose snark_hypohamiltonian_graphs.26.05.sn.cyc5_0002  unsat 96.17663077295258 31.59765625 14.18223937600851 13.639999999999999 14.442697038000915 20 0.2604576619924046 0.0 0.0 []" data-status="UNSAT"><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td>ham_pos_naive</td><td>None</td><td>Glucose</td><td>snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="96.17663077295258">96.18</td><td data-sort="31.59765625">31.60</td><td data-sort="14.18223937600851">14.1822</td><td data-sort="13.639999999999999">13.6400</td><td data-sort="14.442697038000915">14.4427</td><td data-sort="20.0">20</td><td data-sort="0.2604576619924046">0.2605</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+</tbody>
+</table>
+<script>
+(function() {
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  // Make any table.sortable click-to-sort. Rows are reattached via a single
+  // DocumentFragment so sorting thousands of rows is one reflow, not one per row.
+  function makeSortable(table) {
+    const tbody = table.tBodies[0];
+    if (!tbody || !table.tHead) return null;
+    const headers = Array.from(table.tHead.rows[0].cells);
+    let sortCol = -1, sortDir = 1;
+    function sortBy(i, dir) {
+      const numeric = headers[i].dataset.numeric === '1';
+      // Pair each data row with the detail row that follows it (the inline plot)
+      // so they move together and sorting never orphans a plot from its row.
+      const pairs = [];
+      let cur = null;
+      for (const r of Array.from(tbody.rows)) {
+        if (r.classList.contains('detail-row')) { if (cur) cur.detail = r; }
+        else { cur = { row: r, detail: null }; pairs.push(cur); }
+      }
+      pairs.sort((a, b) => dir * compare(a.row, b.row, i, numeric));
+      const frag = document.createDocumentFragment();
+      for (const p of pairs) { frag.appendChild(p.row); if (p.detail) frag.appendChild(p.detail); }
+      tbody.appendChild(frag);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      headers[i].classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+      sortCol = i; sortDir = dir;
+    }
+    headers.forEach((th, i) => {
+      th.tabIndex = 0;
+      th.setAttribute('role', 'button');
+      const run = () => sortBy(i, sortCol === i ? -sortDir : 1);
+      th.addEventListener('click', run);
+      th.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); run(); }
+      });
+    });
+    return sortBy;
+  }
+
+  const resultsTable = document.getElementById('results-table');
+  let statusIdx = -1;
+  if (resultsTable && resultsTable.tHead) {
+    statusIdx = Array.from(resultsTable.tHead.rows[0].cells)
+      .findIndex(h => h.dataset.field === 'status');
+  }
+  document.querySelectorAll('table.sortable').forEach(t => {
+    const sortBy = makeSortable(t);
+    // Default the results table to status order so conflicts/errors/timeouts
+    // sit at the top on load.
+    if (sortBy && t === resultsTable && statusIdx >= 0) sortBy(statusIdx, 1);
+  });
+
+  // Expandable verdict rows: clicking a row with an inline plot toggles the
+  // detail row that follows it.
+  document.querySelectorAll('tr.has-plot').forEach(row => {
+    row.addEventListener('click', () => {
+      const detail = row.nextElementSibling;
+      if (!detail || !detail.classList.contains('detail-row')) return;
+      detail.classList.toggle('hidden');
+      const tg = row.querySelector('.toggle');
+      if (tg) tg.textContent = detail.classList.contains('hidden') ? '\u25B8' : '\u25BE';
+    });
+  });
+
+  if (!resultsTable) return;
+  const tbody = resultsTable.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const total = rows.length;
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const activeStatuses = new Set();
+  let query = '';
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+  function apply() {
+    let visible = 0;
+    for (const row of rows) {
+      const textOk = !query || row.dataset.search.includes(query);
+      const statusOk = activeStatuses.size === 0 || activeStatuses.has(row.dataset.status);
+      const show = textOk && statusOk;
+      if (row.classList.contains('hidden') === show) row.classList.toggle('hidden', !show);
+      if (show) visible++;
+    }
+    updateCount(visible);
+  }
+
+  let filterTimer = null;
+  filterInput.addEventListener('input', function() {
+    query = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(apply, 120);
+  });
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const s = chip.dataset.status;
+      if (activeStatuses.has(s)) { activeStatuses.delete(s); chip.classList.remove('active'); }
+      else { activeStatuses.add(s); chip.classList.add('active'); }
+      apply();
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+ "_comment": "Does symmetry breaking rescue the weak Hamiltonian encodings? Fills the gap that the stage-one comparison (Tables 10.1/10.2) used NO breakers. Suboptimal symmetry-heavy encodings (ham_permutation positional, ham_basat) plus ham_successor as control, each run with no breaker / BreakID / Satsuma, solver fixed to CaDiCaL on the 46-graph stage-one corpus. Low 20s timeout to keep wall time short.",
+ "metrics_measured": {
+  "problem": true,
+  "formulator": true,
+  "breaker": true,
+  "solver": true,
+  "parent_problem": true,
+  "parameters": true,
+  "status": true,
+  "cpu_usage_avg": true,
+  "memory_peak_mb": true,
+  "time": true,
+  "cpu_time": true,
+  "total_time": true,
+  "exit_code": true,
+  "conversion": {
+   "conversion_time": true,
+   "conversion_cpu_time": true,
+   "conversion_memory_mb": true
+  },
+  "breaking": {
+   "break_time": true,
+   "break_cpu_time": true,
+   "break_memory_mb": true
+  },
+  "cores_used": true,
+  "error": true,
+  "stderr": true,
+  "stdout": false
+ },
+ "formulators": {
+  "ham_permutation": {
+   "type": "SAT",
+   "cmd": "../formulator/hamilton_SAT_v2.py",
+   "options": ["{input}", "--all", "--mode", "cycle"],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  },
+  "ham_basat": {
+   "type": "SAT",
+   "cmd": "../formulator/hamilton_baSAT/hamilton_baSAT",
+   "options": ["{input}", "--all"],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  },
+  "ham_successor": {
+   "type": "SAT",
+   "cmd": "../formulator/hamilton_SAT_v2.py",
+   "options": ["{input}", "--all", "--mode", "edge"],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  }
+ },
+ "breakers": {
+  "breakid": {
+   "type": "SAT",
+   "cmd": "solver_exec/breakid",
+   "options": ["{input}"],
+   "enabled": true
+  },
+  "satsuma": {
+   "type": "SAT",
+   "cmd": "solver_exec/satsuma",
+   "options": ["fix", "--file", "{input}", "--out-file", "{output}"],
+   "enabled": true
+  }
+ },
+ "solvers": {
+  "CaDiCaL-SC2025": {
+   "type": "SAT",
+   "cmd": "solver_exec/cadical_sc2025",
+   "options": [],
+   "parser": "CaDiCaL",
+   "enabled": true
+  }
+ },
+ "files": {
+  "cubic": {"path": "problems/ham_split/cubic/", "enabled": true},
+  "hypo_snarks": {"path": "problems/ham_split/hypo_snarks/", "enabled": true},
+  "unique_hamilton": {"path": "problems/ham_split/unique_hamilton/", "enabled": true},
+  "polyhedral": {"path": "problems/polyhedral/", "enabled": true}
+ },
+ "triplet_mode": false,
+ "threading": {
+  "max_threads": 6,
+  "allowed_cores": [0, 1, 2, 3, 4, 5],
+  "ensure_cleanup_on_crash": true,
+  "monitor_poll_interval": 0.2
+ },
+ "timeout": 60,
+ "working_dir": "./breaker_weak_work",
+ "delete_working_dir": true,
+ "use_hardlink": true,
+ "results_csv": "results/ham_breaker_weak.csv",
+ "results_json": "results/ham_breaker_weak.json",
+ "results_jsonl": "results/ham_breaker_weak.jsonl",
+ "results_html": "results/ham_breaker_weak.html",
+ "visualization": {
+  "enabled": true,
+  "output_dir": "./x_breaker_weak",
+  "per_problem": false,
+  "comparison": true
+ }
+}

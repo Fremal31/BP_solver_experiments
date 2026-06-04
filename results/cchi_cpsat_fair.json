@@ -1,0 +1,232 @@
+{
+  "reg6_hard_sample_n07_0000": {
+    "identity_G6": {
+      "CircularCPSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CircularCPSAT",
+            "problem": "reg6_hard_sample_n07_0000",
+            "parent_problem": "reg6_hard_sample_n07_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "identity_G6",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.001494745010859333,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 1083.482441443264,
+            "memory_peak_mb": 94.8203125,
+            "time": 9.461159320999286,
+            "cpu_time": 102.51,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              11,
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "total_time": 9.462654066010145
+          }
+        }
+      }
+    }
+  },
+  "reg6_hard_sample_n09_0000": {
+    "identity_G6": {
+      "CircularCPSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CircularCPSAT",
+            "problem": "reg6_hard_sample_n09_0000",
+            "parent_problem": "reg6_hard_sample_n09_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "identity_G6",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0017340730119030923,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 1180.255380629523,
+            "memory_peak_mb": 200.18359375,
+            "time": 244.62671785999555,
+            "cpu_time": 2887.22,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "total_time": 244.62845193300745
+          }
+        }
+      }
+    }
+  },
+  "reg6_hard_sample_n09_0001": {
+    "identity_G6": {
+      "CircularCPSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CircularCPSAT",
+            "problem": "reg6_hard_sample_n09_0001",
+            "parent_problem": "reg6_hard_sample_n09_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "identity_G6",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0016040340124163777,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 1152.8581982524856,
+            "memory_peak_mb": 235.81640625,
+            "time": 502.92828803999873,
+            "cpu_time": 5798.05,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              11,
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "total_time": 502.92989207401115
+          }
+        }
+      }
+    }
+  },
+  "reg6_hard_sample_n11_0000": {
+    "identity_G6": {
+      "CircularCPSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CircularCPSAT",
+            "problem": "reg6_hard_sample_n11_0000",
+            "parent_problem": "reg6_hard_sample_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "identity_G6",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0010612290061544627,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 1106.0063189669504,
+            "memory_peak_mb": 342.96484375,
+            "time": 1800.3043616060022,
+            "cpu_time": 19911.480000000003,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "total_time": 1800.3054228350084
+          }
+        }
+      }
+    }
+  },
+  "reg6_hard_sample_n11_0001": {
+    "identity_G6": {
+      "CircularCPSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CircularCPSAT",
+            "problem": "reg6_hard_sample_n11_0001",
+            "parent_problem": "reg6_hard_sample_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "identity_G6",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.001459614999475889,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 1073.365618519444,
+            "memory_peak_mb": 357.3203125,
+            "time": 1800.3045436329994,
+            "cpu_time": 19323.85,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              11,
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "total_time": 1800.306003247999
+          }
+        }
+      }
+    }
+  }
+}

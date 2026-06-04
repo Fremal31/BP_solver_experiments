@@ -53,7 +53,8 @@
   "formulators": {
     "hamilton_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_SAT.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
     "hamilton_ILP": {"type": "ILP", "cmd": "./formulators/hamilton_ILP.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
-    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"}
+    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"},
+    "hamilton_log_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_log_SAT.py", "enabled": false, "options": ["-", "<","{input}"], "output_mode": "stdout"}
   },
   "breakers": {
     "breakid": {"type": "SAT", "cmd": "./breakid/breakid", "enabled": true, "options": []}
@@ -85,18 +86,19 @@
     "allowed_cores": null,
     "ensure_cleanup_on_crash": false
   },
-  "timeout": 2000,
-  "working_dir": "/tmp/solver_comparison_no_hardlink",
+  "timeout": 1000,
+  "working_dir": "/tmp/no_affinity_no_hardlinks",
   "delete_working_dir": true,
   "use_hardlink": false,
   
-  "results_csv": "./results_short_no_hardlink_no_affinity/results.csv",
-  "results_json": "./results_short_no_hardlink_no_affinity/results.json",
-  "results_jsonl": "./results_short_no_hardlink_no_affinity/results.jsonl",
+  "results_csv": "./no_affinity_no_hardlinks/results.csv",
+  "results_json": "./no_affinity_no_hardlinks/results.json",
+  "results_jsonl": "./no_affinity_no_hardlinks/results.jsonl",
+  "results_html": "./no_affinity_no_hardlinks/results.html",
 
   "visualization": {
     "enabled": true,
-    "output_dir": "./results_short_no_hardlink_no_affinity/plots"
+    "output_dir": "./no_affinity_no_hardlinks/plots"
   }
 
 }

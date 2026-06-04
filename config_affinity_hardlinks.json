@@ -1,0 +1,104 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": false,
+    
+    "status": true,
+
+    "cpu_usage_avg": true,
+    "cpu_usage_max": false,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": false,
+
+    "conversion_time": true,
+    "conversion_cpu_time": true,
+    "conversion_memory_mb": false,
+
+    "break_time": true,
+    "break_cpu_time": true,
+    "break_memory_mb": false,
+
+    "cores_used": false,
+
+    "restarts": false,
+    "conflicts": false,
+    "decisions": false,
+    "propagations": false,
+
+    "nodes": false,
+    "iterations": false,
+    "objective": false,
+    
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "triplets": [
+    {
+      "problem": "hamilton_multi",
+      "formulator": "hamilton_SAT",
+      "breaker": "breakid"
+    },
+    {
+      "problem": "hamilton_multi",
+      "formulator": "hamilton_SAT"
+    }
+  ],
+  "formulators": {
+    "hamilton_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_SAT.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
+    "hamilton_ILP": {"type": "ILP", "cmd": "./formulators/hamilton_ILP.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
+    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"},
+    "hamilton_log_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_log_SAT.py", "enabled": false, "options": ["-", "<","{input}"], "output_mode": "stdout"}
+  },
+  "breakers": {
+    "breakid": {"type": "SAT", "cmd": "./breakid/breakid", "enabled": true, "options": []}
+  },
+  "solvers": {
+    "Glucose": {"type": "SAT", "cmd": "./solver_exec/glucose_static", "enabled": true, "parser": "Glucose"},
+    "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
+    "kissat_cmd": {"type": "SAT", "cmd": "kissat", "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"},
+    "isasat": {"type": "SAT", "cmd": "./solver_exec/isasat", "enabled": true, "options": [], "parser": "Kissat"},
+    "yalsat": {"type": "SAT", "cmd": "./solver_exec/yalsat", "enabled": false, "options": [], "parser": "Kissat"},
+
+    "highs_cmd": {"type": "ILP", "cmd": "highs", "enabled": true, "options": [], "parser": "Highs"},
+    "scip_cmd": {"type": "ILP", "cmd": "scip", "enabled": true, "options": ["-f", "{input}"]},
+
+    "z3_cmd": {"type": "SMT", "cmd": "./solver_exec/hamilton_Z3_from_raw.py", "enabled": false, "options": []}
+  },
+  "files": {
+    "polyhedral": {"path": "./problems/polyhedral_short"},
+    "hamilton_2": {"path": "./problems/graph1.g6", "enabled": false},
+    "hamilton_multi": {"path": "./problems/graph.g6", "enabled": false}
+  },
+  "without_converter": {
+    "hamilton_without_converter": {"path": "./without_converters/hamilton/hamilton_biggood2.txt", "type": "SAT", "enabled": false}
+  },
+  "triplet_mode": false,
+  
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": [6,7,8,9,10,11],
+    "ensure_cleanup_on_crash": false
+  },
+  "timeout": 1000,
+  "working_dir": "/tmp/affinity_hardlinks",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  
+  "results_csv": "./affinity_hardlinks/results.csv",
+  "results_json": "./affinity_hardlinks/results.json",
+  "results_jsonl": "./affinity_hardlinks/results.jsonl",
+  "results_html": "./affinity_hardlinks/results.html",
+
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./affinity_hardlinks/plots"
+  }
+
+}

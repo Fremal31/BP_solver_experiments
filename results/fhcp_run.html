@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+.chip { padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; cursor: pointer; }
+.chip { background: #f5f5f5; color: inherit; font: inherit; font-size: 0.82rem; }
+.chip:hover { border-color: #888; }
+.chip.active { background: #0d6efd; color: #fff; border-color: #0d6efd; }
+.chip .chip-count { opacity: 0.65; margin-left: 0.3rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+table.sortable th { cursor: pointer; }
+table.sortable th:focus-visible { outline: 2px solid #0d6efd; outline-offset: -2px; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary h3 { margin: 1rem 0 0.25rem; }
+.run-info { color: #555; font-size: 0.95rem; margin: 0 0 0.6rem; }
+.run-info .outcome-ok { color: #155724; font-weight: 600; }
+.run-info .outcome-warn { color: #856404; font-weight: 600; }
+.run-info .outcome-error { color: #721c24; font-weight: 600; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.verdict-details { margin-top: 1rem; }
+.verdict-details > summary { cursor: pointer; font-size: 1.05rem; font-weight: 600; }
+.verdict-details > summary:hover { color: #0d6efd; }
+.verdict-details .summary-table { width: 100%; }
+.summary-table tr.has-plot { cursor: pointer; }
+.summary-table tr.has-plot:hover > td { background: #eef4ff; }
+.summary-table .toggle { color: #888; font-size: 0.8em; }
+.summary-table tr.detail-row > td { white-space: normal; max-width: none; overflow: visible; background: #fafafa; }
+.summary-table tr.detail-row img { max-width: 1200px; width: 100%; height: auto; display: block; margin: 0.5rem auto; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.conflict-list { margin: 0.25rem 0 0.75rem; padding-left: 1.4rem; font-size: 0.9rem; }
+.conflict-list li { margin: 0.15rem 0; }
+.conflict-list .status-sat, .conflict-list .status-unsat { padding: 0 0.25rem; border-radius: 3px; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot img, .plot svg { max-width: 100%; height: auto; display: block; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+  .chip { background: #2d2d2d; border-color: #555; }
+  .chip:hover { border-color: #888; }
+  .chip.active { background: #0d6efd; border-color: #0d6efd; }
+  .summary-table tr.has-plot:hover > td { background: #2a3a4a; }
+  .summary-table tr.detail-row > td { background: #252525; }
+  .run-info { color: #aaa; }
+  .run-info .outcome-ok { color: #4ade80; }
+  .run-info .outcome-warn { color: #fbbf24; }
+  .run-info .outcome-error { color: #f87171; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-24 13:13:55 · 49 results</div>
+<section class="summary"><h2>Summary</h2><div class="run-info"><span class="outcome-warn">Interrupted — partial results</span> · Finished in 1m 52s</div><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table sortable"><thead><tr><th>Method</th><th data-numeric="1">Solved</th><th data-numeric="1">Timeouts</th><th data-numeric="1">Errors</th><th data-numeric="1">PAR-2</th><th data-numeric="1">Median&nbsp;s<br><small>(solved only)</small></th></tr></thead><tbody><tr><td>CPSAT [ham_g6_split]</td><td>5</td><td>0</td><td>0</td><td>0.640</td><td>0.614</td></tr><tr><td>Kissat-public [ham_v2_edge]</td><td>5</td><td>0</td><td>0</td><td>2.436</td><td>0.908</td></tr><tr><td>AE-Kissat-MAB [ham_v2_edge]</td><td>5</td><td>0</td><td>0</td><td>2.737</td><td>0.870</td></tr><tr><td>Glucose [ham_v2_edge]</td><td>5</td><td>0</td><td>0</td><td>2.802</td><td>3.193</td></tr><tr><td>Kissat-public [ham_v2_edge] +breakid</td><td>5</td><td>0</td><td>0</td><td>3.716</td><td>1.970</td></tr><tr><td>Glucose [ham_v2_edge] +breakid</td><td>5</td><td>0</td><td>0</td><td>3.946</td><td>4.115</td></tr><tr><td>AE-Kissat-MAB [ham_v2_edge] +breakid</td><td>5</td><td>0</td><td>0</td><td>4.071</td><td>2.015</td></tr><tr><td>CaDiCaL-SC2025 [ham_v2_edge]</td><td>5</td><td>0</td><td>0</td><td>5.222</td><td>3.851</td></tr><tr><td>CaDiCaL-SC2025 [ham_v2_edge] +breakid</td><td>5</td><td>0</td><td>0</td><td>6.067</td><td>4.724</td></tr><tr><td>HiGHS [ham_ilp]</td><td>4</td><td>0</td><td>0</td><td>24.309</td><td>27.158</td></tr></tbody></table><details class="verdict-details" open><summary>Per-instance verdicts (5 instances)</summary><table class="summary-table sortable"><thead><tr><th>Problem</th><th>Parameters</th><th data-numeric="1">Verdict</th><th>Fastest</th><th data-numeric="1">Time&nbsp;s</th><th data-numeric="1">Agreeing&nbsp;/&nbsp;runs</th></tr></thead><tbody><tr><td>fhcp_sat_fhcp001_n66</td><td>-</td><td class="status-sat" data-sort="4">SAT</td><td>Glucose [ham_v2_edge]</td><td data-sort="0.37658665599974483">0.377</td><td data-sort="10">10/10</td></tr><tr><td>fhcp_sat_fhcp005_n90</td><td>-</td><td class="status-sat" data-sort="4">SAT</td><td>AE-Kissat-MAB [ham_v2_edge]</td><td data-sort="0.7992468199995528">0.799</td><td data-sort="10">10/10</td></tr><tr><td>fhcp_sat_fhcp010_n118</td><td>-</td><td class="status-sat" data-sort="4">SAT</td><td>CPSAT [ham_g6_split]</td><td data-sort="0.558390552000219">0.558</td><td data-sort="10">10/10</td></tr><tr><td>fhcp_sat_fhcp014_n142</td><td>-</td><td class="status-sat" data-sort="4">SAT</td><td>CPSAT [ham_g6_split]</td><td data-sort="0.6143383179996817">0.614</td><td data-sort="10">10/10</td></tr><tr><td>fhcp_sat_fhcp018_n166</td><td>-</td><td class="status-sat" data-sort="4">SAT</td><td>CPSAT [ham_g6_split]</td><td data-sort="0.4750066579999839">0.475</td><td data-sort="9">9/9</td></tr></tbody></table></details></section>
+
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<div class="controls chips"><button type="button" class="chip" data-status="SAT">SAT<span class="chip-count">49</span></button></div>
+<table id="results-table" class="sortable">
+<thead><tr><th data-field="problem" data-numeric="0">problem</th><th data-field="formulator" data-numeric="0">formulator</th><th data-field="breaker" data-numeric="0">breaker</th><th data-field="solver" data-numeric="0">solver</th><th data-field="parent_problem" data-numeric="0">parent_problem</th><th data-field="parameters" data-numeric="0">parameters</th><th data-field="status" data-numeric="1">status</th><th data-field="cpu_usage_avg" data-numeric="1">cpu_usage_avg</th><th data-field="memory_peak_mb" data-numeric="1">memory_peak_mb</th><th data-field="time" data-numeric="1">time</th><th data-field="cpu_time" data-numeric="1">cpu_time</th><th data-field="total_time" data-numeric="1">total_time</th><th data-field="exit_code" data-numeric="1">exit_code</th><th data-field="conversion_time" data-numeric="1">conversion_time</th><th data-field="conversion_cpu_time" data-numeric="1">conversion_cpu_time</th><th data-field="conversion_memory_mb" data-numeric="1">conversion_memory_mb</th><th data-field="cores_used" data-numeric="0">cores_used</th><th data-field="error" data-numeric="0">error</th></tr></thead>
+<tbody>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge none ae-kissat-mab fhcp_sat_fhcp001_n66  sat 0.0 0.0 0.22840519999999742 0.0 0.54083671699982 10 0.31243151699982263 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>None</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.22840519999999742">0.2284</td><td data-sort="0.0">0.0000</td><td data-sort="0.54083671699982">0.5408</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge none kissat-public fhcp_sat_fhcp001_n66  sat 0.0 0.0 0.2380534290000469 0.0 0.5504849459998695 10 0.31243151699982263 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.2380534290000469">0.2381</td><td data-sort="0.0">0.0000</td><td data-sort="0.5504849459998695">0.5505</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge none glucose fhcp_sat_fhcp001_n66  sat 0.0 0.0 0.0641551389999222 0.0 0.37658665599974483 10 0.31243151699982263 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>None</td><td>Glucose</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.0641551389999222">0.0642</td><td data-sort="0.0">0.0000</td><td data-sort="0.37658665599974483">0.3766</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge breakid kissat-public fhcp_sat_fhcp001_n66  sat 69.57060767219222 13.36328125 0.24435606599990933 0.17 0.8692537919996539 10 0.31243151699982263 0.0 0.0 [2]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>breakid</td><td>Kissat-public</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="69.57060767219222">69.57</td><td data-sort="13.36328125">13.36</td><td data-sort="0.24435606599990933">0.2444</td><td data-sort="0.17">0.1700</td><td data-sort="0.8692537919996539">0.8693</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge breakid ae-kissat-mab fhcp_sat_fhcp001_n66  sat 55.76350741124316 13.28515625 0.2510602479997033 0.14 0.8858618099993691 10 0.31243151699982263 0.0 0.0 [0]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>breakid</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="55.76350741124316">55.76</td><td data-sort="13.28515625">13.29</td><td data-sort="0.2510602479997033">0.2511</td><td data-sort="0.14">0.1400</td><td data-sort="0.8858618099993691">0.8859</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge breakid glucose fhcp_sat_fhcp001_n66  sat 0.0 0.0 0.07759128399993642 0.0 0.6885275319996254 10 0.31243151699982263 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>breakid</td><td>Glucose</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.07759128399993642">0.0776</td><td data-sort="0.0">0.0000</td><td data-sort="0.6885275319996254">0.6885</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge none cadical-sc2025 fhcp_sat_fhcp001_n66  sat 62.934969693585664 23.078125 0.7944708679997348 0.5 1.1069023849995574 10 0.31243151699982263 0.0 0.0 [5]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="62.934969693585664">62.93</td><td data-sort="23.078125">23.08</td><td data-sort="0.7944708679997348">0.7945</td><td data-sort="0.5">0.5000</td><td data-sort="1.1069023849995574">1.1069</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_g6_split none cpsat fhcp_sat_fhcp001_n66  sat 34.453826791871066 50.15234375 0.5804870420001862 0.2 0.6226775490004002 0 0.042190507000213984 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="34.453826791871066">34.45</td><td data-sort="50.15234375">50.15</td><td data-sort="0.5804870420001862">0.5805</td><td data-sort="0.2">0.2000</td><td data-sort="0.6226775490004002">0.6227</td><td data-sort="0.0">0</td><td data-sort="0.042190507000213984">0.0422</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_v2_edge breakid cadical-sc2025 fhcp_sat_fhcp001_n66  sat 81.50827882630858 23.4453125 0.8220023899998523 0.67 1.4599818449996746 10 0.31243151699982263 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_v2_edge</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="81.50827882630858">81.51</td><td data-sort="23.4453125">23.45</td><td data-sort="0.8220023899998523">0.8220</td><td data-sort="0.67">0.6700</td><td data-sort="1.4599818449996746">1.4600</td><td data-sort="10.0">10</td><td data-sort="0.31243151699982263">0.3124</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge none kissat-public fhcp_sat_fhcp005_n90  sat 33.37806914351214 23.6796875 0.4493968759998097 0.15000000000000002 0.8210747969997101 10 0.3716779209999004 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="33.37806914351214">33.38</td><td data-sort="23.6796875">23.68</td><td data-sort="0.4493968759998097">0.4494</td><td data-sort="0.15000000000000002">0.1500</td><td data-sort="0.8210747969997101">0.8211</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge none ae-kissat-mab fhcp_sat_fhcp005_n90  sat 56.13130434919569 23.73046875 0.42756889899965245 0.24000000000000002 0.7992468199995528 10 0.3716779209999004 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>None</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="56.13130434919569">56.13</td><td data-sort="23.73046875">23.73</td><td data-sort="0.42756889899965245">0.4276</td><td data-sort="0.24000000000000002">0.2400</td><td data-sort="0.7992468199995528">0.7992</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp001_n66 ham_ilp none highs fhcp_sat_fhcp001_n66  sat 98.00724691720855 23.8671875 1.4998890859997118 1.47 1.754144745999838 0 0.2542556600001262 0.0 0.0 [0]" data-status="SAT"><td>fhcp_sat_fhcp001_n66</td><td>ham_ilp</td><td>None</td><td>HiGHS</td><td>fhcp_sat_fhcp001_n66</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="98.00724691720855">98.01</td><td data-sort="23.8671875">23.87</td><td data-sort="1.4998890859997118">1.4999</td><td data-sort="1.47">1.4700</td><td data-sort="1.754144745999838">1.7541</td><td data-sort="0.0">0</td><td data-sort="0.2542556600001262">0.2543</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge breakid kissat-public fhcp_sat_fhcp005_n90  sat 60.137428029227536 24.1328125 0.5154859630001738 0.31 1.4680902410000272 10 0.3716779209999004 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>breakid</td><td>Kissat-public</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="60.137428029227536">60.14</td><td data-sort="24.1328125">24.13</td><td data-sort="0.5154859630001738">0.5155</td><td data-sort="0.31">0.3100</td><td data-sort="1.4680902410000272">1.4681</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge none cadical-sc2025 fhcp_sat_fhcp005_n90  sat 96.38594103779228 40.0625 2.0542414989999997 1.98 2.4259194199999 10 0.3716779209999004 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="96.38594103779228">96.39</td><td data-sort="40.0625">40.06</td><td data-sort="2.0542414989999997">2.0542</td><td data-sort="1.98">1.9800</td><td data-sort="2.4259194199999">2.4259</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge breakid ae-kissat-mab fhcp_sat_fhcp005_n90  sat 62.14024266122483 24.46484375 0.43450103899976966 0.27 1.3772302009997475 10 0.3716779209999004 0.0 0.0 [1]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>breakid</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="62.14024266122483">62.14</td><td data-sort="24.46484375">24.46</td><td data-sort="0.43450103899976966">0.4345</td><td data-sort="0.27">0.2700</td><td data-sort="1.3772302009997475">1.3772</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge breakid cadical-sc2025 fhcp_sat_fhcp005_n90  sat 85.90596430699664 41.48046875 2.025470540999777 1.74 2.9849885489998087 10 0.3716779209999004 0.0 0.0 [5]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="85.90596430699664">85.91</td><td data-sort="41.48046875">41.48</td><td data-sort="2.025470540999777">2.0255</td><td data-sort="1.74">1.7400</td><td data-sort="2.9849885489998087">2.9850</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_g6_split none cpsat fhcp_sat_fhcp005_n90  sat 51.928827256987184 118.515625 0.8858278229999996 0.46 0.927410988000247 0 0.04158316500024739 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="51.928827256987184">51.93</td><td data-sort="118.515625">118.52</td><td data-sort="0.8858278229999996">0.8858</td><td data-sort="0.46">0.4600</td><td data-sort="0.927410988000247">0.9274</td><td data-sort="0.0">0</td><td data-sort="0.04158316500024739">0.0416</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge none glucose fhcp_sat_fhcp005_n90  sat 92.86059882836932 26.96484375 2.8214334530002816 2.6199999999999997 3.193111374000182 10 0.3716779209999004 0.0 0.0 [0]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>None</td><td>Glucose</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="92.86059882836932">92.86</td><td data-sort="26.96484375">26.96</td><td data-sort="2.8214334530002816">2.8214</td><td data-sort="2.6199999999999997">2.6200</td><td data-sort="3.193111374000182">3.1931</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_v2_edge breakid glucose fhcp_sat_fhcp005_n90  sat 91.0645220101841 26.9609375 3.151611557000251 2.8699999999999997 4.115121688000272 10 0.3716779209999004 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_v2_edge</td><td>breakid</td><td>Glucose</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="91.0645220101841">91.06</td><td data-sort="26.9609375">26.96</td><td data-sort="3.151611557000251">3.1516</td><td data-sort="2.8699999999999997">2.8700</td><td data-sort="4.115121688000272">4.1151</td><td data-sort="10.0">10</td><td data-sort="0.3716779209999004">0.3717</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge none kissat-public fhcp_sat_fhcp010_n118  sat 53.91509967689338 33.39453125 0.5007873519998611 0.27 0.908454313999755 10 0.40766696199989383 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="53.91509967689338">53.92</td><td data-sort="33.39453125">33.39</td><td data-sort="0.5007873519998611">0.5008</td><td data-sort="0.27">0.2700</td><td data-sort="0.908454313999755">0.9085</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge none cadical-sc2025 fhcp_sat_fhcp010_n118  sat 94.95642210511038 81.9765625 3.4436849319999965 3.27 3.8513518939998903 10 0.40766696199989383 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="94.95642210511038">94.96</td><td data-sort="81.9765625">81.98</td><td data-sort="3.4436849319999965">3.4437</td><td data-sort="3.27">3.2700</td><td data-sort="3.8513518939998903">3.8514</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge none ae-kissat-mab fhcp_sat_fhcp010_n118  sat 82.24881595795534 31.01953125 0.46201272999996945 0.38 0.8696796919998633 10 0.40766696199989383 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>None</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="82.24881595795534">82.25</td><td data-sort="31.01953125">31.02</td><td data-sort="0.46201272999996945">0.4620</td><td data-sort="0.38">0.3800</td><td data-sort="0.8696796919998633">0.8697</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge breakid kissat-public fhcp_sat_fhcp010_n118  sat 53.090381892229 34.3046875 0.4708950869999171 0.25 1.9704366009996193 10 0.40766696199989383 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>breakid</td><td>Kissat-public</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="53.090381892229">53.09</td><td data-sort="34.3046875">34.30</td><td data-sort="0.4708950869999171">0.4709</td><td data-sort="0.25">0.2500</td><td data-sort="1.9704366009996193">1.9704</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge none glucose fhcp_sat_fhcp010_n118  sat 45.50861168483004 32.9765625 0.6592158910002581 0.3 1.066882853000152 10 0.40766696199989383 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>None</td><td>Glucose</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="45.50861168483004">45.51</td><td data-sort="32.9765625">32.98</td><td data-sort="0.6592158910002581">0.6592</td><td data-sort="0.3">0.3000</td><td data-sort="1.066882853000152">1.0669</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge breakid ae-kissat-mab fhcp_sat_fhcp010_n118  sat 79.35235884607039 30.890625 0.5292848330000197 0.42000000000000004 2.0149526270001843 10 0.40766696199989383 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>breakid</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="79.35235884607039">79.35</td><td data-sort="30.890625">30.89</td><td data-sort="0.5292848330000197">0.5293</td><td data-sort="0.42000000000000004">0.4200</td><td data-sort="2.0149526270001843">2.0150</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge breakid cadical-sc2025 fhcp_sat_fhcp010_n118  sat 90.81018965508365 71.046875 3.2375221450001845 2.94 4.724169058000371 10 0.40766696199989383 0.0 0.0 [0]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="90.81018965508365">90.81</td><td data-sort="71.046875">71.05</td><td data-sort="3.2375221450001845">3.2375</td><td data-sort="2.94">2.9400</td><td data-sort="4.724169058000371">4.7242</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_g6_split none cpsat fhcp_sat_fhcp010_n118  sat 78.96244137801283 118.0859375 0.5192341990000386 0.41 0.558390552000219 0 0.03915635300018039 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="78.96244137801283">78.96</td><td data-sort="118.0859375">118.09</td><td data-sort="0.5192341990000386">0.5192</td><td data-sort="0.41">0.4100</td><td data-sort="0.558390552000219">0.5584</td><td data-sort="0.0">0</td><td data-sort="0.03915635300018039">0.0392</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_v2_edge breakid glucose fhcp_sat_fhcp010_n118  sat 94.21628864645353 33.56640625 0.615604804999748 0.58 2.1755222809997576 10 0.40766696199989383 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_v2_edge</td><td>breakid</td><td>Glucose</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="94.21628864645353">94.22</td><td data-sort="33.56640625">33.57</td><td data-sort="0.615604804999748">0.6156</td><td data-sort="0.58">0.5800</td><td data-sort="2.1755222809997576">2.1755</td><td data-sort="10.0">10</td><td data-sort="0.40766696199989383">0.4077</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge none cadical-sc2025 fhcp_sat_fhcp014_n142  sat 93.67155129722067 80.7265625 4.451725142000214 4.17 4.977617435000411 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="93.67155129722067">93.67</td><td data-sort="80.7265625">80.73</td><td data-sort="4.451725142000214">4.4517</td><td data-sort="4.17">4.1700</td><td data-sort="4.977617435000411">4.9776</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge breakid cadical-sc2025 fhcp_sat_fhcp014_n142  sat 95.9916607611792 80.8984375 4.521226079000371 4.34 6.763023842000621 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="95.9916607611792">95.99</td><td data-sort="80.8984375">80.90</td><td data-sort="4.521226079000371">4.5212</td><td data-sort="4.34">4.3400</td><td data-sort="6.763023842000621">6.7630</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge none kissat-public fhcp_sat_fhcp014_n142  sat 92.3343719047583 51.90625 1.5487190419999024 1.43 2.0746113350000996 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="92.3343719047583">92.33</td><td data-sort="51.90625">51.91</td><td data-sort="1.5487190419999024">1.5487</td><td data-sort="1.43">1.4300</td><td data-sort="2.0746113350000996">2.0746</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge breakid kissat-public fhcp_sat_fhcp014_n142  sat 79.00901837711703 45.92578125 1.5567843080002604 1.23 3.9056883530006417 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>breakid</td><td>Kissat-public</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="79.00901837711703">79.01</td><td data-sort="45.92578125">45.93</td><td data-sort="1.5567843080002604">1.5568</td><td data-sort="1.23">1.2300</td><td data-sort="3.9056883530006417">3.9057</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp010_n118 ham_ilp none highs fhcp_sat_fhcp010_n118  sat 96.81494117307201 49.79296875 22.52751459199999 21.810000000000002 22.758618458 0 0.2311038660000122 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp010_n118</td><td>ham_ilp</td><td>None</td><td>HiGHS</td><td>fhcp_sat_fhcp010_n118</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="96.81494117307201">96.81</td><td data-sort="49.79296875">49.79</td><td data-sort="22.52751459199999">22.5275</td><td data-sort="21.810000000000002">21.8100</td><td data-sort="22.758618458">22.7586</td><td data-sort="0.0">0</td><td data-sort="0.2311038660000122">0.2311</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge none ae-kissat-mab fhcp_sat_fhcp014_n142  sat 90.75230880251898 43.8671875 6.42407898700003 5.83 6.949971280000227 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>None</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="90.75230880251898">90.75</td><td data-sort="43.8671875">43.87</td><td data-sort="6.42407898700003">6.4241</td><td data-sort="5.83">5.8300</td><td data-sort="6.949971280000227">6.9500</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge none glucose fhcp_sat_fhcp014_n142  sat 94.23330658848693 55.21875 4.626814189000015 4.359999999999999 5.152706482000212 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>None</td><td>Glucose</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="94.23330658848693">94.23</td><td data-sort="55.21875">55.22</td><td data-sort="4.626814189000015">4.6268</td><td data-sort="4.359999999999999">4.3600</td><td data-sort="5.152706482000212">5.1527</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge breakid ae-kissat-mab fhcp_sat_fhcp014_n142  sat 96.6072224901032 52.4765625 6.552305135000097 6.33 8.80660242300064 10 0.5258922930001972 0.27999999999999997 70.30859375 [3]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>breakid</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="96.6072224901032">96.61</td><td data-sort="52.4765625">52.48</td><td data-sort="6.552305135000097">6.5523</td><td data-sort="6.33">6.3300</td><td data-sort="8.80660242300064">8.8066</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_g6_split none cpsat fhcp_sat_fhcp014_n142  sat 58.531697557611494 83.82421875 0.5808818370001063 0.34 0.6143383179996817 0 0.03345648099957543 0.0 0.0 [3]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="58.531697557611494">58.53</td><td data-sort="83.82421875">83.82</td><td data-sort="0.5808818370001063">0.5809</td><td data-sort="0.34">0.3400</td><td data-sort="0.6143383179996817">0.6143</td><td data-sort="0.0">0</td><td data-sort="0.03345648099957543">0.0335</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_v2_edge breakid glucose fhcp_sat_fhcp014_n142  sat 97.17926574683283 55.39453125 4.445392714999798 4.32 6.711870931999783 10 0.5258922930001972 0.27999999999999997 70.30859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_v2_edge</td><td>breakid</td><td>Glucose</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="97.17926574683283">97.18</td><td data-sort="55.39453125">55.39</td><td data-sort="4.445392714999798">4.4454</td><td data-sort="4.32">4.3200</td><td data-sort="6.711870931999783">6.7119</td><td data-sort="10.0">10</td><td data-sort="0.5258922930001972">0.5259</td><td data-sort="0.27999999999999997">0.27999999999999997</td><td data-sort="70.30859375">70.31</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp005_n90 ham_ilp none highs fhcp_sat_fhcp005_n90  sat 98.01635219496117 47.82421875 40.92174326200029 40.11 41.165634525000314 0 0.24389126300002317 0.0 0.0 [5]" data-status="SAT"><td>fhcp_sat_fhcp005_n90</td><td>ham_ilp</td><td>None</td><td>HiGHS</td><td>fhcp_sat_fhcp005_n90</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="98.01635219496117">98.02</td><td data-sort="47.82421875">47.82</td><td data-sort="40.92174326200029">40.9217</td><td data-sort="40.11">40.1100</td><td data-sort="41.165634525000314">41.1656</td><td data-sort="0.0">0</td><td data-sort="0.24389126300002317">0.2439</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge none cadical-sc2025 fhcp_sat_fhcp018_n166  sat 97.65747859870972 145.23828125 13.086555359999693 12.78 13.750596595999923 10 0.6640412360002301 0.2 53.5859375 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="97.65747859870972">97.66</td><td data-sort="145.23828125">145.24</td><td data-sort="13.086555359999693">13.0866</td><td data-sort="12.78">12.7800</td><td data-sort="13.750596595999923">13.7506</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge breakid cadical-sc2025 fhcp_sat_fhcp018_n166  sat 97.24752624991021 141.40625 11.105680953000046 10.799999999999999 14.40223605500023 10 0.6640412360002301 0.2 53.5859375 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="97.24752624991021">97.25</td><td data-sort="141.40625">141.41</td><td data-sort="11.105680953000046">11.1057</td><td data-sort="10.799999999999999">10.8000</td><td data-sort="14.40223605500023">14.4022</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp014_n142 ham_ilp none highs fhcp_sat_fhcp014_n142  sat 98.59516406570098 53.234375 31.360564479000004 30.92 31.557103687000108 0 0.19653920800010383 0.0 0.0 [4]" data-status="SAT"><td>fhcp_sat_fhcp014_n142</td><td>ham_ilp</td><td>None</td><td>HiGHS</td><td>fhcp_sat_fhcp014_n142</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="98.59516406570098">98.60</td><td data-sort="53.234375">53.23</td><td data-sort="31.360564479000004">31.3606</td><td data-sort="30.92">30.9200</td><td data-sort="31.557103687000108">31.5571</td><td data-sort="0.0">0</td><td data-sort="0.19653920800010383">0.1965</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge none kissat-public fhcp_sat_fhcp018_n166  sat 92.42625217610413 76.07421875 7.162467204000222 6.62 7.8265084400004525 10 0.6640412360002301 0.2 53.5859375 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="92.42625217610413">92.43</td><td data-sort="76.07421875">76.07</td><td data-sort="7.162467204000222">7.1625</td><td data-sort="6.62">6.6200</td><td data-sort="7.8265084400004525">7.8265</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge none ae-kissat-mab fhcp_sat_fhcp018_n166  sat 95.86027249988427 74.1640625 3.859784562999721 3.7 4.523825798999951 10 0.6640412360002301 0.2 53.5859375 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>None</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="95.86027249988427">95.86</td><td data-sort="74.1640625">74.16</td><td data-sort="3.859784562999721">3.8598</td><td data-sort="3.7">3.7000</td><td data-sort="4.523825798999951">4.5238</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge breakid kissat-public fhcp_sat_fhcp018_n166  sat 93.51164760337956 76.14453125 7.100719718000164 6.64 10.366501816000437 10 0.6640412360002301 0.2 53.5859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>breakid</td><td>Kissat-public</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="93.51164760337956">93.51</td><td data-sort="76.14453125">76.14</td><td data-sort="7.100719718000164">7.1007</td><td data-sort="6.64">6.6400</td><td data-sort="10.366501816000437">10.3665</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge none glucose fhcp_sat_fhcp018_n166  sat 91.3365252293871 62.96484375 3.5582698069997605 3.25 4.222311042999991 10 0.6640412360002301 0.2 53.5859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>None</td><td>Glucose</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="91.3365252293871">91.34</td><td data-sort="62.96484375">62.96</td><td data-sort="3.5582698069997605">3.5583</td><td data-sort="3.25">3.2500</td><td data-sort="4.222311042999991">4.2223</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[4]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge breakid ae-kissat-mab fhcp_sat_fhcp018_n166  sat 88.13127305147279 73.8046875 3.9940419310000834 3.52 7.269322830000419 10 0.6640412360002301 0.2 53.5859375 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>breakid</td><td>AE-Kissat-MAB</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="88.13127305147279">88.13</td><td data-sort="73.8046875">73.80</td><td data-sort="3.9940419310000834">3.9940</td><td data-sort="3.52">3.5200</td><td data-sort="7.269322830000419">7.2693</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_g6_split none cpsat fhcp_sat_fhcp018_n166  sat 15.817384767847997 21.109375 0.4425510349997239 0.06999999999999999 0.4750066579999839 0 0.03245562300025995 0.0 0.0 [5]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="15.817384767847997">15.82</td><td data-sort="21.109375">21.11</td><td data-sort="0.4425510349997239">0.4426</td><td data-sort="0.06999999999999999">0.0700</td><td data-sort="0.4750066579999839">0.4750</td><td data-sort="0.0">0</td><td data-sort="0.03245562300025995">0.0325</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td></tr>
+<tr data-search="fhcp_sat_fhcp018_n166 ham_v2_edge breakid glucose fhcp_sat_fhcp018_n166  sat 84.27425288640497 71.27734375 2.788514782999755 2.35 6.039590921000126 10 0.6640412360002301 0.2 53.5859375 [4]" data-status="SAT"><td>fhcp_sat_fhcp018_n166</td><td>ham_v2_edge</td><td>breakid</td><td>Glucose</td><td>fhcp_sat_fhcp018_n166</td><td></td><td class="status-sat" data-sort="4">SAT</td><td data-sort="84.27425288640497">84.27</td><td data-sort="71.27734375">71.28</td><td data-sort="2.788514782999755">2.7885</td><td data-sort="2.35">2.3500</td><td data-sort="6.039590921000126">6.0396</td><td data-sort="10.0">10</td><td data-sort="0.6640412360002301">0.6640</td><td data-sort="0.2">0.2</td><td data-sort="53.5859375">53.59</td><td>[4]</td><td></td></tr>
+</tbody>
+</table>
+<script>
+(function() {
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  // Make any table.sortable click-to-sort. Rows are reattached via a single
+  // DocumentFragment so sorting thousands of rows is one reflow, not one per row.
+  function makeSortable(table) {
+    const tbody = table.tBodies[0];
+    if (!tbody || !table.tHead) return null;
+    const headers = Array.from(table.tHead.rows[0].cells);
+    let sortCol = -1, sortDir = 1;
+    function sortBy(i, dir) {
+      const numeric = headers[i].dataset.numeric === '1';
+      // Pair each data row with the detail row that follows it (the inline plot)
+      // so they move together and sorting never orphans a plot from its row.
+      const pairs = [];
+      let cur = null;
+      for (const r of Array.from(tbody.rows)) {
+        if (r.classList.contains('detail-row')) { if (cur) cur.detail = r; }
+        else { cur = { row: r, detail: null }; pairs.push(cur); }
+      }
+      pairs.sort((a, b) => dir * compare(a.row, b.row, i, numeric));
+      const frag = document.createDocumentFragment();
+      for (const p of pairs) { frag.appendChild(p.row); if (p.detail) frag.appendChild(p.detail); }
+      tbody.appendChild(frag);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      headers[i].classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+      sortCol = i; sortDir = dir;
+    }
+    headers.forEach((th, i) => {
+      th.tabIndex = 0;
+      th.setAttribute('role', 'button');
+      const run = () => sortBy(i, sortCol === i ? -sortDir : 1);
+      th.addEventListener('click', run);
+      th.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); run(); }
+      });
+    });
+    return sortBy;
+  }
+
+  const resultsTable = document.getElementById('results-table');
+  let statusIdx = -1;
+  if (resultsTable && resultsTable.tHead) {
+    statusIdx = Array.from(resultsTable.tHead.rows[0].cells)
+      .findIndex(h => h.dataset.field === 'status');
+  }
+  document.querySelectorAll('table.sortable').forEach(t => {
+    const sortBy = makeSortable(t);
+    // Default the results table to status order so conflicts/errors/timeouts
+    // sit at the top on load.
+    if (sortBy && t === resultsTable && statusIdx >= 0) sortBy(statusIdx, 1);
+  });
+
+  // Expandable verdict rows: clicking a row with an inline plot toggles the
+  // detail row that follows it.
+  document.querySelectorAll('tr.has-plot').forEach(row => {
+    row.addEventListener('click', () => {
+      const detail = row.nextElementSibling;
+      if (!detail || !detail.classList.contains('detail-row')) return;
+      detail.classList.toggle('hidden');
+      const tg = row.querySelector('.toggle');
+      if (tg) tg.textContent = detail.classList.contains('hidden') ? '\u25B8' : '\u25BE';
+    });
+  });
+
+  if (!resultsTable) return;
+  const tbody = resultsTable.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const total = rows.length;
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const activeStatuses = new Set();
+  let query = '';
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+  function apply() {
+    let visible = 0;
+    for (const row of rows) {
+      const textOk = !query || row.dataset.search.includes(query);
+      const statusOk = activeStatuses.size === 0 || activeStatuses.has(row.dataset.status);
+      const show = textOk && statusOk;
+      if (row.classList.contains('hidden') === show) row.classList.toggle('hidden', !show);
+      if (show) visible++;
+    }
+    updateCount(visible);
+  }
+
+  let filterTimer = null;
+  filterInput.addEventListener('input', function() {
+    query = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(apply, 120);
+  });
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const s = chip.dataset.status;
+      if (activeStatuses.has(s)) { activeStatuses.delete(s); chip.classList.remove('active'); }
+      else { activeStatuses.add(s); chip.classList.add('active'); }
+      apply();
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

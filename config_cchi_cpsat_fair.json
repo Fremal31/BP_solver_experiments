@@ -1,0 +1,107 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+    "cores_used": true,
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "identity_G6": {
+      "type": "G6",
+      "cmd": "/bin/cat",
+      "options": [
+        "{input}"
+      ],
+      "output_mode": "stdout",
+      "enabled": true
+    }
+  },
+  "breakers": {},
+  "solvers": {
+    "CircularCPSAT": {
+      "type": "G6",
+      "cmd": "../formulator/circular_CPSAT/circular_CPSAT",
+      "options": [
+        "--pq={p}/{q}",
+        "--mode=edge",
+        "{input}"
+      ],
+      "parser": "CPSAT",
+      "threads": 12,
+      "enabled": true
+    }
+  },
+  "files": {
+    "reg6_hard_sample": {
+      "path": "problems/reg6_hard_cpsat_sample/",
+      "parameters": [
+        {
+          "p": 13,
+          "q": 2
+        }
+      ],
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 12,
+    "allowed_cores": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.5
+  },
+  "timeout": 1800,
+  "working_dir": "./cchi_work_cpsat",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  "results_csv": "./results/cchi_cpsat_fair.csv",
+  "results_json": "./results/cchi_cpsat_fair.json",
+  "results_jsonl": "./results/cchi_cpsat_fair.jsonl",
+  "results_html": "./results/cchi_cpsat_fair.html",
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./results/cchi_cpsat_fair_plots"
+  }
+}

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs and profiling scratch
+*.log
+/*.svg
+
+# Built / fetched solver binaries and their sources (rebuild via fetch_solvers.sh)
+/ortools/
+/solver_exec/*
+!/solver_exec/fetch_solvers.sh
+!/solver_exec/highs.set
+!/solver_exec/*.py
+
+# Solver working directories — regenerated on every run
+*_work/
+ham_work_*/
+cchi_work*/
+cchi_instances/
+affinity_*/
+
+# Generated result subtrees under configs/
+/configs/results*/
+
+# One-off scratch / scratch run outputs
+/x/
+/x_*/
+/plots/
+/results_test/
+/analysis/
+/results_short_*/

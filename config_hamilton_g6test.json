@@ -1,0 +1,121 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+    "cores_used": true,
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "ham_v2_edge": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT_v2.py",
+      "options": [
+        "{input}",
+        "--all",
+        "--mode",
+        "edge"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_g6_split": {
+      "type": "G6",
+      "cmd": "../formulator/g6_splitter.py",
+      "options": [
+        "{input}",
+        "{output}",
+        "--suffix",
+        ".g6"
+      ],
+      "output_mode": "directory",
+      "enabled": true
+    }
+  },
+  "breakers": {},
+  "solvers": {
+    "CaDiCaL": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [
+        "-f"
+      ],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "CPSAT": {
+      "type": "G6",
+      "cmd": "../solver_exec/hamilton_cpsat.py",
+      "options": [],
+      "parser": "CPSAT",
+      "enabled": true
+    },
+    "HamDirect": {
+      "type": "G6",
+      "cmd": "../formulator/hamilton_direct/hamilton_direct",
+      "options": [
+        "{input}"
+      ],
+      "parser": "SAT",
+      "enabled": true
+    }
+  },
+  "files": {
+    "multi_snark": {
+      "path": "problems/hypo_snarks/Hypohamiltonian_graphs.26.05.sn.cyc5.g6",
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 4,
+    "allowed_cores": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.5
+  },
+  "timeout": 20,
+  "working_dir": "./ham_work_g6test",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  "results_csv": "./results/hamilton_g6test.csv",
+  "results_json": "./results/hamilton_g6test.json",
+  "results_jsonl": "./results/hamilton_g6test.jsonl",
+  "results_html": "./results/hamilton_g6test.html",
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./x"
+  }
+}

@@ -1,0 +1,3 @@
+label,runs,mean_cpu_%,median_cpu_%,p95_cpu_%,max_cpu_%,mean_wall_s,mean_peak_rss_mb
+children-recursive,3,19.4,16.0,47.9,275.7,207.5,169.2
+process-iter,3,7.6,4.0,16.0,351.6,207.3,167.2

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; cursor: pointer; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot svg { max-width: 100%; height: auto; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-20 21:44:57 · 9 results</div>
+<section class="summary"><h2>Summary</h2><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><table class="summary-table"><thead><tr><th>Problem</th><th>Parameters</th><th>Verdict</th><th>Fastest</th><th>Time&nbsp;s</th><th>Agreeing</th><th>Solvers</th></tr></thead><tbody><tr><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+3 inconclusive)</td><td></td></tr><tr><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+3 inconclusive)</td><td></td></tr><tr><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+3 inconclusive)</td><td></td></tr></tbody></table><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table"><thead><tr><th>Method</th><th>Solved</th><th>Timeouts</th><th>Errors</th><th>PAR-2</th><th>Median&nbsp;s</th></tr></thead><tbody><tr><td>TaSSAT [circ_edge]</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr><tr><td>CaDiCaL-SC2025 [circ_edge]</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr><tr><td>Kissat-public [circ_edge]</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr></tbody></table></section>
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<table id="results-table">
+<thead><tr><th data-numeric="0">problem</th><th data-numeric="0">formulator</th><th data-numeric="0">breaker</th><th data-numeric="0">solver</th><th data-numeric="0">parent_problem</th><th data-numeric="0">parameters</th><th data-numeric="0">status</th><th data-numeric="1">cpu_usage_avg</th><th data-numeric="1">memory_peak_mb</th><th data-numeric="1">time</th><th data-numeric="1">cpu_time</th><th data-numeric="1">total_time</th><th data-numeric="1">exit_code</th><th data-numeric="1">conversion_time</th><th data-numeric="1">conversion_cpu_time</th><th data-numeric="1">conversion_memory_mb</th><th data-numeric="1">break_time</th><th data-numeric="1">break_cpu_time</th><th data-numeric="1">break_memory_mb</th><th data-numeric="0">cores_used</th><th data-numeric="1">restarts</th><th data-numeric="1">conflicts</th><th data-numeric="1">decisions</th><th data-numeric="1">propagations</th><th data-numeric="0">error</th><th data-numeric="0">stderr</th></tr></thead>
+<tbody>
+<tr data-search="reg6_n11_n11_0002 circ_edge none tassat reg6_n11_n11_0002 p=13,q=2 timeout 99.49227756326063 2.859375 120.29074309199859 119.68 120.29538429299646 -1 0.00464120099786669 0.0 0.0 0.0 0.0 0.0 [3]"><td>reg6_n11_n11_0002</td><td>circ_edge</td><td>None</td><td>TaSSAT</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.49227756326063">99.49</td><td data-sort="2.859375">2.86</td><td data-sort="120.29074309199859">120.2907</td><td data-sort="119.68">119.6800</td><td data-sort="120.29538429299646">120.2954</td><td data-sort="-1.0">-1</td><td data-sort="0.00464120099786669">0.0046</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge none tassat reg6_n11_n11_0001 p=13,q=2 timeout 99.28395212807501 2.8671875 120.29134360600074 119.42999999999999 120.2969351770007 -1 0.0055915709999680985 0.0 0.0 0.0 0.0 0.0 [4]"><td>reg6_n11_n11_0001</td><td>circ_edge</td><td>None</td><td>TaSSAT</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.28395212807501">99.28</td><td data-sort="2.8671875">2.87</td><td data-sort="120.29134360600074">120.2913</td><td data-sort="119.42999999999999">119.4300</td><td data-sort="120.2969351770007">120.2969</td><td data-sort="-1.0">-1</td><td data-sort="0.0055915709999680985">0.0056</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge none cadical-sc2025 reg6_n11_n11_0000 p=13,q=2 timeout 99.34500207654601 35.73046875 120.3080149999987 119.52 120.31329372399705 -1 0.005278723998344503 0.0 0.0 0.0 0.0 0.0 [2]"><td>reg6_n11_n11_0000</td><td>circ_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.34500207654601">99.35</td><td data-sort="35.73046875">35.73</td><td data-sort="120.3080149999987">120.3080</td><td data-sort="119.52">119.5200</td><td data-sort="120.31329372399705">120.3133</td><td data-sort="-1.0">-1</td><td data-sort="0.005278723998344503">0.0053</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge none tassat reg6_n11_n11_0000 p=13,q=2 timeout 99.48388186902302 3.02734375 120.31094660899907 119.69 120.31622533299742 -1 0.005278723998344503 0.0 0.0 0.0 0.0 0.0 [5]"><td>reg6_n11_n11_0000</td><td>circ_edge</td><td>None</td><td>TaSSAT</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.48388186902302">99.48</td><td data-sort="3.02734375">3.03</td><td data-sort="120.31094660899907">120.3109</td><td data-sort="119.69">119.6900</td><td data-sort="120.31622533299742">120.3162</td><td data-sort="-1.0">-1</td><td data-sort="0.005278723998344503">0.0053</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge none cadical-sc2025 reg6_n11_n11_0002 p=13,q=2 timeout 99.4176706541403 37.3828125 120.31060395299937 119.61 120.31524515399724 -1 0.00464120099786669 0.0 0.0 0.0 0.0 0.0 [0]"><td>reg6_n11_n11_0002</td><td>circ_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.4176706541403">99.42</td><td data-sort="37.3828125">37.38</td><td data-sort="120.31060395299937">120.3106</td><td data-sort="119.61">119.6100</td><td data-sort="120.31524515399724">120.3152</td><td data-sort="-1.0">-1</td><td data-sort="0.00464120099786669">0.0046</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge none cadical-sc2025 reg6_n11_n11_0001 p=13,q=2 timeout 99.06815385937159 37.5625 120.31111447700096 119.19 120.31670604800092 -1 0.0055915709999680985 0.0 0.0 0.0 0.0 0.0 [1]"><td>reg6_n11_n11_0001</td><td>circ_edge</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.06815385937159">99.07</td><td data-sort="37.5625">37.56</td><td data-sort="120.31111447700096">120.3111</td><td data-sort="119.19">119.1900</td><td data-sort="120.31670604800092">120.3167</td><td data-sort="-1.0">-1</td><td data-sort="0.0055915709999680985">0.0056</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge none kissat-public reg6_n11_n11_0002 p=13,q=2 timeout 99.38574205464705 25.7265625 120.20838958400054 119.47 120.21303078499841 -1 0.00464120099786669 0.0 0.0 0.0 0.0 0.0 [2]"><td>reg6_n11_n11_0002</td><td>circ_edge</td><td>None</td><td>Kissat-public</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.38574205464705">99.39</td><td data-sort="25.7265625">25.73</td><td data-sort="120.20838958400054">120.2084</td><td data-sort="119.47">119.4700</td><td data-sort="120.21303078499841">120.2130</td><td data-sort="-1.0">-1</td><td data-sort="0.00464120099786669">0.0046</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge none kissat-public reg6_n11_n11_0000 p=13,q=2 timeout 99.43380938161866 24.765625 120.30113373300264 119.61999999999999 120.30641245700099 -1 0.005278723998344503 0.0 0.0 0.0 0.0 0.0 [3]"><td>reg6_n11_n11_0000</td><td>circ_edge</td><td>None</td><td>Kissat-public</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.43380938161866">99.43</td><td data-sort="24.765625">24.77</td><td data-sort="120.30113373300264">120.3011</td><td data-sort="119.61999999999999">119.6200</td><td data-sort="120.30641245700099">120.3064</td><td data-sort="-1.0">-1</td><td data-sort="0.005278723998344503">0.0053</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge none kissat-public reg6_n11_n11_0001 p=13,q=2 timeout 99.2985212874624 23.74609375 120.30390629299654 119.46 120.30949786399651 -1 0.0055915709999680985 0.0 0.0 0.0 0.0 0.0 [4]"><td>reg6_n11_n11_0001</td><td>circ_edge</td><td>None</td><td>Kissat-public</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.2985212874624">99.30</td><td data-sort="23.74609375">23.75</td><td data-sort="120.30390629299654">120.3039</td><td data-sort="119.46">119.4600</td><td data-sort="120.30949786399651">120.3095</td><td data-sort="-1.0">-1</td><td data-sort="0.0055915709999680985">0.0056</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+</tbody>
+</table>
+
+<script>
+(function() {
+  const table = document.getElementById('results-table');
+  if (!table) return;
+  const tbody = table.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const headers = Array.from(table.tHead.rows[0].cells);
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const total = rows.length;
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+
+  let filterTimer = null;
+  function applyFilter(q) {
+    let visible = 0;
+    for (const row of rows) {
+      const match = !q || row.dataset.search.includes(q);
+      row.classList.toggle('hidden', !match);
+      if (match) visible++;
+    }
+    updateCount(visible);
+  }
+  filterInput.addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(() => applyFilter(q), 120);
+  });
+
+  let sortState = { col: -1, dir: 1 };
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  headers.forEach((th, i) => {
+    th.addEventListener('click', () => {
+      const dir = (sortState.col === i) ? -sortState.dir : 1;
+      sortState = { col: i, dir };
+      const numeric = th.dataset.numeric === '1';
+      const sorted = rows.slice().sort((a, b) => dir * compare(a, b, i, numeric));
+      for (const r of sorted) tbody.appendChild(r);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      th.classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

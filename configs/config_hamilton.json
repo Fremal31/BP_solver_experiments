@@ -1,0 +1,131 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+
+    "status": true,
+
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+
+    "cores_used": true,
+
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "branches": true,
+      "decisions": true,
+      "propagations": true
+    },
+
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+
+  "formulators": {
+    "hamilton_log_SAT": {
+      "type": "SAT",
+      "cmd": "./../../formulator/hamilton_log_SAT.py",
+      "enabled": true,
+      "options": ["--mode={mode}", "{input}", "{output}"],
+      "output_mode": "directory"
+    }
+  },
+
+  "breakers": {
+    "breakid": {"type": "SAT", "cmd": "./../breakid/breakid", "enabled": false, "options": []}
+  },
+
+  "solvers": {
+    "Glucose":     {"type": "SAT", "cmd": "./../../solver_exec/glucose_static", "enabled": true,  "parser": "Glucose"},
+    "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
+    "kissat_cmd":  {"type": "SAT", "cmd": "kissat",  "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"}
+  },
+
+  "files": {
+    "cubic_n10": {
+      "path": "./../problems/cubic_small/cub3_n10.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_n12": {
+      "path": "./../problems/cubic_small/cub3_n12.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_n14": {
+      "path": "./../problems/cubic_small/cub3_n14.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_n16": {
+      "path": "./../problems/cubic_small/cub3_n16.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_n18": {
+      "path": "./../problems/cubic_small/cub3_n18.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_n20": {
+      "path": "./../problems/cubic_small/cub3_n20.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "hypo_snarks": {
+      "path": "./../problems/hypo_snarks/Hypohamiltonian_graphs.26.05.sn.cyc5.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    },
+    "cubic_girth9_n58": {
+      "path": "./../problems/cubic/cub58g9.g6",
+      "enabled": true,
+      "parameters": [{"mode": "cycle"}]
+    }
+  },
+
+  "triplet_mode": false,
+
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": [6, 7, 8, 9, 10, 11],
+    "ensure_cleanup_on_crash": false
+  },
+
+  "timeout": 60,
+  "working_dir": "/tmp/hamilton",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+
+  "results_csv":   "./results_hamilton/results.csv",
+  "results_json":  "./results_hamilton/results.json",
+  "results_jsonl": "./results_hamilton/results.jsonl",
+  "results_html": "./results_hamilton/results.html",
+
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./results_hamilton/plots"
+  }
+}

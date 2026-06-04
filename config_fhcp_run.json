@@ -1,0 +1,172 @@
+{
+ "_comment": "Curated Hamilton showcase (thesis Ch.9/10): 15 graphs spanning short SAT (cubic), short UNSAT (hypohamiltonian snarks), trivial SAT (unique-Hamiltonian) and the polyhedral medium->hard core. Full roster. Pinned to the 6 physical cores (allowed_cores 0-5, no SMT siblings) so per-solver timing is clean while still ~6x faster than single-threaded. Generated from config_practical.json.",
+ "metrics_measured": {
+  "problem": true,
+  "formulator": true,
+  "breaker": true,
+  "solver": true,
+  "parent_problem": true,
+  "parameters": true,
+  "status": true,
+  "cpu_usage_avg": true,
+  "memory_peak_mb": true,
+  "time": true,
+  "cpu_time": true,
+  "total_time": true,
+  "exit_code": true,
+  "conversion": {
+   "conversion_time": true,
+   "conversion_cpu_time": true,
+   "conversion_memory_mb": true
+  },
+  "cores_used": true,
+  "error": true,
+  "stderr": false,
+  "stdout": false
+ },
+ "formulators": {
+  "ham_v2_edge": {
+   "type": "SAT",
+   "cmd": "../formulator/hamilton_SAT_v2.py",
+   "options": [
+    "{input}",
+    "--all",
+    "--mode",
+    "edge"
+   ],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  },
+  "ham_g6_split": {
+   "type": "G6",
+   "cmd": "../formulator/g6_splitter.py",
+   "options": [
+    "{input}",
+    "{output}",
+    "--suffix",
+    ".g6"
+   ],
+   "output_mode": "directory",
+   "enabled": true
+  },
+  "ham_ilp": {
+   "type": "ILP",
+   "cmd": "../formulator/hamilton_ILP.py",
+   "options": [
+    "{input}",
+    "--all"
+   ],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  }
+ },
+ "breakers": {
+  "breakid": {
+   "type": "SAT",
+   "cmd": "solver_exec/breakid",
+   "options": [
+    "{input}"
+   ],
+   "enabled": true
+  }
+ },
+ "solvers": {
+  "CaDiCaL-SC2025": {
+   "type": "SAT",
+   "cmd": "solver_exec/cadical_sc2025",
+   "options": [
+    "-f"
+   ],
+   "parser": "CaDiCaL",
+   "enabled": true
+  },
+  "Kissat-public": {
+   "type": "SAT",
+   "cmd": "solver_exec/kissat_sc2025",
+   "options": [
+    "-n",
+    "{input}"
+   ],
+   "parser": "Kissat",
+   "enabled": true
+  },
+  "AE-Kissat-MAB": {
+   "type": "SAT",
+   "cmd": "solver_exec/ae_kissat_mab",
+   "options": [
+    "-n",
+    "{input}"
+   ],
+   "parser": "Kissat",
+   "enabled": true
+  },
+  "Glucose": {
+   "type": "SAT",
+   "cmd": "solver_exec/glucose",
+   "options": [],
+   "parser": "Glucose",
+   "enabled": true
+  },
+  "CPSAT": {
+   "type": "G6",
+   "cmd": "../solver_exec/hamilton_cpsat.py",
+   "options": [],
+   "parser": "CPSAT",
+   "enabled": true
+  },
+  "HamDirect": {
+   "type": "G6",
+   "cmd": "../formulator/hamilton_direct/hamilton_direct",
+   "options": [
+    "{input}"
+   ],
+   "parser": "SAT",
+   "enabled": true
+  },
+  "HiGHS": {
+   "type": "ILP",
+   "cmd": "solver_exec/highs",
+   "options": [],
+   "parser": "Highs",
+   "enabled": true
+  }
+ },
+ "files": {
+  "fhcp_sat": {
+   "path": "problems/fhcp_sat/",
+   "enabled": true
+  },
+  "gp_unsat": {
+   "path": "problems/gp_unsat/",
+   "enabled": true
+  }
+ },
+ "triplet_mode": false,
+ "threading": {
+  "max_threads": 6,
+  "allowed_cores": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "ensure_cleanup_on_crash": false,
+  "monitor_poll_interval": 0.5
+ },
+ "timeout": 120,
+ "working_dir": "./fhcp_run_work",
+ "delete_working_dir": true,
+ "use_hardlink": true,
+ "results_csv": "results/fhcp_run.csv",
+ "results_json": "results/fhcp_run.json",
+ "results_jsonl": "results/fhcp_run.jsonl",
+ "results_html": "results/fhcp_run.html",
+ "visualization": {
+  "enabled": false,
+  "output_dir": "./x",
+  "per_problem": false,
+  "comparison": false
+ }
+}

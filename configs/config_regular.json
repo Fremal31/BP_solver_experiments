@@ -1,0 +1,152 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+
+    "status": true,
+
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+
+    "cores_used": true,
+
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+
+  "triplets": [
+    {
+        "problem": "reg6",
+        "formulator": "circular_SAT_edge",
+        "breaker": "satsuma",
+        "solver": "CaDiCaL-SC2025"
+    }
+    ],
+  "formulators": {
+    "circular_SAT_edge": {
+      "type": "SAT",
+      "cmd": "../../formulator/circular_SAT/circular_SAT",
+      "options": ["--pq={p}/{q}", "--mode=edge", "{input}", "{output}"],
+      "output_mode": "directory",
+      "enabled": true
+    },
+    "identity_G6": {
+      "type": "G6",
+      "cmd": "/bin/cat",
+      "options": ["{input}"],
+      "output_mode": "stdout",
+      "enabled": true
+    }
+  },
+
+  "breakers": {
+    "breakid": {"type": "SAT", "cmd": "../solver_exec/breakid", "options": [], "threads": 1, "enabled": false},
+    "satsuma": {"type": "SAT", "cmd": "../solver_exec/satsuma", "options": ["fix", "{input}"], "threads": 1, "enabled": false}
+  },
+
+  "solvers": {
+    "AE-Kissat-MAB":  {"type": "SAT", "cmd": "../solver_exec/ae_kissat_mab",  "options": ["-n", "{input}"], "parser": "Kissat", "enabled": true},
+    "CaDiCaL-SC2025": {"type": "SAT", "cmd": "../solver_exec/cadical_sc2025", "options": ["-f"],            "parser": "CaDiCaL", "enabled": false},
+    "Kissat-public":  {"type": "SAT", "cmd": "../solver_exec/kissat_sc2025",  "options": ["-n", "{input}"], "parser": "Kissat", "enabled": false},
+    "TaSSAT":         {"type": "SAT", "cmd": "../solver_exec/tassat",         "options": ["{input}"],       "parser": "Kissat", "enabled": true},
+    "Glucose":        {"type": "SAT", "cmd": "../solver_exec/glucose",        "options": [],                "parser": "Glucose", "enabled": false},
+
+    "CircularCPSAT": {
+      "type": "G6",
+      "cmd": "../../formulator/circular_CPSAT/circular_CPSAT",
+      "options": ["--pq={p}/{q}", "--mode=edge", "{input}"],
+      "parser": "CPSAT",
+      "enabled": true
+    }
+  },
+
+  "files": {
+    "reg4": {
+      "path": "./../problems/reg4",
+      "enabled": false,
+      "parameters": [
+        {"p": 4,  "q": 1},
+        {"p": 9,  "q": 2},
+        {"p": 5,  "q": 1}
+      ]
+    },
+    "reg5": {
+      "path": "./../problems/reg5",
+      "enabled": false,
+      "parameters": [
+        {"p": 5,  "q": 1},
+        {"p": 11, "q": 2},
+        {"p": 6,  "q": 1}
+      ]
+    },
+    "reg6": {
+      "path": "./../problems/reg6",
+      "enabled": false,
+      "parameters": [
+        
+        {"p": 13, "q": 2}
+      ]
+    },
+    "reg6_hard": {
+      "path": "./../problems/reg6_hard",
+      "enabled": true,
+      "parameters": [
+        
+        {"p": 13, "q": 2}
+      ]
+    }
+    
+  },
+
+  "triplet_mode": false,
+
+  "threading": {
+    "max_threads": 64,
+    "allowed_cores": null,
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.1
+  },
+
+  "timeout": 1000,
+  "working_dir": "/tmp/regular",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+
+  "results_csv":   "./results_regular/results.csv",
+  "results_json":  "./results_regular/results.json",
+  "results_jsonl": "./results_regular/results.jsonl",
+  "results_html": "./results_regular/results.html",
+
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./results_regular/plots"
+  }
+}
