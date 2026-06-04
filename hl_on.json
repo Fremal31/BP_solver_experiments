@@ -1,0 +1,162 @@
+{
+  "_comment": "Scheduling workload for practical-use experiments (Ch.10.4). baSAT encoding only (CPU-bound, completing in ~5-30s), 3 single-core SAT solvers, no breaker. Driven by bench_monitor.py per arm; only threading/cores/hardlink + paths change per arm.",
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "cores_used": true,
+    "error": true,
+    "stderr": false,
+    "stdout": false
+  },
+  "formulators": {
+    "ham_pos_naive": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT.py",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_v2_edge": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT_v2.py",
+      "options": [
+        "{input}",
+        "--all",
+        "--mode",
+        "edge"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": false
+    },
+    "ham_baSAT": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_baSAT/hamilton_baSAT",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": false
+    },
+    "ham_ilp": {
+      "type": "ILP",
+      "cmd": "../formulator/hamilton_ILP.py",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": false
+    },
+    "ham_g6_split": {
+      "type": "G6",
+      "cmd": "../formulator/g6_splitter.py",
+      "options": [
+        "{input}",
+        "{output}",
+        "--suffix",
+        ".g6"
+      ],
+      "output_mode": "directory",
+      "enabled": false
+    }
+  },
+  "breakers": {},
+  "solvers": {
+    "CaDiCaL": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "Kissat_MAB": {
+      "type": "SAT",
+      "cmd": "solver_exec/kissat_sc2025",
+      "options": [
+        "-n"
+      ],
+      "enabled": true
+    },
+    "Glucose": {
+      "type": "SAT",
+      "cmd": "solver_exec/glucose",
+      "options": [],
+      "parser": "Glucose",
+      "enabled": true
+    },
+    "HiGHS": {
+      "type": "ILP",
+      "cmd": "solver_exec/highs",
+      "options": [],
+      "parser": "Highs",
+      "enabled": false
+    },
+    "CPSAT": {
+      "type": "G6",
+      "cmd": "../solver_exec/hamilton_cpsat.py",
+      "options": [],
+      "parser": "CPSAT",
+      "enabled": false
+    },
+    "HamDirect": {
+      "type": "G6",
+      "cmd": "../formulator/hamilton_direct/hamilton_direct",
+      "options": [
+        "{input}"
+      ],
+      "parser": "SAT",
+      "enabled": false
+    }
+  },
+  "files": {
+    "cubic": {
+      "path": "problems/ham_sched/cubic/",
+      "enabled": true
+    },
+    "snark": {
+      "path": "problems/ham_sched/snark/",
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": null,
+    "ensure_cleanup_on_crash": false,
+    "monitor_poll_interval": 0.5
+  },
+  "timeout": 25,
+  "working_dir": "./hl_work_on",
+  "delete_working_dir": false,
+  "use_hardlink": true,
+  "results_csv": "./results/hl_on.csv",
+  "results_json": "./results/hl_on.json",
+  "results_jsonl": "./results/hl_on.jsonl",
+  "results_html": "./results/hl_on.html",
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./practical_plots",
+    "per_problem": false,
+    "comparison": false
+  }
+}

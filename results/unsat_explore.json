@@ -1,0 +1,1862 @@
+{
+  "unsat_explore_gp11_n22": {
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp11_n22",
+            "parent_problem": "unsat_explore_gp11_n22",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.06416068199996516,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02458291899984033,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.0887436009998055
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp11_n22",
+            "parent_problem": "unsat_explore_gp11_n22",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.06416068199996516,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 54.73255747546574,
+            "memory_peak_mb": 110.359375,
+            "time": 1.5164648579998357,
+            "cpu_time": 0.83,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.5806255399998008
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp11_n22",
+            "parent_problem": "unsat_explore_gp11_n22",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3714288900000611,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.08458204699991256,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.45601093699997364
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp17_n34": {
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp17_n34",
+            "parent_problem": "unsat_explore_gp17_n34",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.08565016500006095,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 63.87077766439514,
+            "memory_peak_mb": 3.26171875,
+            "time": 0.12525289800032624,
+            "cpu_time": 0.08,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.2109030630003872
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp17_n34",
+            "parent_problem": "unsat_explore_gp17_n34",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.08565016500006095,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 70.40985556809308,
+            "memory_peak_mb": 110.859375,
+            "time": 1.3918506039999556,
+            "cpu_time": 0.98,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.4775007690000166
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp17_n34",
+            "parent_problem": "unsat_explore_gp17_n34",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3727156250001826,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 20.95627278370148,
+            "memory_peak_mb": 5.8046875,
+            "time": 0.47718409200024325,
+            "cpu_time": 0.1,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.8498997170004259
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp29_n58": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp29_n58",
+            "parent_problem": "unsat_explore_gp29_n58",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05693643199992948,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 108.39483476207701,
+            "memory_peak_mb": 116.0546875,
+            "time": 1.374604244999773,
+            "cpu_time": 1.4900000000000002,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.4315406769997026
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp29_n58",
+            "parent_problem": "unsat_explore_gp29_n58",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05693643199992948,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 86.58831293127439,
+            "memory_peak_mb": 3.51953125,
+            "time": 60.27372313099977,
+            "cpu_time": 52.19,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.3306595629997
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp29_n58",
+            "parent_problem": "unsat_explore_gp29_n58",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3805399490001946,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 53.644309282445626,
+            "memory_peak_mb": 13.63671875,
+            "time": 11.091577242000312,
+            "cpu_time": 5.949999999999999,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 11.472117191000507
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp23_n46": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp23_n46",
+            "parent_problem": "unsat_explore_gp23_n46",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09999978599989845,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 52.662300276960806,
+            "memory_peak_mb": 112.59765625,
+            "time": 1.6330467819998375,
+            "cpu_time": 0.86,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.733046567999736
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp23_n46",
+            "parent_problem": "unsat_explore_gp23_n46",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09999978599989845,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 62.89129773903069,
+            "memory_peak_mb": 3.38671875,
+            "time": 7.091601159999755,
+            "cpu_time": 4.46,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 7.191600945999653
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp23_n46",
+            "parent_problem": "unsat_explore_gp23_n46",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3850846589998582,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 61.242168772301945,
+            "memory_peak_mb": 8.48828125,
+            "time": 3.151423338999848,
+            "cpu_time": 1.93,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 3.5365079979997063
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp35_n70": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp35_n70",
+            "parent_problem": "unsat_explore_gp35_n70",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0806992889997673,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 75.6561102387943,
+            "memory_peak_mb": 126.7421875,
+            "time": 1.691865991999748,
+            "cpu_time": 1.28,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.7725652809995154
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp35_n70",
+            "parent_problem": "unsat_explore_gp35_n70",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0806992889997673,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 96.5620139171944,
+            "memory_peak_mb": 3.53515625,
+            "time": 60.261792023,
+            "cpu_time": 58.190000000000005,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.342491311999765
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp35_n70",
+            "parent_problem": "unsat_explore_gp35_n70",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.6309922239997832,
+            "conversion_cpu_time": 0.36,
+            "conversion_memory_mb": 33.80078125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 81.33724213364818,
+            "memory_peak_mb": 15.453125,
+            "time": 24.933227963000263,
+            "cpu_time": 20.28,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 25.564220187000046
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp41_n82": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp41_n82",
+            "parent_problem": "unsat_explore_gp41_n82",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.048184998000124324,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 241.35250200520994,
+            "memory_peak_mb": 144.1796875,
+            "time": 2.3326876469996023,
+            "cpu_time": 5.63,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.3808726449997266
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp41_n82",
+            "parent_problem": "unsat_explore_gp41_n82",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.048184998000124324,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 87.07724529467491,
+            "memory_peak_mb": 3.53125,
+            "time": 60.26832822100005,
+            "cpu_time": 52.48,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.31651321900017
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp41_n82",
+            "parent_problem": "unsat_explore_gp41_n82",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.6667105299998184,
+            "conversion_cpu_time": 0.38,
+            "conversion_memory_mb": 34.16015625,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 87.32402045179643,
+            "memory_peak_mb": 24.17578125,
+            "time": 55.90672503099995,
+            "cpu_time": 48.81999999999999,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 56.57343556099977
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp47_n94": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp47_n94",
+            "parent_problem": "unsat_explore_gp47_n94",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.057415156999923056,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 258.11329778124446,
+            "memory_peak_mb": 147.26171875,
+            "time": 2.2896921820001808,
+            "cpu_time": 5.91,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.347107339000104
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp47_n94",
+            "parent_problem": "unsat_explore_gp47_n94",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.057415156999923056,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 90.67409339751313,
+            "memory_peak_mb": 3.5390625,
+            "time": 60.2707983639998,
+            "cpu_time": 54.65,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.328213520999725
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp47_n94",
+            "parent_problem": "unsat_explore_gp47_n94",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5614411120000113,
+            "conversion_cpu_time": 0.44,
+            "conversion_memory_mb": 33.97265625,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 89.51962533772507,
+            "memory_peak_mb": 26.046875,
+            "time": 60.266114604999984,
+            "cpu_time": 53.949999999999996,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.827555716999996
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp53_n106": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp53_n106",
+            "parent_problem": "unsat_explore_gp53_n106",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.055985341999985394,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 358.05693789817093,
+            "memory_peak_mb": 155.66796875,
+            "time": 3.074929943999905,
+            "cpu_time": 11.010000000000002,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 3.1309152859998903
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp53_n106",
+            "parent_problem": "unsat_explore_gp53_n106",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.055985341999985394,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 85.34121324457851,
+            "memory_peak_mb": 3.5546875,
+            "time": 60.27568397999994,
+            "cpu_time": 51.44,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.331669321999925
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp53_n106",
+            "parent_problem": "unsat_explore_gp53_n106",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.65002576400002,
+            "conversion_cpu_time": 0.39999999999999997,
+            "conversion_memory_mb": 53.41796875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 86.75512633861497,
+            "memory_peak_mb": 29.73828125,
+            "time": 60.27309532799973,
+            "cpu_time": 52.29,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.92312109199975
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp59_n118": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp59_n118",
+            "parent_problem": "unsat_explore_gp59_n118",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05231597200008764,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 333.24170914435297,
+            "memory_peak_mb": 164.98828125,
+            "time": 4.012102817000141,
+            "cpu_time": 13.370000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 4.064418789000229
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp59_n118",
+            "parent_problem": "unsat_explore_gp59_n118",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05231597200008764,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 92.89076196854622,
+            "memory_peak_mb": 3.5546875,
+            "time": 60.26433502500004,
+            "cpu_time": 55.980000000000004,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.316650997000124
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp59_n118",
+            "parent_problem": "unsat_explore_gp59_n118",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.6084823930000312,
+            "conversion_cpu_time": 0.45,
+            "conversion_memory_mb": 58.4140625,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 86.33512567900566,
+            "memory_peak_mb": 40.546875,
+            "time": 60.27674088699996,
+            "cpu_time": 52.04,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.88522327999999
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp65_n130": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp65_n130",
+            "parent_problem": "unsat_explore_gp65_n130",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.047644265000144514,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 347.96104338739326,
+            "memory_peak_mb": 163.19140625,
+            "time": 3.020453064999856,
+            "cpu_time": 10.51,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 3.0680973300000005
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp65_n130",
+            "parent_problem": "unsat_explore_gp65_n130",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.047644265000144514,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 86.40527577897552,
+            "memory_peak_mb": 3.5546875,
+            "time": 60.26252393799996,
+            "cpu_time": 52.07,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.3101682030001
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp65_n130",
+            "parent_problem": "unsat_explore_gp65_n130",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.7903417049997188,
+            "conversion_cpu_time": 0.27999999999999997,
+            "conversion_memory_mb": 51.54296875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 85.67641395858405,
+            "memory_peak_mb": 46.1640625,
+            "time": 60.26162582500001,
+            "cpu_time": 51.63,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 61.05196752999973
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.4099687040002209,
+            "conversion_cpu_time": 0.12,
+            "conversion_memory_mb": 20.453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.24647189899997102,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.6564406030001919
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.059113556999818684,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.028512824999779696,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.08762638199959838
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.059113556999818684,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 44.4977597724262,
+            "memory_peak_mb": 111.015625,
+            "time": 1.977627647999725,
+            "cpu_time": 0.88,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.0367412049995437
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.31058084100004635,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 29.1171875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.09713386700013871,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.40771470800018506
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05157850100022188,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0409775980001541,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.09255609900037598
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05157850100022188,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 28.86989172136397,
+            "memory_peak_mb": 94.7421875,
+            "time": 2.493947697999829,
+            "cpu_time": 0.72,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.545526199000051
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3266734339999857,
+            "conversion_cpu_time": 0.06,
+            "conversion_memory_mb": 17.51953125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.285792455000319,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.6124658890003047
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.04723645900003248,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03710570099974575,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.08434215999977823
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.04723645900003248,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.167211847622745,
+            "memory_peak_mb": 110.3515625,
+            "time": 2.6532227190000413,
+            "cpu_time": 0.88,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.7004591780000737
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3345071970002209,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.3018915669999842,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.6363987640002051
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09613214899991362,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.028229177999946842,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.12436132699986047
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0003",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09613214899991362,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.658701361074364,
+            "memory_peak_mb": 111.11328125,
+            "time": 2.4659299570002986,
+            "cpu_time": 0.83,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.5620621060002122
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.31902263799975117,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.20494847700001628,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.5239711149997675
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.059309364999990066,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.027609304999714368,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.08691866999970443
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0004",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.059309364999990066,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 47.501475619451995,
+            "memory_peak_mb": 110.81640625,
+            "time": 1.9788858929996422,
+            "cpu_time": 0.94,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 2.0381952579996323
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp71_n142": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp71_n142",
+            "parent_problem": "unsat_explore_gp71_n142",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05852902400010862,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 404.2535232418353,
+            "memory_peak_mb": 184.10546875,
+            "time": 7.571981006999977,
+            "cpu_time": 30.610000000000003,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 7.630510031000085
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp71_n142",
+            "parent_problem": "unsat_explore_gp71_n142",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.05852902400010862,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 87.78399316206136,
+            "memory_peak_mb": 3.49609375,
+            "time": 60.261555774000044,
+            "cpu_time": 52.9,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.32008479800015
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp71_n142",
+            "parent_problem": "unsat_explore_gp71_n142",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.7868617730000551,
+            "conversion_cpu_time": 0.33999999999999997,
+            "conversion_memory_mb": 61.578125,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 87.8779282337226,
+            "memory_peak_mb": 54.359375,
+            "time": 60.219899425999756,
+            "cpu_time": 52.919999999999995,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 61.00676119899981
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.26721663999978773,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 16.571425894769863,
+            "memory_peak_mb": 4.2734375,
+            "time": 0.18103451199976917,
+            "cpu_time": 0.03,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.4482511519995569
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.055132760999640595,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02671627499967144,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.08184903599931204
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0005",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.055132760999640595,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 53.04012084923265,
+            "memory_peak_mb": 97.90234375,
+            "time": 1.4894385370002965,
+            "cpu_time": 0.79,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.544571297999937
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.27933496600007857,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.1307691359997989,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.41010410199987746
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.07136935200014705,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.029670092999822373,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.10103944499996942
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0006",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.07136935200014705,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 54.14730574958292,
+            "memory_peak_mb": 54.76171875,
+            "time": 0.9049388389998967,
+            "cpu_time": 0.49,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.9763081910000437
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007": {
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.2468202149998433,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.15410170900031517,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.40092192400015847
+          }
+        }
+      }
+    },
+    "ham_g6_split": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.04688769299991691,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02274490899981174,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.06963260199972865
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parent_problem": "unsat_explore_snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0007",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.04688769299991691,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 55.56568064297765,
+            "memory_peak_mb": 86.99609375,
+            "time": 1.2957638450002378,
+            "cpu_time": 0.72,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.3426515380001547
+          }
+        }
+      }
+    }
+  },
+  "unsat_explore_gp77_n154": {
+    "ham_g6_split": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unsat_explore_gp77_n154",
+            "parent_problem": "unsat_explore_gp77_n154",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09605075999979817,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 429.75159907239834,
+            "memory_peak_mb": 199.43359375,
+            "time": 10.252434219000406,
+            "cpu_time": 44.06,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 10.348484979000204
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unsat_explore_gp77_n154",
+            "parent_problem": "unsat_explore_gp77_n154",
+            "parameters": "",
+            "formulator": "ham_g6_split",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.09605075999979817,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 92.64446016743246,
+            "memory_peak_mb": 3.578125,
+            "time": 60.26264268700015,
+            "cpu_time": 55.83,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.35869344699995
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "Kissat-public": {
+        "None": {
+          "none": {
+            "solver": "Kissat-public",
+            "problem": "unsat_explore_gp77_n154",
+            "parent_problem": "unsat_explore_gp77_n154",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.7507752220003567,
+            "conversion_cpu_time": 0.3,
+            "conversion_memory_mb": 50.8359375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 89.07897748344507,
+            "memory_peak_mb": 68.4609375,
+            "time": 60.249905776000105,
+            "cpu_time": 53.67,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 61.00068099800046
+          }
+        }
+      }
+    }
+  }
+}

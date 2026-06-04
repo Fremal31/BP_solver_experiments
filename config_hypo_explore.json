@@ -1,0 +1,109 @@
+{
+ "_comment": "Curated Hamilton showcase (thesis Ch.9/10): 15 graphs spanning short SAT (cubic), short UNSAT (hypohamiltonian snarks), trivial SAT (unique-Hamiltonian) and the polyhedral medium->hard core. Full roster. Pinned to the 6 physical cores (allowed_cores 0-5, no SMT siblings) so per-solver timing is clean while still ~6x faster than single-threaded. Generated from config_practical.json.",
+ "metrics_measured": {
+  "problem": true,
+  "formulator": true,
+  "breaker": true,
+  "solver": true,
+  "parent_problem": true,
+  "parameters": true,
+  "status": true,
+  "cpu_usage_avg": true,
+  "memory_peak_mb": true,
+  "time": true,
+  "cpu_time": true,
+  "total_time": true,
+  "exit_code": true,
+  "conversion": {
+   "conversion_time": true,
+   "conversion_cpu_time": true,
+   "conversion_memory_mb": true
+  },
+  "cores_used": true,
+  "error": true,
+  "stderr": false,
+  "stdout": false
+ },
+ "formulators": {
+  "ham_v2_edge": {
+   "type": "SAT",
+   "cmd": "../formulator/hamilton_SAT_v2.py",
+   "options": [
+    "{input}",
+    "--all",
+    "--mode",
+    "edge"
+   ],
+   "output_mode": "stdout_multi",
+   "enabled": true
+  },
+  "ham_g6_split": {
+   "type": "G6",
+   "cmd": "../formulator/g6_splitter.py",
+   "options": [
+    "{input}",
+    "{output}",
+    "--suffix",
+    ".g6"
+   ],
+   "output_mode": "directory",
+   "enabled": true
+  }
+ },
+ "breakers": {},
+ "solvers": {
+  "Kissat-public": {
+   "type": "SAT",
+   "cmd": "solver_exec/kissat_sc2025",
+   "options": [
+    "-n",
+    "{input}"
+   ],
+   "parser": "Kissat",
+   "enabled": true
+  },
+  "CPSAT": {
+   "type": "G6",
+   "cmd": "../solver_exec/hamilton_cpsat.py",
+   "options": [],
+   "parser": "CPSAT",
+   "enabled": true
+  },
+  "HamDirect": {
+   "type": "G6",
+   "cmd": "../formulator/hamilton_direct/hamilton_direct",
+   "options": [
+    "{input}"
+   ],
+   "parser": "SAT",
+   "enabled": true
+  }
+ },
+ "files": {
+  "hypo_explore": {
+   "path": "problems/hypo_explore/",
+   "enabled": true
+  }
+ },
+ "triplet_mode": false,
+ "threading": {
+  "max_threads": 12,
+  "allowed_cores": null,
+  "ensure_cleanup_on_crash": false,
+  "monitor_poll_interval": 0.5
+ },
+ "timeout": 60,
+ "working_dir": "./hypo_explore_work",
+ "delete_working_dir": true,
+ "use_hardlink": true,
+ "results_csv": "results/hypo_explore.csv",
+ "results_json": "results/hypo_explore.json",
+ "results_jsonl": "results/hypo_explore.jsonl",
+ "results_html": "results/hypo_explore.html",
+ "visualization": {
+  "enabled": false,
+  "output_dir": "./x",
+  "per_problem": false,
+  "comparison": false
+ }
+}

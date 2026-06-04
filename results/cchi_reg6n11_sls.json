@@ -1,0 +1,293 @@
+{
+  "reg6_n11_n11_0002": {
+    "circ_edge": {
+      "TaSSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "TaSSAT",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00464120099786669,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.49227756326063,
+            "memory_peak_mb": 2.859375,
+            "time": 120.29074309199859,
+            "cpu_time": 119.68,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 120.29538429299646
+          }
+        }
+      },
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00464120099786669,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.4176706541403,
+            "memory_peak_mb": 37.3828125,
+            "time": 120.31060395299937,
+            "cpu_time": 119.61,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 120.31524515399724
+          }
+        }
+      },
+      "Kissat-public": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "Kissat-public",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00464120099786669,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.38574205464705,
+            "memory_peak_mb": 25.7265625,
+            "time": 120.20838958400054,
+            "cpu_time": 119.47,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 120.21303078499841
+          }
+        }
+      }
+    }
+  },
+  "reg6_n11_n11_0001": {
+    "circ_edge": {
+      "TaSSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "TaSSAT",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0055915709999680985,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.28395212807501,
+            "memory_peak_mb": 2.8671875,
+            "time": 120.29134360600074,
+            "cpu_time": 119.42999999999999,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 120.2969351770007
+          }
+        }
+      },
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0055915709999680985,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.06815385937159,
+            "memory_peak_mb": 37.5625,
+            "time": 120.31111447700096,
+            "cpu_time": 119.19,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 120.31670604800092
+          }
+        }
+      },
+      "Kissat-public": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "Kissat-public",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0055915709999680985,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.2985212874624,
+            "memory_peak_mb": 23.74609375,
+            "time": 120.30390629299654,
+            "cpu_time": 119.46,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 120.30949786399651
+          }
+        }
+      }
+    }
+  },
+  "reg6_n11_n11_0000": {
+    "circ_edge": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.005278723998344503,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.34500207654601,
+            "memory_peak_mb": 35.73046875,
+            "time": 120.3080149999987,
+            "cpu_time": 119.52,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 120.31329372399705
+          }
+        }
+      },
+      "TaSSAT": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "TaSSAT",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.005278723998344503,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.48388186902302,
+            "memory_peak_mb": 3.02734375,
+            "time": 120.31094660899907,
+            "cpu_time": 119.69,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 120.31622533299742
+          }
+        }
+      },
+      "Kissat-public": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "Kissat-public",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.005278723998344503,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.43380938161866,
+            "memory_peak_mb": 24.765625,
+            "time": 120.30113373300264,
+            "cpu_time": 119.61999999999999,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 120.30641245700099
+          }
+        }
+      }
+    }
+  }
+}

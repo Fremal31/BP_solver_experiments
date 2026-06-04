@@ -1,0 +1,821 @@
+{
+  "cubic_cub58g9_0000": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "cubic_cub58g9_0000",
+            "parent_problem": "cubic_cub58g9_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.06249553099041805,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.65364265082523,
+            "memory_peak_mb": 64.97265625,
+            "time": 60.26133288399433,
+            "cpu_time": 59.45,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.323828414984746
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "cubic_cub58g9_0000",
+            "parent_problem": "cubic_cub58g9_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.06249553099041805,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 99.0030466567667,
+            "memory_peak_mb": 15.9921875,
+            "time": 27.342592893983237,
+            "cpu_time": 27.07,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 27.405088424973655
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "cubic_cub58g9_0000",
+            "parent_problem": "cubic_cub58g9_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.06249553099041805,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 98.78414888405077,
+            "memory_peak_mb": 124.7109375,
+            "time": 59.66544295399217,
+            "cpu_time": 58.940000000000005,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 59.72793848498259
+          }
+        }
+      }
+    }
+  },
+  "cubic_cub58g9_0001": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "cubic_cub58g9_0001",
+            "parent_problem": "cubic_cub58g9_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0642977989919018,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.00218573632831,
+            "memory_peak_mb": 64.890625,
+            "time": 60.261295805015834,
+            "cpu_time": 59.660000000000004,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.325593604007736
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "cubic_cub58g9_0001",
+            "parent_problem": "cubic_cub58g9_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0642977989919018,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 96.5926831162728,
+            "memory_peak_mb": 17.15625,
+            "time": 14.348912932997337,
+            "cpu_time": 13.860000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 14.413210731989238
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "cubic_cub58g9_0001",
+            "parent_problem": "cubic_cub58g9_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0642977989919018,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.9112892079779,
+            "memory_peak_mb": 108.69140625,
+            "time": 60.22568351600785,
+            "cpu_time": 59.57,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.28998131499975
+          }
+        }
+      }
+    }
+  },
+  "poly_graph_52162": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "poly_graph_52162",
+            "parent_problem": "poly_graph_52162",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3153824020118918,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 97.71723409310785,
+            "memory_peak_mb": 106.0859375,
+            "time": 19.597361896012444,
+            "cpu_time": 19.15,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 19.912744298024336
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "poly_graph_52162",
+            "parent_problem": "poly_graph_52162",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3153824020118918,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 98.69180425819047,
+            "memory_peak_mb": 27.6953125,
+            "time": 14.388226161972852,
+            "cpu_time": 14.2,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 14.703608563984744
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "poly_graph_52162",
+            "parent_problem": "poly_graph_52162",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3153824020118918,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 91.73104340950377,
+            "memory_peak_mb": 86.7421875,
+            "time": 5.548830374988029,
+            "cpu_time": 5.09,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 5.864212776999921
+          }
+        }
+      }
+    }
+  },
+  "poly_graph_52164": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "poly_graph_52164",
+            "parent_problem": "poly_graph_52164",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3137550610117614,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 117.71484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 98.03882166071219,
+            "memory_peak_mb": 106.38671875,
+            "time": 20.716283260000637,
+            "cpu_time": 20.31,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 21.0300383210124
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "poly_graph_52164",
+            "parent_problem": "poly_graph_52164",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3137550610117614,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 117.71484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 91.13796035530656,
+            "memory_peak_mb": 25.359375,
+            "time": 5.947027977003017,
+            "cpu_time": 5.42,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 6.260783038014779
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "poly_graph_52164",
+            "parent_problem": "poly_graph_52164",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.3137550610117614,
+            "conversion_cpu_time": 0.15,
+            "conversion_memory_mb": 117.71484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 93.35772556165917,
+            "memory_peak_mb": 87.875,
+            "time": 6.137681660009548,
+            "cpu_time": 5.73,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 6.4514367210213095
+          }
+        }
+      }
+    }
+  },
+  "poly_graph_52377": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "poly_graph_52377",
+            "parent_problem": "poly_graph_52377",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.31760353400022723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.06881883358379,
+            "memory_peak_mb": 129.65625,
+            "time": 60.26114038997912,
+            "cpu_time": 59.7,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.578743923979346
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "poly_graph_52377",
+            "parent_problem": "poly_graph_52377",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.31760353400022723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 98.42090044401381,
+            "memory_peak_mb": 43.89453125,
+            "time": 46.71771929800161,
+            "cpu_time": 45.98,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 47.03532283200184
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "poly_graph_52377",
+            "parent_problem": "poly_graph_52377",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.31760353400022723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.03652417518636,
+            "memory_peak_mb": 202.13671875,
+            "time": 60.26059627701761,
+            "cpu_time": 59.68,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 60.57819981101784
+          }
+        }
+      }
+    }
+  },
+  "poly_graph_981": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "poly_graph_981",
+            "parent_problem": "poly_graph_981",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.008666366018587723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 89.99811062443382,
+            "memory_peak_mb": 13.77734375,
+            "time": 5.522338153008604,
+            "cpu_time": 4.97,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 5.531004519027192
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "poly_graph_981",
+            "parent_problem": "poly_graph_981",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.008666366018587723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 85.46405662199749,
+            "memory_peak_mb": 8.2265625,
+            "time": 3.638956682989374,
+            "cpu_time": 3.11,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 3.6476230490079615
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "poly_graph_981",
+            "parent_problem": "poly_graph_981",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.008666366018587723,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 82.22340052844753,
+            "memory_peak_mb": 13.0625,
+            "time": 1.897270107991062,
+            "cpu_time": 1.56,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.9059364740096498
+          }
+        }
+      }
+    }
+  },
+  "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00703815501765348,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 56.09086113771261,
+            "memory_peak_mb": 8.1875,
+            "time": 1.2479751349892467,
+            "cpu_time": 0.7,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.2550132900069002
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00703815501765348,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 92.44992923534085,
+            "memory_peak_mb": 5.890625,
+            "time": 1.1141165910230484,
+            "cpu_time": 1.03,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.1211547460407019
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0000",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00703815501765348,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 71.01647768161403,
+            "memory_peak_mb": 8.3515625,
+            "time": 0.6195745189907029,
+            "cpu_time": 0.44,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.6266126740083564
+          }
+        }
+      }
+    }
+  },
+  "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.006764638994354755,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 97.34730774918174,
+            "memory_peak_mb": 9.13671875,
+            "time": 1.4073321920004673,
+            "cpu_time": 1.37,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.414096830994822
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.006764638994354755,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 83.27355350228174,
+            "memory_peak_mb": 5.796875,
+            "time": 1.212870062008733,
+            "cpu_time": 1.01,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.2196347010030877
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0001",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.006764638994354755,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 45.129724511387224,
+            "memory_peak_mb": 8.234375,
+            "time": 0.7312253809941467,
+            "cpu_time": 0.33,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.7379900199885014
+          }
+        }
+      }
+    }
+  },
+  "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002": {
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0066474500054027885,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 94.9138262348016,
+            "memory_peak_mb": 8.82421875,
+            "time": 1.2010894989944063,
+            "cpu_time": 1.14,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.207736948999809
+          }
+        }
+      },
+      "Kissat_MAB": {
+        "None": {
+          "none": {
+            "solver": "Kissat_MAB",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0066474500054027885,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 86.69425781328658,
+            "memory_peak_mb": 6.05078125,
+            "time": 1.1534789330034982,
+            "cpu_time": 1.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 1.160126383008901
+          }
+        }
+      },
+      "Glucose": {
+        "None": {
+          "none": {
+            "solver": "Glucose",
+            "problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parent_problem": "snark_Hypohamiltonian_graphs.26.05.sn.cyc5_0002",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0066474500054027885,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 46.604756455012044,
+            "memory_peak_mb": 8.6796875,
+            "time": 0.7939103819953743,
+            "cpu_time": 0.37,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [],
+            "total_time": 0.8005578320007771
+          }
+        }
+      }
+    }
+  }
+}

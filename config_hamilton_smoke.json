@@ -1,0 +1,190 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+    "cores_used": true,
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "ham_pos_naive": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT.py",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_pos_log": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_log_SAT.py",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_v2_cycle": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT_v2.py",
+      "options": [
+        "{input}",
+        "--all",
+        "--mode",
+        "cycle"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_v2_edge": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT_v2.py",
+      "options": [
+        "{input}",
+        "--all",
+        "--mode",
+        "edge"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_ilp": {
+      "type": "ILP",
+      "cmd": "../formulator/hamilton_ILP.py",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_cpsat": {
+      "type": "CPSAT",
+      "cmd": "../formulator/g6_splitter.py",
+      "options": [
+        "{input}",
+        "{output}"
+      ],
+      "output_mode": "directory",
+      "enabled": true
+    },
+    "ham_baSAT": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_baSAT/hamilton_baSAT",
+      "options": [
+        "{input}",
+        "--all"
+      ],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    }
+  },
+  "breakers": {},
+  "solvers": {
+    "CaDiCaL": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [
+        "-f"
+      ],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "HiGHS": {
+      "type": "ILP",
+      "cmd": "solver_exec/highs",
+      "options": [],
+      "parser": "Highs",
+      "enabled": true
+    },
+    "CPSAT": {
+      "type": "CPSAT",
+      "cmd": "../solver_exec/hamilton_cpsat.py",
+      "options": [],
+      "parser": "CPSAT",
+      "enabled": true
+    },
+    "HamDirect": {
+      "type": "CPSAT",
+      "cmd": "../formulator/hamilton_direct/hamilton_direct",
+      "options": [
+        "{input}"
+      ],
+      "parser": "SAT",
+      "enabled": true
+    }
+  },
+  "files": {
+    "unique_hamilton": {
+      "path": "problems/unique_hamilton/UHGs_10v_girth5.g6",
+      "enabled": true
+    },
+    "hypo_snarks": {
+      "path": "problems/hypo_snarks/Hypohamiltonian_graphs.26.05.sn.cyc5.g6",
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 12,
+    "allowed_cores": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.5
+  },
+  "timeout": 30,
+  "working_dir": "./ham_work_smoke",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  "results_csv": "./results/hamilton_smoke.csv",
+  "results_json": "./results/hamilton_smoke.json",
+  "results_jsonl": "./results/hamilton_smoke.jsonl",
+  "results_html": "./results/hamilton_smoke.html",
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./results/hamilton_smoke_plots"
+  }
+}

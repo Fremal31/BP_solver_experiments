@@ -1,0 +1,380 @@
+{
+  "reg6_n11_n11_0000": {
+    "circ_edge_nopre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.005662371000653366,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.26585022845637,
+            "memory_peak_mb": 34.79296875,
+            "time": 120.28305779400034,
+            "cpu_time": 119.4,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 120.288720165001
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "breakid",
+            "break_time": 0.09121865500128479,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.005662371000653366,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.15697979979518,
+            "memory_peak_mb": 34.09765625,
+            "time": 120.17308336800124,
+            "cpu_time": 119.16000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 120.26996439400318
+          }
+        }
+      }
+    },
+    "circ_edge_pre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.006746587998350151,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.84440968120649,
+            "memory_peak_mb": 33.5,
+            "time": 120.22935883099854,
+            "cpu_time": 118.83999999999999,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 120.23610541899689
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0000",
+            "parent_problem": "reg6_n11_n11_0000",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "breakid",
+            "break_time": 0.06197845399947255,
+            "break_cpu_time": 0.03,
+            "break_memory_mb": 10.5234375,
+            "conversion_time": 0.006746587998350151,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.68761725193129,
+            "memory_peak_mb": 31.23046875,
+            "time": 120.24811552300162,
+            "cpu_time": 118.67,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 120.31684056499944
+          }
+        }
+      }
+    }
+  },
+  "reg6_n11_n11_0001": {
+    "circ_edge_nopre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0061673050004174,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.98832860070314,
+            "memory_peak_mb": 36.23046875,
+            "time": 120.30711264999991,
+            "cpu_time": 119.09,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 120.31327995500033
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "breakid",
+            "break_time": 0.09017346600012388,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.0061673050004174,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.87367716475785,
+            "memory_peak_mb": 31.98046875,
+            "time": 120.20388379199721,
+            "cpu_time": 118.85000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 120.30022456299776
+          }
+        }
+      }
+    },
+    "circ_edge_pre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.004851998000958702,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.86664093335344,
+            "memory_peak_mb": 32.64453125,
+            "time": 120.30347028799952,
+            "cpu_time": 118.94000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 120.30832228600048
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0001",
+            "parent_problem": "reg6_n11_n11_0001",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "breakid",
+            "break_time": 0.06527921900124056,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.004851998000958702,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.47866716239866,
+            "memory_peak_mb": 28.80078125,
+            "time": 120.23923902699971,
+            "cpu_time": 118.41,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 120.30937024400191
+          }
+        }
+      }
+    }
+  },
+  "reg6_n11_n11_0002": {
+    "circ_edge_nopre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.004925968001771253,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.2498858918888,
+            "memory_peak_mb": 35.68359375,
+            "time": 120.31248089299697,
+            "cpu_time": 119.41,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 120.31740686099874
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_nopre",
+            "breaker": "breakid",
+            "break_time": 0.06623661900084699,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.004925968001771253,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 99.22171947910503,
+            "memory_peak_mb": 35.56640625,
+            "time": 120.26600690499981,
+            "cpu_time": 119.33,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 120.33716949200243
+          }
+        }
+      }
+    },
+    "circ_edge_pre": {
+      "CaDiCaL-SC2025": {
+        "None": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00494471800266183,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.67571221709812,
+            "memory_peak_mb": 28.7265625,
+            "time": 120.3031600510003,
+            "cpu_time": 118.71000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 120.30810476900297
+          }
+        },
+        "breakid": {
+          "p=13,q=2": {
+            "solver": "CaDiCaL-SC2025",
+            "problem": "reg6_n11_n11_0002",
+            "parent_problem": "reg6_n11_n11_0002",
+            "parameters": "p=13,q=2",
+            "formulator": "circ_edge_pre",
+            "breaker": "breakid",
+            "break_time": 0.06367262600178947,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.00494471800266183,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 98.80169693314767,
+            "memory_peak_mb": 33.421875,
+            "time": 120.23072850699828,
+            "cpu_time": 118.79,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 120.29934585100273
+          }
+        }
+      }
+    }
+  }
+}

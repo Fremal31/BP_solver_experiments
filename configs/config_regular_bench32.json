@@ -1,0 +1,115 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+
+    "status": true,
+
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+
+    "cores_used": true,
+
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "branches": true,
+      "decisions": true,
+      "propagations": true
+    },
+
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+
+  "formulators": {
+    "circular_edge_SAT": {
+      "type": "SAT",
+      "cmd": "./../../formulator/circular_SAT/circular_SAT",
+      "enabled": true,
+      "options": ["--mode=edge", "--pq={p}/{q}", "{input}", "{output}"],
+      "output_mode": "directory"
+    }
+  },
+
+  "breakers": {
+    "breakid": {"type": "SAT", "cmd": "./../breakid/breakid", "enabled": false, "options": []}
+  },
+
+  "solvers": {
+    "Glucose":     {"type": "SAT", "cmd": "./../../solver_exec/glucose_static", "enabled": true, "parser": "Glucose"},
+    "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
+    "kissat_cmd":  {"type": "SAT", "cmd": "kissat",  "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"}
+  },
+
+  "files": {
+    "reg4": {
+      "path": "./../problems/reg4",
+      "enabled": true,
+      "parameters": [
+        {"p": 4, "q": 1},
+        {"p": 9, "q": 2}
+      ]
+    },
+    "reg5": {
+      "path": "./../problems/reg5",
+      "enabled": true,
+      "parameters": [
+        {"p": 5,  "q": 1},
+        {"p": 11, "q": 2}
+      ]
+    },
+    "reg6": {
+      "path": "./../problems/reg6",
+      "enabled": true,
+      "parameters": [
+        {"p": 6,  "q": 1},
+        {"p": 13, "q": 2}
+      ]
+    }
+  },
+
+  "triplet_mode": false,
+
+  "threading": {
+    "max_threads": 32,
+    "allowed_cores": null,
+    "ensure_cleanup_on_crash": true
+  },
+
+  "timeout": 5,
+  "working_dir": "/tmp/regular_bench",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+
+  "results_csv":   "./results_regular_bench/results.csv",
+  "results_json":  "./results_regular_bench/results.json",
+  "results_jsonl": "./results_regular_bench/results.jsonl",
+  "results_html": "./results_regular_bench/results.html",
+
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./results_regular_bench/plots"
+  }
+}

@@ -86,6 +86,7 @@
   "results_csv": "./results/results.csv",
   "results_json": "./results/results.json",
   "results_jsonl": "./results/results.jsonl",
+  "results_html": "./results/results.html",
 
   "visualization": {
     "enabled": true,

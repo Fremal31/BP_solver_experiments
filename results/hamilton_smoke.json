@@ -1,0 +1,4945 @@
+{
+  "hypo_snarks_0": {
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05658704700181261,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 0.2920688680023886
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 22.297824716195016,
+            "memory_peak_mb": 95.9296875,
+            "time": 2.959929985998315,
+            "cpu_time": 0.6599999999999999,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 40,
+            "total_time": 3.195411806998891
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.2838327029894572,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 856,
+            "restarts": 11,
+            "decisions": 2755,
+            "propagations": 321239,
+            "total_time": 1.1824802279879805
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 80.0722185227913,
+            "memory_peak_mb": 8.55078125,
+            "time": 1.885797631010064,
+            "cpu_time": 1.51,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "conflicts": 31577,
+            "restarts": 1327,
+            "decisions": 72361,
+            "propagations": 8204220,
+            "total_time": 2.0374106210074387
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 32.87551783685438,
+            "memory_peak_mb": 16.6015625,
+            "time": 2.524675060994923,
+            "cpu_time": 0.8300000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 3.3591944679938024
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 35.603299073511685,
+            "memory_peak_mb": 12.5625,
+            "time": 13.5942458310019,
+            "cpu_time": 4.84,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              9
+            ],
+            "conflicts": 80037,
+            "restarts": 2670,
+            "decisions": 215020,
+            "propagations": 13493347,
+            "total_time": 14.529094956000336
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 57.07996345223294,
+            "memory_peak_mb": 17.70703125,
+            "time": 30.25580073198944,
+            "cpu_time": 17.27,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              11
+            ],
+            "total_time": 31.336764454987133
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_0",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 91.56172752898915,
+            "memory_peak_mb": 20.0234375,
+            "time": 30.263736549997702,
+            "cpu_time": 27.71,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              10
+            ],
+            "total_time": 31.60470982598781
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_1": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.2387279060058063,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "conflicts": 830,
+            "restarts": 4,
+            "decisions": 2450,
+            "propagations": 323401,
+            "total_time": 1.1373754310043296
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05957918500644155,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.29506100600701757
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.21154034751691,
+            "memory_peak_mb": 103.1171875,
+            "time": 1.8668209710012889,
+            "cpu_time": 0.62,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 133,
+            "total_time": 2.102302792001865
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 24.777129967378507,
+            "memory_peak_mb": 16.1640625,
+            "time": 2.784826171991881,
+            "cpu_time": 0.6900000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 3.6193455789907603
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 56.606379400931104,
+            "memory_peak_mb": 9.47265625,
+            "time": 3.8864877479936695,
+            "cpu_time": 2.1999999999999997,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "conflicts": 33956,
+            "restarts": 1383,
+            "decisions": 80144,
+            "propagations": 8644974,
+            "total_time": 4.038100737991044
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 43.79648747136334,
+            "memory_peak_mb": 10.95703125,
+            "time": 9.064653877998353,
+            "cpu_time": 3.97,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 70966,
+            "restarts": 2979,
+            "decisions": 207916,
+            "propagations": 12740001,
+            "total_time": 9.99950300299679
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 45.34366032736937,
+            "memory_peak_mb": 15.75,
+            "time": 30.2578131120099,
+            "cpu_time": 13.719999999999999,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 31.338776835007593
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_1",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 52.7563849252048,
+            "memory_peak_mb": 19.31640625,
+            "time": 30.27121745100885,
+            "cpu_time": 15.969999999999999,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "total_time": 31.61219072699896
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_2": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 7.035557899497137,
+            "memory_peak_mb": 6.9453125,
+            "time": 0.28427027800353244,
+            "cpu_time": 0.02,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "conflicts": 593,
+            "restarts": 4,
+            "decisions": 2144,
+            "propagations": 243155,
+            "total_time": 1.1829178030020557
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 56.69008438830162,
+            "memory_peak_mb": 15.96484375,
+            "time": 1.3229826839960879,
+            "cpu_time": 0.75,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "total_time": 2.157502090994967
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.04694900799950119,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 0.2824308290000772
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 56.903766079666596,
+            "memory_peak_mb": 110.796875,
+            "time": 1.265294108990929,
+            "cpu_time": 0.72,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "conflicts": 123,
+            "total_time": 1.500775929991505
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 83.79468300316105,
+            "memory_peak_mb": 8.92578125,
+            "time": 1.9213629580044653,
+            "cpu_time": 1.61,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 30953,
+            "restarts": 1236,
+            "decisions": 71824,
+            "propagations": 7117352,
+            "total_time": 2.07297594800184
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 65.85565254514614,
+            "memory_peak_mb": 12.13671875,
+            "time": 6.286476316003245,
+            "cpu_time": 4.140000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 80894,
+            "restarts": 3072,
+            "decisions": 221669,
+            "propagations": 13257922,
+            "total_time": 7.221325441001682
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 91.79224741645082,
+            "memory_peak_mb": 21.83984375,
+            "time": 30.263993727014167,
+            "cpu_time": 27.78,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 31.34495745001186
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_2",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 45.21759411687414,
+            "memory_peak_mb": 16.953125,
+            "time": 30.27582574299595,
+            "cpu_time": 13.690000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 31.616799018986057
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_3": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.18592811000416987,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 691,
+            "restarts": 1,
+            "decisions": 2424,
+            "propagations": 250395,
+            "total_time": 1.0845756350026932
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 58.170739966831775,
+            "memory_peak_mb": 17.1640625,
+            "time": 1.3580710859969258,
+            "cpu_time": 0.79,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 2.192590492995805
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03832983800384682,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 0.27381165900442284
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 49.13359540740464,
+            "memory_peak_mb": 111.08984375,
+            "time": 1.546803147008177,
+            "cpu_time": 0.76,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 99,
+            "total_time": 1.782284968008753
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 66.48107889155584,
+            "memory_peak_mb": 11.92578125,
+            "time": 5.715912051004125,
+            "cpu_time": 3.8,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 75362,
+            "restarts": 3091,
+            "decisions": 215551,
+            "propagations": 13002416,
+            "total_time": 6.650761176002561
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 42.34573419626981,
+            "memory_peak_mb": 8.96484375,
+            "time": 3.6131148249987746,
+            "cpu_time": 1.53,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 32891,
+            "restarts": 1219,
+            "decisions": 75948,
+            "propagations": 8533615,
+            "total_time": 3.7647278149961494
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 56.599663372444375,
+            "memory_peak_mb": 16.8515625,
+            "time": 30.247529719999875,
+            "cpu_time": 17.119999999999997,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 31.32849344299757
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_3",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 43.024708545438216,
+            "memory_peak_mb": 16.5703125,
+            "time": 30.26168088099803,
+            "cpu_time": 13.020000000000001,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 31.602654156988137
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_4": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.09595131399692036,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 619,
+            "restarts": 2,
+            "decisions": 2197,
+            "propagations": 237308,
+            "total_time": 0.9945988389954437
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 29.15708364041042,
+            "memory_peak_mb": 13.3515625,
+            "time": 1.0289094879990444,
+            "cpu_time": 0.3,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 1.8634288949979236
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 47.43776511737901,
+            "memory_peak_mb": 110.92578125,
+            "time": 2.0237041049986146,
+            "cpu_time": 0.96,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 33,
+            "total_time": 2.2591859259991907
+          }
+        }
+      },
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.036798763991100714,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 0.27228058499167673
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 87.43033156336735,
+            "memory_peak_mb": 8.69140625,
+            "time": 2.333286359003978,
+            "cpu_time": 2.0399999999999996,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "conflicts": 33623,
+            "restarts": 1497,
+            "decisions": 83565,
+            "propagations": 8620906,
+            "total_time": 2.4848993490013527
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 41.946515172952566,
+            "memory_peak_mb": 10.76953125,
+            "time": 9.440593536011875,
+            "cpu_time": 3.96,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              9
+            ],
+            "conflicts": 68606,
+            "restarts": 2914,
+            "decisions": 197519,
+            "propagations": 12038460,
+            "total_time": 10.375442661010311
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 55.70514904447727,
+            "memory_peak_mb": 17.234375,
+            "time": 30.24855024900171,
+            "cpu_time": 16.85,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 31.329513971999404
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_4",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 49.38655477397532,
+            "memory_peak_mb": 19.84375,
+            "time": 30.251148451992776,
+            "cpu_time": 14.94,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "total_time": 31.592121727982885
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_5": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 31.62727309164895,
+            "memory_peak_mb": 7.16015625,
+            "time": 0.12647312300396152,
+            "cpu_time": 0.04,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              10
+            ],
+            "conflicts": 564,
+            "restarts": 3,
+            "decisions": 2202,
+            "propagations": 238694,
+            "total_time": 1.0251206480024848
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03506985200510826,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              10
+            ],
+            "total_time": 0.2705516730056843
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.88012938762094,
+            "memory_peak_mb": 110.671875,
+            "time": 2.3317502449936,
+            "cpu_time": 0.7899999999999999,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "conflicts": 24,
+            "total_time": 2.567232065994176
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 83.06777283565631,
+            "memory_peak_mb": 8.84375,
+            "time": 1.9983682520105503,
+            "cpu_time": 1.66,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              10
+            ],
+            "conflicts": 33304,
+            "restarts": 1225,
+            "decisions": 72217,
+            "propagations": 7970626,
+            "total_time": 2.149981242007925
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.28423636522966,
+            "memory_peak_mb": 18.0390625,
+            "time": 2.463628700992558,
+            "cpu_time": 0.8200000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 3.2981481079914374
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 40.72818321963526,
+            "memory_peak_mb": 11.06640625,
+            "time": 12.202852194997831,
+            "cpu_time": 4.97,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              11
+            ],
+            "conflicts": 82336,
+            "restarts": 3263,
+            "decisions": 228317,
+            "propagations": 14408330,
+            "total_time": 13.137701319996268
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 64.95183319916543,
+            "memory_peak_mb": 16.58203125,
+            "time": 30.253187681009877,
+            "cpu_time": 19.65,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              7
+            ],
+            "total_time": 31.33415140400757
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_5",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 66.41429510233951,
+            "memory_peak_mb": 20.6875,
+            "time": 30.24951174900343,
+            "cpu_time": 20.09,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              9
+            ],
+            "total_time": 31.59048502499354
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_6": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 4.982351638657374,
+            "memory_peak_mb": 7.19140625,
+            "time": 0.4014168699941365,
+            "cpu_time": 0.02,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "conflicts": 594,
+            "restarts": 2,
+            "decisions": 2143,
+            "propagations": 241389,
+            "total_time": 1.3000643949926598
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 52.15122776052342,
+            "memory_peak_mb": 15.4296875,
+            "time": 1.0929752270021709,
+            "cpu_time": 0.5700000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 1.9274946340010501
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.04086433199699968,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.2763461529975757
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 31.665518539192277,
+            "memory_peak_mb": 110.7109375,
+            "time": 2.652727757988032,
+            "cpu_time": 0.84,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "conflicts": 84,
+            "total_time": 2.888209578988608
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 36.68538385879925,
+            "memory_peak_mb": 9.7578125,
+            "time": 5.097397937002825,
+            "cpu_time": 1.87,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 34503,
+            "restarts": 1305,
+            "decisions": 79874,
+            "propagations": 8704267,
+            "total_time": 5.2490109270001994
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 58.17178592556766,
+            "memory_peak_mb": 11.578125,
+            "time": 7.168423547002021,
+            "cpu_time": 4.17,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 81353,
+            "restarts": 2838,
+            "decisions": 215910,
+            "propagations": 14292645,
+            "total_time": 8.103272672000458
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 78.75786634299502,
+            "memory_peak_mb": 21.66796875,
+            "time": 30.25729505700292,
+            "cpu_time": 23.83,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              4
+            ],
+            "total_time": 31.338258780000615
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_6",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 82.36858671933118,
+            "memory_peak_mb": 17.69921875,
+            "time": 30.254252248996636,
+            "cpu_time": 24.919999999999998,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              10
+            ],
+            "total_time": 31.595225524986745
+          }
+        }
+      }
+    }
+  },
+  "hypo_snarks_7": {
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8986475249985233,
+            "conversion_cpu_time": 0.16,
+            "conversion_memory_mb": 21.39453125,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.13283582699659746,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 1196,
+            "restarts": 3,
+            "decisions": 2977,
+            "propagations": 417822,
+            "total_time": 1.0314833519951208
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0371219810040202,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.2726038020045962
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.23548182100057602,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 33.19494716273492,
+            "memory_peak_mb": 110.91796875,
+            "time": 2.8618813439970836,
+            "cpu_time": 0.95,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 74,
+            "total_time": 3.0973631649976596
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.8345194069988793,
+            "conversion_cpu_time": 0.21,
+            "conversion_memory_mb": 28.98046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 41.47175114594948,
+            "memory_peak_mb": 18.37109375,
+            "time": 2.2666031069966266,
+            "cpu_time": 0.9400000000000001,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 3.101122513995506
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.15161298999737483,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 53.41345088700534,
+            "memory_peak_mb": 8.5859375,
+            "time": 3.538434549001977,
+            "cpu_time": 1.89,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 34856,
+            "restarts": 1543,
+            "decisions": 87623,
+            "propagations": 8378293,
+            "total_time": 3.6900475389993517
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9348491249984363,
+            "conversion_cpu_time": 0.37,
+            "conversion_memory_mb": 38.23046875,
+            "status": "UNSAT",
+            "error": "",
+            "exit_code": 20,
+            "cpu_usage_avg": 41.23243854066589,
+            "memory_peak_mb": 11.890625,
+            "time": 14.527396903999033,
+            "cpu_time": 5.99,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              2
+            ],
+            "conflicts": 78584,
+            "restarts": 2925,
+            "decisions": 216223,
+            "propagations": 15291062,
+            "total_time": 15.46224602899747
+          }
+        }
+      }
+    },
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0809637229976943,
+            "conversion_cpu_time": 0.22,
+            "conversion_memory_mb": 31.23046875,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 57.7634869009364,
+            "memory_peak_mb": 21.2421875,
+            "time": 30.261331054993207,
+            "cpu_time": 17.48,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              0
+            ],
+            "total_time": 31.3422947779909
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "hypo_snarks_7",
+            "parent_problem": "hypo_snarks",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.340973275990109,
+            "conversion_cpu_time": 0.95,
+            "conversion_memory_mb": 58.7734375,
+            "status": "TIMEOUT",
+            "error": "Process killed due to timeout.",
+            "exit_code": -1,
+            "cpu_usage_avg": 62.28713972331613,
+            "memory_peak_mb": 18.94140625,
+            "time": 30.247014205000596,
+            "cpu_time": 18.84,
+            "stdout": "",
+            "stderr": "",
+            "cores_used": [
+              5
+            ],
+            "total_time": 31.587987480990705
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_0": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.025452482994296588,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 0,
+            "total_time": 0.6089891029841965
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05297977499139961,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 52,
+            "decisions": 415,
+            "propagations": 579,
+            "total_time": 0.5446417279890738
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02579128999786917,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 51,
+            "total_time": 1.0950433060061187
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.026041427001473494,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 122,
+            "total_time": 1.0670079390110914
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0713676419982221,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 1.0171708419948118
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.024344374003703706,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "total_time": 0.14208216000406537
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 49.69001701840137,
+            "memory_peak_mb": 84.4296875,
+            "time": 1.086737402001745,
+            "cpu_time": 0.54,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 0,
+            "total_time": 1.2044751880021067
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_0",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03213813299953472,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 65,
+            "total_time": 0.046534872002666816
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_1": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03668029599066358,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 0,
+            "total_time": 0.6202169159805635
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0668586480023805,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 40,
+            "decisions": 421,
+            "propagations": 528,
+            "total_time": 0.5585206010000547
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03134095099812839,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 51,
+            "total_time": 1.1005929670063779
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03330166099476628,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 124,
+            "total_time": 1.0742681730043842
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02792515700275544,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 0.1456629430031171
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 39.583559741730454,
+            "memory_peak_mb": 84.47265625,
+            "time": 2.2989342189976014,
+            "cpu_time": 0.91,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              11
+            ],
+            "conflicts": 0,
+            "total_time": 2.416672004997963
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.07174225700146053,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "total_time": 1.0175454569980502
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_1",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02668855999945663,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 63,
+            "total_time": 0.04108529900258873
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_2": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03050941000401508,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 0,
+            "total_time": 0.614046029993915
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02760400100669358,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 51,
+            "total_time": 1.096856017014943
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05706393199216109,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 89,
+            "decisions": 630,
+            "propagations": 876,
+            "total_time": 0.5487258849898353
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.022569013002794236,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 133,
+            "total_time": 1.063535525012412
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.07499251399713103,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 1.0207957139937207
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02165245299693197,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 0.13939023899729364
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 38.15748244451815,
+            "memory_peak_mb": 109.22265625,
+            "time": 2.2276102760079084,
+            "cpu_time": 0.85,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 0,
+            "total_time": 2.34534806200827
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_2",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0302215330011677,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 63,
+            "total_time": 0.0446182720042998
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_3": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02849637100007385,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 0,
+            "total_time": 0.6120329909899738
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02655678099836223,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 51,
+            "total_time": 1.0958087970066117
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05196866500773467,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 147,
+            "restarts": 4,
+            "decisions": 582,
+            "propagations": 1011,
+            "total_time": 0.5436306180054089
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02053423400502652,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 54,
+            "total_time": 1.0615007460146444
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.050313633008045144,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 0.9961168330046348
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02291126899945084,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 0.1406490549998125
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 42.69653593323433,
+            "memory_peak_mb": 81.31640625,
+            "time": 1.2881607090093894,
+            "cpu_time": 0.55,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 0,
+            "total_time": 1.405898495009751
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_3",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.030383081000763923,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 37,
+            "total_time": 0.04477982000389602
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_4": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.023870959994383156,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 0,
+            "total_time": 0.6074075799842831
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.035303759010275826,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 198,
+            "restarts": 1,
+            "decisions": 617,
+            "propagations": 1034,
+            "total_time": 0.5269657120079501
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.025793360007810406,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 51,
+            "total_time": 1.09504537601606
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.027760459008277394,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 58,
+            "total_time": 1.0687269710178953
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.06558173200755846,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "total_time": 1.0113849320041481
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.024360305003938265,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.14209809100429993
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 32.8542165592286,
+            "memory_peak_mb": 108.58203125,
+            "time": 2.5263119529990945,
+            "cpu_time": 0.83,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 0,
+            "total_time": 2.644049738999456
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_4",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.023317964994930662,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 37,
+            "total_time": 0.03771470399806276
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_5": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.034804465001798235,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 0,
+            "total_time": 0.6183410849916982
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03878893300134223,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 199,
+            "restarts": 6,
+            "decisions": 673,
+            "propagations": 1398,
+            "total_time": 0.5304508859990165
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.026353403998655267,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 51,
+            "total_time": 1.0956054200069048
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.022767361006117426,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 45,
+            "total_time": 1.0637338730157353
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.07143620098941028,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 1.017239400986
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.026084266006364487,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.14382205200672615
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 57.44478971724326,
+            "memory_peak_mb": 108.42578125,
+            "time": 1.2011533219920238,
+            "cpu_time": 0.69,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "conflicts": 0,
+            "total_time": 1.3188911079923855
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_5",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02514792699366808,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 33,
+            "total_time": 0.03954466599680018
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_6": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.03485278500011191,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 0,
+            "total_time": 0.6183894049900118
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.04686199899879284,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 155,
+            "restarts": 2,
+            "decisions": 596,
+            "propagations": 1190,
+            "total_time": 0.5385239519964671
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.026931936998153105,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 51,
+            "total_time": 1.0961839530064026
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02958490001037717,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 58,
+            "total_time": 1.070551412019995
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.07042750100663397,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 1.0162307010032237
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.018296858004759997,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.13603464400512166
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 46.473427593089355,
+            "memory_peak_mb": 108.67578125,
+            "time": 1.7644491539977025,
+            "cpu_time": 0.82,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              11
+            ],
+            "conflicts": 0,
+            "total_time": 1.8821869399980642
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_6",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.020555624010739848,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 37,
+            "total_time": 0.034952363013871945
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_7": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0324878489918774,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 0,
+            "total_time": 0.6160244689817773
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.04498617799254134,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 229,
+            "restarts": 5,
+            "decisions": 813,
+            "propagations": 1840,
+            "total_time": 0.5366481309902156
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.031784006001544185,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 51,
+            "total_time": 1.1010360220097937
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.030886325999745168,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "propagations": 48,
+            "total_time": 1.071852838009363
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.05545058799907565,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 1.0012537879956653
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.01998741101124324,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 0.1377251970116049
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 27.304695954797804,
+            "memory_peak_mb": 108.47265625,
+            "time": 2.5636615809926298,
+            "cpu_time": 0.7,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              6
+            ],
+            "conflicts": 0,
+            "total_time": 2.6813993669929914
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_7",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.022736882005119696,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 33,
+            "total_time": 0.037133621008251794
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_8": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.025221094998414628,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 0,
+            "total_time": 0.6087577149883145
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.041682762996060774,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 297,
+            "restarts": 19,
+            "decisions": 834,
+            "propagations": 2249,
+            "total_time": 0.533344715993735
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.025067837006645277,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 51,
+            "total_time": 1.0943198530148948
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.023103597995941527,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "propagations": 58,
+            "total_time": 1.0640701100055594
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.07276101599563845,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "total_time": 1.0185642159922281
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02662555999995675,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.14436334600031842
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 30.238487860146257,
+            "memory_peak_mb": 109.65625,
+            "time": 2.5794940659980057,
+            "cpu_time": 0.78,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              1
+            ],
+            "conflicts": 0,
+            "total_time": 2.6972318519983673
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_8",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.027243903998169117,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 37,
+            "total_time": 0.041640643001301214
+          }
+        }
+      }
+    }
+  },
+  "unique_hamilton_9": {
+    "ham_pos_naive": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_naive",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.5835366199898999,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.0219079100061208,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 0,
+            "total_time": 0.6054445299960207
+          }
+        }
+      }
+    },
+    "ham_pos_log": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_pos_log",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.49166195299767423,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.040949250003905036,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 438,
+            "restarts": 11,
+            "decisions": 1080,
+            "propagations": 3624,
+            "total_time": 0.5326112030015793
+          }
+        }
+      }
+    },
+    "ham_v2_cycle": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_cycle",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0692520160082495,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.16796875,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.02558075200067833,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 51,
+            "total_time": 1.0948327680089278
+          }
+        }
+      }
+    },
+    "ham_v2_edge": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_v2_edge",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 1.0409665120096179,
+            "conversion_cpu_time": 0.16999999999999998,
+            "conversion_memory_mb": 22.484375,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.023199756993562914,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "propagations": 48,
+            "total_time": 1.0641662690031808
+          }
+        }
+      }
+    },
+    "ham_ilp": {
+      "HiGHS": {
+        "None": {
+          "none": {
+            "solver": "HiGHS",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_ilp",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.9458031999965897,
+            "conversion_cpu_time": 0.18,
+            "conversion_memory_mb": 23.31640625,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.06924267399881501,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 1.0150458739954047
+          }
+        }
+      }
+    },
+    "ham_cpsat": {
+      "HamDirect": {
+        "None": {
+          "none": {
+            "solver": "HamDirect",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.018265548991621472,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "total_time": 0.13600333499198314
+          }
+        }
+      },
+      "CPSAT": {
+        "None": {
+          "none": {
+            "solver": "CPSAT",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_cpsat",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.11773778600036167,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 0,
+            "cpu_usage_avg": 48.55085468278081,
+            "memory_peak_mb": 88.390625,
+            "time": 1.8537263780017383,
+            "cpu_time": 0.9,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              8
+            ],
+            "conflicts": 0,
+            "total_time": 1.9714641640021
+          }
+        }
+      }
+    },
+    "ham_baSAT": {
+      "CaDiCaL": {
+        "None": {
+          "none": {
+            "solver": "CaDiCaL",
+            "problem": "unique_hamilton_9",
+            "parent_problem": "unique_hamilton",
+            "parameters": "",
+            "formulator": "ham_baSAT",
+            "breaker": "None",
+            "break_time": 0.0,
+            "break_cpu_time": 0.0,
+            "break_memory_mb": 0.0,
+            "conversion_time": 0.014396739003132097,
+            "conversion_cpu_time": 0.0,
+            "conversion_memory_mb": 0.0,
+            "status": "SAT",
+            "error": "",
+            "exit_code": 10,
+            "cpu_usage_avg": 0.0,
+            "memory_peak_mb": 0.0,
+            "time": 0.022181317006470636,
+            "cpu_time": 0.0,
+            "stdout": "Parsed and cleared.",
+            "stderr": "",
+            "cores_used": [
+              3
+            ],
+            "propagations": 33,
+            "total_time": 0.03657805600960273
+          }
+        }
+      }
+    }
+  }
+}

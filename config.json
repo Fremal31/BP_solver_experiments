@@ -24,12 +24,12 @@
     "break_cpu_time": true,
     "break_memory_mb": false,
 
-    "cores_used": false,
+    "cores_used": true,
 
-    "restarts": false,
-    "conflicts": false,
-    "decisions": false,
-    "propagations": false,
+    "restarts": true,
+    "conflicts": true,
+    "decisions": true,
+    "propagations": true,
 
     "nodes": false,
     "iterations": false,
@@ -46,14 +46,15 @@
       "breaker": "breakid"
     },
     {
-      "problem": "hamilton_multi",
+      "problem": "polyhedral",
       "formulator": "hamilton_SAT"
     }
   ],
   "formulators": {
     "hamilton_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_SAT.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
     "hamilton_ILP": {"type": "ILP", "cmd": "./formulators/hamilton_ILP.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
-    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"}
+    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"},
+    "hamilton_log_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_log_SAT.py", "enabled": false, "options": ["-", "<","{input}"], "output_mode": "stdout"}
   },
   "breakers": {
     "breakid": {"type": "SAT", "cmd": "./breakid/breakid", "enabled": true, "options": []}
@@ -62,11 +63,13 @@
     "Glucose": {"type": "SAT", "cmd": "./solver_exec/glucose_static", "enabled": true, "parser": "Glucose"},
     "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
     "kissat_cmd": {"type": "SAT", "cmd": "kissat", "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"},
-    "isasat": {"type": "SAT", "cmd": "./solver_exec/isasat", "enabled": true, "options": [], "parser": "Kissat"},
+    "isasat": {"type": "SAT", "cmd": "./solver_exec/isasat", "enabled": false, "options": [], "parser": "Kissat"},
     "yalsat": {"type": "SAT", "cmd": "./solver_exec/yalsat", "enabled": false, "options": [], "parser": "Kissat"},
 
-    "highs_cmd": {"type": "ILP", "cmd": "highs", "enabled": true, "options": [], "parser": "Highs"},
-    "scip_cmd": {"type": "ILP", "cmd": "scip", "enabled": true, "options": ["-f", "{input}"]},
+    "highs_cmd_5": {"type": "ILP", "cmd": "highs", "enabled": true, "options": ["--options_file", "./solver_exec/highs.set"], "parser": "Highs", "threads": 5},
+    "scip_cmd_5": {"type": "ILP", "cmd": "scip", "enabled": true, "options": ["-f", "{input}"],"threads": 5},
+    "highs_cmd": {"type": "ILP", "cmd": "highs", "enabled": true, "options": [], "parser": "Highs", "threads": 1},
+    "scip_cmd": {"type": "ILP", "cmd": "scip", "enabled": false, "options": ["-f", "{input}"], "threads": 1},
 
     "z3_cmd": {"type": "SMT", "cmd": "./solver_exec/hamilton_Z3_from_raw.py", "enabled": false, "options": []}
   },
@@ -81,22 +84,23 @@
   "triplet_mode": false,
   
   "threading": {
-    "max_threads": 6,
-    "allowed_cores": [6, 7, 8, 9, 10, 11],
+    "max_threads": 100,
+    "allowed_cores": null,
     "ensure_cleanup_on_crash": false
   },
-  "timeout": 2000,
-  "working_dir": "/tmp/solver_comparison_hardlink",
+  "timeout": 400,
+  "working_dir": "/tmp/test",
   "delete_working_dir": true,
   "use_hardlink": true,
   
-  "results_csv": "./results_short_hardlink_affinity/results.csv",
-  "results_json": "./results_short_hardlink_affinity/results.json",
-  "results_jsonl": "./results_short_hardlink_affinity/results.jsonl",
+  "results_csv": "./results_test/results.csv",
+  "results_json": "./results_test/results.json",
+  "results_jsonl": "./results_test/results.jsonl",
+  "results_html": "./results_test/results.html",
 
   "visualization": {
     "enabled": true,
-    "output_dir": "./results_short_hardlink_affinity/plots"
+    "output_dir": "./results_test/plots"
   }
 
 }

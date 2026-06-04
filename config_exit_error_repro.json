@@ -1,0 +1,99 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "status": true,
+    "time": true,
+    "total_time": true,
+    "exit_code": true,
+    "breaking": {
+      "break_time": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "ham_pos_naive": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT.py",
+      "options": ["{input}", "--all"],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_v2_edge": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_SAT_v2.py",
+      "options": ["{input}", "--all", "--mode", "edge"],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    },
+    "ham_baSAT": {
+      "type": "SAT",
+      "cmd": "../formulator/hamilton_baSAT/hamilton_baSAT",
+      "options": ["{input}", "--all"],
+      "output_mode": "stdout_multi",
+      "enabled": true
+    }
+  },
+  "breakers": {
+    "satsuma": {
+      "type": "SAT",
+      "cmd": "solver_exec/satsuma",
+      "options": ["fix", "--file", "{input}", "--out-file", "{output}"],
+      "enabled": true
+    }
+  },
+  "solvers": {
+    "CaDiCaL": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": ["-f"],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "CaDiCaL_nof": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [],
+      "parser": "CaDiCaL",
+      "enabled": true
+    }
+  },
+  "files": {
+    "unique_hamilton": {
+      "path": "problems/ham_split/unique_hamilton/",
+      "enabled": true
+    }
+  },
+  "triplet_mode": true,
+  "triplets": [
+    {"problem": "unique_hamilton", "formulator": "ham_pos_naive", "breaker": "satsuma", "solver": "CaDiCaL"},
+    {"problem": "unique_hamilton", "formulator": "ham_pos_naive", "breaker": "satsuma", "solver": "CaDiCaL_nof"},
+    {"problem": "unique_hamilton", "formulator": "ham_v2_edge", "breaker": "satsuma", "solver": "CaDiCaL"},
+    {"problem": "unique_hamilton", "formulator": "ham_v2_edge", "breaker": "satsuma", "solver": "CaDiCaL_nof"},
+    {"problem": "unique_hamilton", "formulator": "ham_baSAT", "breaker": "satsuma", "solver": "CaDiCaL"},
+    {"problem": "unique_hamilton", "formulator": "ham_baSAT", "breaker": "satsuma", "solver": "CaDiCaL_nof"}
+  ],
+  "threading": {
+    "max_threads": 4,
+    "allowed_cores": [0, 1, 2, 3],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.1
+  },
+  "timeout": 120,
+  "working_dir": "./ham_work_repro",
+  "delete_working_dir": false,
+  "use_hardlink": true,
+  "results_csv": "./results/exit_error_repro.csv",
+  "results_json": "./results/exit_error_repro.json",
+  "results_jsonl": "./results/exit_error_repro.jsonl",
+  "results_html": "./results/exit_error_repro.html",
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./x_repro"
+  }
+}

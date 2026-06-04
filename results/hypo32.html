@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+.chip { padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; cursor: pointer; }
+.chip { background: #f5f5f5; color: inherit; font: inherit; font-size: 0.82rem; }
+.chip:hover { border-color: #888; }
+.chip.active { background: #0d6efd; color: #fff; border-color: #0d6efd; }
+.chip .chip-count { opacity: 0.65; margin-left: 0.3rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+table.sortable th { cursor: pointer; }
+table.sortable th:focus-visible { outline: 2px solid #0d6efd; outline-offset: -2px; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary h3 { margin: 1rem 0 0.25rem; }
+.run-info { color: #555; font-size: 0.95rem; margin: 0 0 0.6rem; }
+.run-info .outcome-ok { color: #155724; font-weight: 600; }
+.run-info .outcome-warn { color: #856404; font-weight: 600; }
+.run-info .outcome-error { color: #721c24; font-weight: 600; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.verdict-details { margin-top: 1rem; }
+.verdict-details > summary { cursor: pointer; font-size: 1.05rem; font-weight: 600; }
+.verdict-details > summary:hover { color: #0d6efd; }
+.verdict-details .summary-table { width: 100%; }
+.summary-table tr.has-plot { cursor: pointer; }
+.summary-table tr.has-plot:hover > td { background: #eef4ff; }
+.summary-table .toggle { color: #888; font-size: 0.8em; }
+.summary-table tr.detail-row > td { white-space: normal; max-width: none; overflow: visible; background: #fafafa; }
+.summary-table tr.detail-row img { max-width: 1200px; width: 100%; height: auto; display: block; margin: 0.5rem auto; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.conflict-list { margin: 0.25rem 0 0.75rem; padding-left: 1.4rem; font-size: 0.9rem; }
+.conflict-list li { margin: 0.15rem 0; }
+.conflict-list .status-sat, .conflict-list .status-unsat { padding: 0 0.25rem; border-radius: 3px; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot img, .plot svg { max-width: 100%; height: auto; display: block; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+  .chip { background: #2d2d2d; border-color: #555; }
+  .chip:hover { border-color: #888; }
+  .chip.active { background: #0d6efd; border-color: #0d6efd; }
+  .summary-table tr.has-plot:hover > td { background: #2a3a4a; }
+  .summary-table tr.detail-row > td { background: #252525; }
+  .run-info { color: #aaa; }
+  .run-info .outcome-ok { color: #4ade80; }
+  .run-info .outcome-warn { color: #fbbf24; }
+  .run-info .outcome-error { color: #f87171; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-24 15:32:00 · 18 results</div>
+<section class="summary"><h2>Summary</h2><div class="run-info"><span class="outcome-ok">Completed</span> · Finished in 1.0s</div><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table sortable"><thead><tr><th>Method</th><th data-numeric="1">Solved</th><th data-numeric="1">Timeouts</th><th data-numeric="1">Errors</th><th data-numeric="1">PAR-2</th><th data-numeric="1">Median&nbsp;s<br><small>(solved only)</small></th></tr></thead><tbody><tr><td>HamDirect [ham_g6_split]</td><td>6</td><td>0</td><td>0</td><td>0.135</td><td>0.121</td></tr><tr><td>Kissat-public [ham_v2_edge]</td><td>6</td><td>0</td><td>0</td><td>0.408</td><td>0.396</td></tr><tr><td>CPSAT [ham_g6_split]</td><td>6</td><td>0</td><td>0</td><td>0.747</td><td>0.742</td></tr></tbody></table><details class="verdict-details" open><summary>Per-instance verdicts (6 instances)</summary><table class="summary-table sortable"><thead><tr><th>Problem</th><th>Parameters</th><th data-numeric="1">Verdict</th><th>Fastest</th><th data-numeric="1">Time&nbsp;s</th><th data-numeric="1">Agreeing&nbsp;/&nbsp;runs</th></tr></thead><tbody><tr><td>hypo32_hypo32_g05_0_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.11623216199950548">0.116</td><td data-sort="3">3/3</td></tr><tr><td>hypo32_hypo32_g05_1_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.12103308099995047">0.121</td><td data-sort="3">3/3</td></tr><tr><td>hypo32_hypo32_g05_2_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.12001462199987145">0.120</td><td data-sort="3">3/3</td></tr><tr><td>hypo32_hypo32_g05_3_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.11019221600054152">0.110</td><td data-sort="3">3/3</td></tr><tr><td>hypo32_hypo32_g05_4_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.12272051200034184">0.123</td><td data-sort="3">3/3</td></tr><tr><td>hypo32_hypo32_g05_5_n32</td><td>-</td><td class="status-unsat" data-sort="3">UNSAT</td><td>HamDirect [ham_g6_split]</td><td data-sort="0.21789263999926334">0.218</td><td data-sort="3">3/3</td></tr></tbody></table></details></section>
+
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<div class="controls chips"><button type="button" class="chip" data-status="UNSAT">UNSAT<span class="chip-count">18</span></button></div>
+<table id="results-table" class="sortable">
+<thead><tr><th data-field="problem" data-numeric="0">problem</th><th data-field="formulator" data-numeric="0">formulator</th><th data-field="breaker" data-numeric="0">breaker</th><th data-field="solver" data-numeric="0">solver</th><th data-field="parent_problem" data-numeric="0">parent_problem</th><th data-field="parameters" data-numeric="0">parameters</th><th data-field="status" data-numeric="1">status</th><th data-field="cpu_usage_avg" data-numeric="1">cpu_usage_avg</th><th data-field="memory_peak_mb" data-numeric="1">memory_peak_mb</th><th data-field="time" data-numeric="1">time</th><th data-field="cpu_time" data-numeric="1">cpu_time</th><th data-field="total_time" data-numeric="1">total_time</th><th data-field="exit_code" data-numeric="1">exit_code</th><th data-field="conversion_time" data-numeric="1">conversion_time</th><th data-field="conversion_cpu_time" data-numeric="1">conversion_cpu_time</th><th data-field="conversion_memory_mb" data-numeric="1">conversion_memory_mb</th><th data-field="cores_used" data-numeric="0">cores_used</th><th data-field="error" data-numeric="0">error</th></tr></thead>
+<tbody>
+<tr data-search="hypo32_hypo32_g05_3_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_3_n32  unsat 0.0 0.0 0.06358413300040411 0.0 0.11019221600054152 20 0.04660808300013741 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_3_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_3_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.06358413300040411">0.0636</td><td data-sort="0.0">0.0000</td><td data-sort="0.11019221600054152">0.1102</td><td data-sort="20.0">20</td><td data-sort="0.04660808300013741">0.0466</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_0_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_0_n32  unsat 0.0 0.0 0.06795974599936017 0.0 0.11623216199950548 20 0.04827241600014531 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_0_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_0_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.06795974599936017">0.0680</td><td data-sort="0.0">0.0000</td><td data-sort="0.11623216199950548">0.1162</td><td data-sort="20.0">20</td><td data-sort="0.04827241600014531">0.0483</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_2_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_2_n32  unsat 0.0 0.0 0.07031913100036036 0.0 0.12001462199987145 20 0.049695490999511094 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_2_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_2_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.07031913100036036">0.0703</td><td data-sort="0.0">0.0000</td><td data-sort="0.12001462199987145">0.1200</td><td data-sort="20.0">20</td><td data-sort="0.049695490999511094">0.0497</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_1_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_1_n32  unsat 0.0 0.0 0.0751325100000031 0.0 0.12103308099995047 20 0.04590057099994738 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_1_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_1_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.0751325100000031">0.0751</td><td data-sort="0.0">0.0000</td><td data-sort="0.12103308099995047">0.1210</td><td data-sort="20.0">20</td><td data-sort="0.04590057099994738">0.0459</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_0_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_0_n32  unsat 0.0 0.0 0.1353252290000455 0.0 0.3489750629996706 20 0.21364983399962512 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_0_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_0_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.1353252290000455">0.1353</td><td data-sort="0.0">0.0000</td><td data-sort="0.3489750629996706">0.3490</td><td data-sort="20.0">20</td><td data-sort="0.21364983399962512">0.2136</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_4_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_4_n32  unsat 0.0 0.0 0.07176726499983488 0.0 0.12272051200034184 20 0.05095324700050696 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_4_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_4_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.07176726499983488">0.0718</td><td data-sort="0.0">0.0000</td><td data-sort="0.12272051200034184">0.1227</td><td data-sort="20.0">20</td><td data-sort="0.05095324700050696">0.0510</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_1_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_1_n32  unsat 0.0 0.0 0.15693444899989117 0.0 0.39042532199982816 20 0.23349087299993698 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_1_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_1_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.15693444899989117">0.1569</td><td data-sort="0.0">0.0000</td><td data-sort="0.39042532199982816">0.3904</td><td data-sort="20.0">20</td><td data-sort="0.23349087299993698">0.2335</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_2_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_2_n32  unsat 0.0 0.0 0.17736170100033632 0.0 0.400700813000185 20 0.22333911199984868 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_2_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_2_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.17736170100033632">0.1774</td><td data-sort="0.0">0.0000</td><td data-sort="0.400700813000185">0.4007</td><td data-sort="20.0">20</td><td data-sort="0.22333911199984868">0.2233</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_3_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_3_n32  unsat 0.0 0.0 0.1806356160004725 0.0 0.4144112360008876 20 0.23377562000041507 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_3_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_3_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.1806356160004725">0.1806</td><td data-sort="0.0">0.0000</td><td data-sort="0.4144112360008876">0.4144</td><td data-sort="20.0">20</td><td data-sort="0.23377562000041507">0.2338</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_4_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_4_n32  unsat 0.0 0.0 0.12254785400000401 0.0 0.353678772999956 20 0.23113091899995197 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_4_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_4_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.12254785400000401">0.1225</td><td data-sort="0.0">0.0000</td><td data-sort="0.353678772999956">0.3537</td><td data-sort="20.0">20</td><td data-sort="0.23113091899995197">0.2311</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_5_n32 ham_g6_split none hamdirect hypo32_hypo32_g05_5_n32  unsat 0.0 0.0 0.15749702299945056 0.0 0.21789263999926334 20 0.06039561699981277 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_5_n32</td><td>ham_g6_split</td><td>None</td><td>HamDirect</td><td>hypo32_hypo32_g05_5_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.00</td><td data-sort="0.15749702299945056">0.1575</td><td data-sort="0.0">0.0000</td><td data-sort="0.21789263999926334">0.2179</td><td data-sort="20.0">20</td><td data-sort="0.06039561699981277">0.0604</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_5_n32 ham_v2_edge none kissat-public hypo32_hypo32_g05_5_n32  unsat 50.0648706173931 5.76171875 0.3195853659999557 0.16 0.5402588159995503 20 0.2206734499995946 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_5_n32</td><td>ham_v2_edge</td><td>None</td><td>Kissat-public</td><td>hypo32_hypo32_g05_5_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="50.0648706173931">50.06</td><td data-sort="5.76171875">5.76</td><td data-sort="0.3195853659999557">0.3196</td><td data-sort="0.16">0.1600</td><td data-sort="0.5402588159995503">0.5403</td><td data-sort="20.0">20</td><td data-sort="0.2206734499995946">0.2207</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_1_n32 ham_g6_split none cpsat hypo32_hypo32_g05_1_n32  unsat 66.23337830688384 59.171875 0.6794157439999253 0.44999999999999996 0.7253163149998727 0 0.04590057099994738 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_1_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_1_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="66.23337830688384">66.23</td><td data-sort="59.171875">59.17</td><td data-sort="0.6794157439999253">0.6794</td><td data-sort="0.44999999999999996">0.4500</td><td data-sort="0.7253163149998727">0.7253</td><td data-sort="0.0">0</td><td data-sort="0.04590057099994738">0.0459</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_2_n32 ham_g6_split none cpsat hypo32_hypo32_g05_2_n32  unsat 61.91350961177532 54.2265625 0.6945172429996092 0.43 0.7442127339991202 0 0.049695490999511094 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_2_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_2_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="61.91350961177532">61.91</td><td data-sort="54.2265625">54.23</td><td data-sort="0.6945172429996092">0.6945</td><td data-sort="0.43">0.4300</td><td data-sort="0.7442127339991202">0.7442</td><td data-sort="0.0">0</td><td data-sort="0.049695490999511094">0.0497</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_3_n32 ham_g6_split none cpsat hypo32_hypo32_g05_3_n32  unsat 66.55070400601382 61.3359375 0.721254578999833 0.48 0.7678626619999704 0 0.04660808300013741 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_3_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_3_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="66.55070400601382">66.55</td><td data-sort="61.3359375">61.34</td><td data-sort="0.721254578999833">0.7213</td><td data-sort="0.48">0.4800</td><td data-sort="0.7678626619999704">0.7679</td><td data-sort="0.0">0</td><td data-sort="0.04660808300013741">0.0466</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_0_n32 ham_g6_split none cpsat hypo32_hypo32_g05_0_n32  unsat 59.44593896262015 49.39453125 0.7401683070002036 0.43999999999999995 0.788440723000349 0 0.04827241600014531 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_0_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_0_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="59.44593896262015">59.45</td><td data-sort="49.39453125">49.39</td><td data-sort="0.7401683070002036">0.7402</td><td data-sort="0.43999999999999995">0.4400</td><td data-sort="0.788440723000349">0.7884</td><td data-sort="0.0">0</td><td data-sort="0.04827241600014531">0.0483</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_4_n32 ham_g6_split none cpsat hypo32_hypo32_g05_4_n32  unsat 53.74355238785489 42.83984375 0.6884546769997542 0.37 0.7394079240002611 0 0.05095324700050696 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_4_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_4_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="53.74355238785489">53.74</td><td data-sort="42.83984375">42.84</td><td data-sort="0.6884546769997542">0.6885</td><td data-sort="0.37">0.3700</td><td data-sort="0.7394079240002611">0.7394</td><td data-sort="0.0">0</td><td data-sort="0.05095324700050696">0.0510</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+<tr data-search="hypo32_hypo32_g05_5_n32 ham_g6_split none cpsat hypo32_hypo32_g05_5_n32  unsat 21.344505852683184 22.9140625 0.6559064940001917 0.14 0.7163021110000045 0 0.06039561699981277 0.0 0.0 []" data-status="UNSAT"><td>hypo32_hypo32_g05_5_n32</td><td>ham_g6_split</td><td>None</td><td>CPSAT</td><td>hypo32_hypo32_g05_5_n32</td><td></td><td class="status-unsat" data-sort="3">UNSAT</td><td data-sort="21.344505852683184">21.34</td><td data-sort="22.9140625">22.91</td><td data-sort="0.6559064940001917">0.6559</td><td data-sort="0.14">0.1400</td><td data-sort="0.7163021110000045">0.7163</td><td data-sort="0.0">0</td><td data-sort="0.06039561699981277">0.0604</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[]</td><td></td></tr>
+</tbody>
+</table>
+<script>
+(function() {
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  // Make any table.sortable click-to-sort. Rows are reattached via a single
+  // DocumentFragment so sorting thousands of rows is one reflow, not one per row.
+  function makeSortable(table) {
+    const tbody = table.tBodies[0];
+    if (!tbody || !table.tHead) return null;
+    const headers = Array.from(table.tHead.rows[0].cells);
+    let sortCol = -1, sortDir = 1;
+    function sortBy(i, dir) {
+      const numeric = headers[i].dataset.numeric === '1';
+      // Pair each data row with the detail row that follows it (the inline plot)
+      // so they move together and sorting never orphans a plot from its row.
+      const pairs = [];
+      let cur = null;
+      for (const r of Array.from(tbody.rows)) {
+        if (r.classList.contains('detail-row')) { if (cur) cur.detail = r; }
+        else { cur = { row: r, detail: null }; pairs.push(cur); }
+      }
+      pairs.sort((a, b) => dir * compare(a.row, b.row, i, numeric));
+      const frag = document.createDocumentFragment();
+      for (const p of pairs) { frag.appendChild(p.row); if (p.detail) frag.appendChild(p.detail); }
+      tbody.appendChild(frag);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      headers[i].classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+      sortCol = i; sortDir = dir;
+    }
+    headers.forEach((th, i) => {
+      th.tabIndex = 0;
+      th.setAttribute('role', 'button');
+      const run = () => sortBy(i, sortCol === i ? -sortDir : 1);
+      th.addEventListener('click', run);
+      th.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); run(); }
+      });
+    });
+    return sortBy;
+  }
+
+  const resultsTable = document.getElementById('results-table');
+  let statusIdx = -1;
+  if (resultsTable && resultsTable.tHead) {
+    statusIdx = Array.from(resultsTable.tHead.rows[0].cells)
+      .findIndex(h => h.dataset.field === 'status');
+  }
+  document.querySelectorAll('table.sortable').forEach(t => {
+    const sortBy = makeSortable(t);
+    // Default the results table to status order so conflicts/errors/timeouts
+    // sit at the top on load.
+    if (sortBy && t === resultsTable && statusIdx >= 0) sortBy(statusIdx, 1);
+  });
+
+  // Expandable verdict rows: clicking a row with an inline plot toggles the
+  // detail row that follows it.
+  document.querySelectorAll('tr.has-plot').forEach(row => {
+    row.addEventListener('click', () => {
+      const detail = row.nextElementSibling;
+      if (!detail || !detail.classList.contains('detail-row')) return;
+      detail.classList.toggle('hidden');
+      const tg = row.querySelector('.toggle');
+      if (tg) tg.textContent = detail.classList.contains('hidden') ? '\u25B8' : '\u25BE';
+    });
+  });
+
+  if (!resultsTable) return;
+  const tbody = resultsTable.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const total = rows.length;
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const activeStatuses = new Set();
+  let query = '';
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+  function apply() {
+    let visible = 0;
+    for (const row of rows) {
+      const textOk = !query || row.dataset.search.includes(query);
+      const statusOk = activeStatuses.size === 0 || activeStatuses.has(row.dataset.status);
+      const show = textOk && statusOk;
+      if (row.classList.contains('hidden') === show) row.classList.toggle('hidden', !show);
+      if (show) visible++;
+    }
+    updateCount(visible);
+  }
+
+  let filterTimer = null;
+  filterInput.addEventListener('input', function() {
+    query = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(apply, 120);
+  });
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const s = chip.dataset.status;
+      if (activeStatuses.has(s)) { activeStatuses.delete(s); chip.classList.remove('active'); }
+      else { activeStatuses.add(s); chip.classList.add('active'); }
+      apply();
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; cursor: pointer; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot svg { max-width: 100%; height: auto; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-21 18:25:50 · 24 results</div>
+<section class="summary"><h2>Summary</h2><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><table class="summary-table"><thead><tr><th>Problem</th><th>Parameters</th><th>Verdict</th><th>Fastest</th><th>Time&nbsp;s</th><th>Agreeing</th><th>Solvers</th></tr></thead><tbody><tr><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td>Glucose [circ_edge_pre]</td><td>663.221</td><td>1 (+7 inconclusive)</td><td>Glucose [circ_edge_pre]</td></tr><tr><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td>Glucose [circ_edge_pre]</td><td>661.950</td><td>2 (+6 inconclusive)</td><td>Glucose [circ_edge_pre], Lingeling [circ_edge_pre]</td></tr><tr><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td>Glucose [circ_edge_pre]</td><td>630.148</td><td>1 (+7 inconclusive)</td><td>Glucose [circ_edge_pre]</td></tr></tbody></table><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table"><thead><tr><th>Method</th><th>Solved</th><th>Timeouts</th><th>Errors</th><th>PAR-2</th><th>Median&nbsp;s</th></tr></thead><tbody><tr><td>Glucose [circ_edge_pre]</td><td>3</td><td>0</td><td>0</td><td>651.773</td><td>661.950</td></tr><tr><td>Lingeling [circ_edge_pre]</td><td>1</td><td>2</td><td>0</td><td>1602.374</td><td>807.121</td></tr><tr><td>CaDiCaL-unsat [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr><tr><td>Kissat-unsat [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr><tr><td>CryptoMiniSat [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr><tr><td>CaDiCaL-default [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr><tr><td>Kissat-default [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr><tr><td>MiniSat [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>2000.000</td><td>0.000</td></tr></tbody></table></section>
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<table id="results-table">
+<thead><tr><th data-numeric="0">problem</th><th data-numeric="0">formulator</th><th data-numeric="0">breaker</th><th data-numeric="0">solver</th><th data-numeric="0">parent_problem</th><th data-numeric="0">parameters</th><th data-numeric="0">status</th><th data-numeric="1">cpu_usage_avg</th><th data-numeric="1">memory_peak_mb</th><th data-numeric="1">time</th><th data-numeric="1">cpu_time</th><th data-numeric="1">total_time</th><th data-numeric="1">exit_code</th><th data-numeric="1">conversion_time</th><th data-numeric="1">conversion_cpu_time</th><th data-numeric="1">conversion_memory_mb</th><th data-numeric="1">break_time</th><th data-numeric="1">break_cpu_time</th><th data-numeric="1">break_memory_mb</th><th data-numeric="0">cores_used</th><th data-numeric="1">restarts</th><th data-numeric="1">conflicts</th><th data-numeric="1">decisions</th><th data-numeric="1">propagations</th><th data-numeric="0">error</th><th data-numeric="0">stderr</th></tr></thead>
+<tbody>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none glucose reg6_n11_flag_n11_0001 p=13,q=2 unsat 90.23748582661919 79.74609375 661.942201213009 597.32 661.9502438860218 20 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [3] 11926 3806489 5548968 135869138"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>Glucose</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td data-sort="90.23748582661919">90.24</td><td data-sort="79.74609375">79.75</td><td data-sort="661.942201213009">661.9422</td><td data-sort="597.32">597.3200</td><td data-sort="661.9502438860218">661.9502</td><td data-sort="20.0">20</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td data-sort="11926.0">11926</td><td data-sort="3806489.0">3806489</td><td data-sort="5548968.0">5548968</td><td data-sort="135869138.0">135869138</td><td></td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none glucose reg6_n11_flag_n11_0000 p=13,q=2 unsat 90.70675635328953 77.78515625 663.2141024390003 601.58 663.2214578800049 20 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [11] 11469 3374152 5011391 120845684"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>Glucose</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td data-sort="90.70675635328953">90.71</td><td data-sort="77.78515625">77.79</td><td data-sort="663.2141024390003">663.2141</td><td data-sort="601.58">601.5800</td><td data-sort="663.2214578800049">663.2215</td><td data-sort="20.0">20</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[11]</td><td data-sort="11469.0">11469</td><td data-sort="3374152.0">3374152</td><td data-sort="5011391.0">5011391</td><td data-sort="120845684.0">120845684</td><td></td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none cadical-unsat reg6_n11_flag_n11_0000 p=13,q=2 timeout 82.50914049995876 51.07421875 1000.3134137610032 825.35 1000.3207692020078 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [9]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-unsat</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="82.50914049995876">82.51</td><td data-sort="51.07421875">51.07</td><td data-sort="1000.3134137610032">1000.3134</td><td data-sort="825.35">825.3500</td><td data-sort="1000.3207692020078">1000.3208</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[9]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none kissat-unsat reg6_n11_flag_n11_0000 p=13,q=2 timeout 89.49193032724587 57.6640625 1000.3136559089908 895.2 1000.3210113499954 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [7]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>Kissat-unsat</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="89.49193032724587">89.49</td><td data-sort="57.6640625">57.66</td><td data-sort="1000.3136559089908">1000.3137</td><td data-sort="895.2">895.2000</td><td data-sort="1000.3210113499954">1000.3210</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[7]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none cryptominisat reg6_n11_flag_n11_0000 p=13,q=2 timeout 88.92686205914535 96.8203125 1000.3164166619972 889.55 1000.3237721030018 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [4]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>CryptoMiniSat</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="88.92686205914535">88.93</td><td data-sort="96.8203125">96.82</td><td data-sort="1000.3164166619972">1000.3164</td><td data-sort="889.55">889.5500</td><td data-sort="1000.3237721030018">1000.3238</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none cadical-default reg6_n11_flag_n11_0000 p=13,q=2 timeout 77.71125062736483 58.1796875 1000.3184786299971 777.36 1000.3258340710017 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [10]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-default</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="77.71125062736483">77.71</td><td data-sort="58.1796875">58.18</td><td data-sort="1000.3184786299971">1000.3185</td><td data-sort="777.36">777.3600</td><td data-sort="1000.3258340710017">1000.3258</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[10]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none kissat-default reg6_n11_flag_n11_0000 p=13,q=2 timeout 81.67793251862814 64.55078125 1000.3191496230138 817.0400000000001 1000.3265050640184 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [8]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>Kissat-default</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="81.67793251862814">81.68</td><td data-sort="64.55078125">64.55</td><td data-sort="1000.3191496230138">1000.3191</td><td data-sort="817.0400000000001">817.0400</td><td data-sort="1000.3265050640184">1000.3265</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[8]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none lingeling reg6_n11_flag_n11_0000 p=13,q=2 timeout 86.10555342621214 43.80859375 1000.3187549779977 861.33 1000.3261104190024 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [6]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>Lingeling</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="86.10555342621214">86.11</td><td data-sort="43.80859375">43.81</td><td data-sort="1000.3187549779977">1000.3188</td><td data-sort="861.33">861.3300</td><td data-sort="1000.3261104190024">1000.3261</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[6]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none cadical-unsat reg6_n11_flag_n11_0001 p=13,q=2 timeout 88.91342773748188 60.328125 1000.3213492409996 889.42 1000.3293919140124 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [1]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-unsat</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="88.91342773748188">88.91</td><td data-sort="60.328125">60.33</td><td data-sort="1000.3213492409996">1000.3213</td><td data-sort="889.42">889.4200</td><td data-sort="1000.3293919140124">1000.3294</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none cadical-default reg6_n11_flag_n11_0001 p=13,q=2 timeout 91.99037513957154 51.75 1000.3220430439978 920.1999999999999 1000.3300857170107 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [2]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-default</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="91.99037513957154">91.99</td><td data-sort="51.75">51.75</td><td data-sort="1000.3220430439978">1000.3220</td><td data-sort="920.1999999999999">920.2000</td><td data-sort="1000.3300857170107">1000.3301</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none kissat-default reg6_n11_flag_n11_0001 p=13,q=2 timeout 88.75998018679006 36.4765625 1000.3156807060004 887.88 1000.3237233790132 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [0]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>Kissat-default</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="88.75998018679006">88.76</td><td data-sort="36.4765625">36.48</td><td data-sort="1000.3156807060004">1000.3157</td><td data-sort="887.88">887.8800</td><td data-sort="1000.3237233790132">1000.3237</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0000 circ_edge_pre none minisat reg6_n11_flag_n11_0000 p=13,q=2 timeout 90.19301663698242 57.625 1000.3324355270015 902.2299999999999 1000.3397909680061 -1 0.007355441004619934 0.0 0.0 0.0 0.0 0.0 [5]"><td>reg6_n11_flag_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>MiniSat</td><td>reg6_n11_flag_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="90.19301663698242">90.19</td><td data-sort="57.625">57.62</td><td data-sort="1000.3324355270015">1000.3324</td><td data-sort="902.2299999999999">902.2300</td><td data-sort="1000.3397909680061">1000.3398</td><td data-sort="-1.0">-1</td><td data-sort="0.007355441004619934">0.0074</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td><details><summary>WARNING: for repeatability, setting FPU to use double precision
+================…</summary><pre>WARNING: for repeatability, setting FPU to use double precision
+============================[ Problem Statistics ]=============================
+|                                                                             |
+|  Number of variables:           429                                         |
+|  Number of clauses:            9042                                         |
+|  Parse time:                   0.00 s                                       |
+|                                                                             |
+============================[ Search Statistics ]==============================
+| Conflicts |          ORIGINAL         |          LEARNT          | Progress |
+|           |    Vars  Clauses Literals |    Limit  Clauses Lit/Cl |          |
+===============================================================================
+|       100 |     381     7443    15238 |     2729      100     31 | 11.189 % |
+|       250 |     381     7443    15238 |     3002      250     31 | 11.189 % |
+|       475 |     381     7443    15238 |     3302      475     43 | 11.189 % |
+|       812 |     381     7443    15238 |     3632      812     45 | 11.189 % |
+|      1318 |     381     7443    15238 |     3995     1318     40 | 11.189 % |
+|      2077 |     381     7443    15238 |     4395     2077     42 | 11.189 % |
+|      3216 |     381     7443    15238 |     4834     3216     45 | 11.189 % |
+|      4924 |     381     7443    15238 |     5318     2469     35 | 11.189 % |
+|      7486 |     381     7443    15238 |     5850     5031     41 | 11.189 % |
+|     11330 |     381     7443    15238 |     6435     5896     41 | 11.189 % |
+|     17096 |     381     7443    15238 |     7078     4985     44 | 11.189 % |
+|     25745 |     381     7443    15238 |     7786     6459     44 | 11.189 % |
+|     38719 |     381     7443    15238 |     8565     7460     56 | 11.189 % |
+|     58180 |     381     7443    15238 |     9421     5164     40 | 11.189 % |
+|     87372 |     381     7443    15238 |    10363     5517     48 | 11.189 % |
+|    131161 |     381     7443    15238 |    11400     7070     50 | 11.189 % |
+|    196845 |     381     7443    15238 |    12540     8992     56 | 11.189 % |
+|    295371 |     381     7443    15238 |    13794    11963     53 | 11.189 % |
+|    443160 |     381     7443    15238 |    15173    13059     58 | 11.189 % |
+|    664843 |     381     7443    15238 |    16690    11994     45 | 11.189 % |
+|    997368 |     381     7443    15238 |    18360    15201     59 | 11.189 % |
+|   1496156 |     381     7443    15238 |    20196    12939     51 | 11.189 % |
+|   2244338 |     381     7443    15238 |    22215    16326     64 | 11.189 % |
+|   3366612 |     381     7443    15238 |    24437    17376     53 | 11.189 % |
+|   5050023 |     381     7443    15238 |    26880    12638     63 | 11.189 % |
+|   7575139 |     381     7443    15238 |    29568    18080     54 | 11.211 % |</pre></details></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none lingeling reg6_n11_flag_n11_0001 p=13,q=2 unsat 77.28041217012598 41.8359375 807.112672518997 623.74 807.1207151920098 20 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [11]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>Lingeling</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td data-sort="77.28041217012598">77.28</td><td data-sort="41.8359375">41.84</td><td data-sort="807.112672518997">807.1127</td><td data-sort="623.74">623.7400</td><td data-sort="807.1207151920098">807.1207</td><td data-sort="20.0">20</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[11]</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none glucose reg6_n11_flag_n11_0002 p=13,q=2 unsat 91.95116969677005 73.2890625 630.1388029219961 579.4200000000001 630.1475232480007 20 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [4] 11527 3815659 5507186 137902935"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>Glucose</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-unsat">UNSAT</td><td data-sort="91.95116969677005">91.95</td><td data-sort="73.2890625">73.29</td><td data-sort="630.1388029219961">630.1388</td><td data-sort="579.4200000000001">579.4200</td><td data-sort="630.1475232480007">630.1475</td><td data-sort="20.0">20</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td data-sort="11527.0">11527</td><td data-sort="3815659.0">3815659</td><td data-sort="5507186.0">5507186</td><td data-sort="137902935.0">137902935</td><td></td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none kissat-unsat reg6_n11_flag_n11_0001 p=13,q=2 timeout 91.81338549334485 54.75390625 1000.3116594220046 918.42 1000.3197020950174 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [3]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>Kissat-unsat</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="91.81338549334485">91.81</td><td data-sort="54.75390625">54.75</td><td data-sort="1000.3116594220046">1000.3117</td><td data-sort="918.42">918.4200</td><td data-sort="1000.3197020950174">1000.3197</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none cryptominisat reg6_n11_flag_n11_0001 p=13,q=2 timeout 89.29453782840915 96.28515625 1000.3075459289976 893.2199999999999 1000.3155886020104 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [7]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>CryptoMiniSat</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="89.29453782840915">89.29</td><td data-sort="96.28515625">96.29</td><td data-sort="1000.3075459289976">1000.3075</td><td data-sort="893.2199999999999">893.2200</td><td data-sort="1000.3155886020104">1000.3156</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[7]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0001 circ_edge_pre none minisat reg6_n11_flag_n11_0001 p=13,q=2 timeout 90.0090124083029 60.234375 1000.310942103999 900.37 1000.3189847770118 -1 0.008042673012823798 0.0 0.0 0.0 0.0 0.0 [9]"><td>reg6_n11_flag_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>MiniSat</td><td>reg6_n11_flag_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="90.0090124083029">90.01</td><td data-sort="60.234375">60.23</td><td data-sort="1000.310942103999">1000.3109</td><td data-sort="900.37">900.3700</td><td data-sort="1000.3189847770118">1000.3190</td><td data-sort="-1.0">-1</td><td data-sort="0.008042673012823798">0.0080</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[9]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td><details><summary>WARNING: for repeatability, setting FPU to use double precision
+================…</summary><pre>WARNING: for repeatability, setting FPU to use double precision
+============================[ Problem Statistics ]=============================
+|                                                                             |
+|  Number of variables:           429                                         |
+|  Number of clauses:            9042                                         |
+|  Parse time:                   0.00 s                                       |
+|                                                                             |
+============================[ Search Statistics ]==============================
+| Conflicts |          ORIGINAL         |          LEARNT          | Progress |
+|           |    Vars  Clauses Literals |    Limit  Clauses Lit/Cl |          |
+===============================================================================
+|       100 |     381     7443    15238 |     2729      100     20 | 11.189 % |
+|       250 |     381     7443    15238 |     3002      250     34 | 11.189 % |
+|       475 |     381     7443    15238 |     3302      475     36 | 11.189 % |
+|       812 |     381     7443    15238 |     3632      812     34 | 11.212 % |
+|      1318 |     381     7443    15238 |     3995     1318     36 | 11.189 % |
+|      2077 |     381     7443    15238 |     4395     2077     40 | 11.189 % |
+|      3216 |     381     7443    15238 |     4834     3216     45 | 11.189 % |
+|      4924 |     381     7443    15238 |     5318     2464     36 | 11.189 % |
+|      7486 |     381     7443    15238 |     5850     5026     43 | 11.189 % |
+|     11330 |     381     7443    15238 |     6435     5886     45 | 11.189 % |
+|     17096 |     381     7443    15238 |     7078     5006     46 | 11.189 % |
+|     25745 |     381     7443    15238 |     7786     6474     48 | 11.189 % |
+|     38719 |     381     7443    15238 |     8565     7436     54 | 11.189 % |
+|     58180 |     381     7443    15238 |     9421     4944     42 | 11.189 % |
+|     87372 |     381     7443    15238 |    10363     5321     60 | 11.189 % |
+|    131161 |     381     7443    15238 |    11400     6951     41 | 11.189 % |
+|    196845 |     381     7443    15238 |    12540     8637     54 | 11.189 % |
+|    295371 |     381     7443    15238 |    13794    11604     54 | 11.189 % |
+|    443160 |     381     7443    15238 |    15173    12349     48 | 11.189 % |
+|    664843 |     381     7443    15238 |    16690    11013     55 | 11.189 % |
+|    997368 |     381     7443    15238 |    18360    13965     62 | 11.189 % |
+|   1496156 |     381     7443    15238 |    20196    11510     47 | 11.189 % |
+|   2244338 |     381     7443    15238 |    22215    14371     57 | 11.189 % |
+|   3366612 |     381     7443    15238 |    24437    14035     50 | 11.189 % |
+|   5050023 |     381     7443    15238 |    26880    21388     47 | 11.212 % |
+|   7575139 |     381     7443    15238 |    29568    14795     61 | 11.189 % |</pre></details></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none kissat-default reg6_n11_flag_n11_0002 p=13,q=2 timeout 87.62517653393107 50.328125 1000.3175282169977 876.53 1000.3262485430023 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [6]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>Kissat-default</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="87.62517653393107">87.63</td><td data-sort="50.328125">50.33</td><td data-sort="1000.3175282169977">1000.3175</td><td data-sort="876.53">876.5300</td><td data-sort="1000.3262485430023">1000.3262</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[6]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none cadical-default reg6_n11_flag_n11_0002 p=13,q=2 timeout 85.81834859356309 53.5 1000.3222085590096 858.46 1000.3309288850141 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [10]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-default</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="85.81834859356309">85.82</td><td data-sort="53.5">53.50</td><td data-sort="1000.3222085590096">1000.3222</td><td data-sort="858.46">858.4600</td><td data-sort="1000.3309288850141">1000.3309</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[10]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none cadical-unsat reg6_n11_flag_n11_0002 p=13,q=2 timeout 90.83569684611281 62.03515625 1000.3225951350032 908.65 1000.3313154610078 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [8]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-unsat</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="90.83569684611281">90.84</td><td data-sort="62.03515625">62.04</td><td data-sort="1000.3225951350032">1000.3226</td><td data-sort="908.65">908.6500</td><td data-sort="1000.3313154610078">1000.3313</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[8]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none kissat-unsat reg6_n11_flag_n11_0002 p=13,q=2 timeout 89.824350508853 58.88671875 1000.3189501620072 898.53 1000.3276704880118 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [1]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>Kissat-unsat</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="89.824350508853">89.82</td><td data-sort="58.88671875">58.89</td><td data-sort="1000.3189501620072">1000.3190</td><td data-sort="898.53">898.5300</td><td data-sort="1000.3276704880118">1000.3277</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none lingeling reg6_n11_flag_n11_0002 p=13,q=2 timeout 92.96057078540026 52.37890625 1000.3273346359929 929.91 1000.3360549619974 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [2]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>Lingeling</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="92.96057078540026">92.96</td><td data-sort="52.37890625">52.38</td><td data-sort="1000.3273346359929">1000.3273</td><td data-sort="929.91">929.9100</td><td data-sort="1000.3360549619974">1000.3361</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none minisat reg6_n11_flag_n11_0002 p=13,q=2 timeout 89.85363411918408 57.62890625 1000.3156898559973 898.82 1000.3244101820019 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [0]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>MiniSat</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="89.85363411918408">89.85</td><td data-sort="57.62890625">57.63</td><td data-sort="1000.3156898559973">1000.3157</td><td data-sort="898.82">898.8200</td><td data-sort="1000.3244101820019">1000.3244</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td><details><summary>WARNING: for repeatability, setting FPU to use double precision
+================…</summary><pre>WARNING: for repeatability, setting FPU to use double precision
+============================[ Problem Statistics ]=============================
+|                                                                             |
+|  Number of variables:           429                                         |
+|  Number of clauses:            9042                                         |
+|  Parse time:                   0.00 s                                       |
+|                                                                             |
+============================[ Search Statistics ]==============================
+| Conflicts |          ORIGINAL         |          LEARNT          | Progress |
+|           |    Vars  Clauses Literals |    Limit  Clauses Lit/Cl |          |
+===============================================================================
+|       100 |     381     7443    15238 |     2729      100     25 | 11.189 % |
+|       250 |     381     7443    15238 |     3002      250     29 | 11.189 % |
+|       475 |     381     7443    15238 |     3302      475     30 | 11.189 % |
+|       812 |     381     7443    15238 |     3632      812     37 | 11.189 % |
+|      1318 |     381     7443    15238 |     3995     1318     40 | 11.189 % |
+|      2077 |     381     7443    15238 |     4395     2077     39 | 11.189 % |
+|      3216 |     381     7443    15238 |     4834     3216     43 | 11.189 % |
+|      4924 |     381     7443    15238 |     5318     2465     39 | 11.189 % |
+|      7486 |     381     7443    15238 |     5850     5027     46 | 11.189 % |
+|     11330 |     381     7443    15238 |     6435     5888     46 | 11.189 % |
+|     17096 |     381     7443    15238 |     7078     5047     47 | 11.189 % |
+|     25745 |     381     7443    15238 |     7786     6489     46 | 11.189 % |
+|     38719 |     381     7443    15238 |     8565     7471     56 | 11.189 % |
+|     58180 |     381     7443    15238 |     9421     5163     42 | 11.189 % |
+|     87372 |     381     7443    15238 |    10363     5520     44 | 11.189 % |
+|    131161 |     381     7443    15238 |    11400     7041     46 | 11.189 % |
+|    196845 |     381     7443    15238 |    12540     8898     59 | 11.189 % |
+|    295371 |     381     7443    15238 |    13794    11794     48 | 11.189 % |
+|    443160 |     381     7443    15238 |    15173    12625     56 | 11.189 % |
+|    664843 |     381     7443    15238 |    16690    11336     54 | 11.189 % |
+|    997368 |     381     7443    15238 |    18360    14013     36 | 11.206 % |
+|   1496156 |     381     7443    15238 |    20196    11635     44 | 11.211 % |
+|   2244338 |     381     7443    15238 |    22215    14762     59 | 11.189 % |
+|   3366612 |     381     7443    15238 |    24437    15861     52 | 11.189 % |
+|   5050023 |     381     7443    15238 |    26880    23756     60 | 11.189 % |
+|   7575139 |     381     7443    15238 |    29568    15727     61 | 11.189 % |</pre></details></td></tr>
+<tr data-search="reg6_n11_flag_n11_0002 circ_edge_pre none cryptominisat reg6_n11_flag_n11_0002 p=13,q=2 timeout 91.17511668912361 101.03125 1000.3167894040089 912.0400000000001 1000.3255097300134 -1 0.008720326004549861 0.0 0.0 0.0 0.0 0.0 [5]"><td>reg6_n11_flag_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>CryptoMiniSat</td><td>reg6_n11_flag_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="91.17511668912361">91.18</td><td data-sort="101.03125">101.03</td><td data-sort="1000.3167894040089">1000.3168</td><td data-sort="912.0400000000001">912.0400</td><td data-sort="1000.3255097300134">1000.3255</td><td data-sort="-1.0">-1</td><td data-sort="0.008720326004549861">0.0087</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+</tbody>
+</table>
+<section class="plots"><h2>Plots</h2><div class="plot"><h3>cpu_time_distribution</h3><img src="cchi_flag_compare_plots/cpu_time_distribution.svg" alt="cpu_time_distribution" loading="lazy"></div><div class="plot"><h3>status_counts</h3><img src="cchi_flag_compare_plots/status_counts.svg" alt="status_counts" loading="lazy"></div><div class="plot"><h3>time_reg6_n11_flag_n11_0000_p13_q2</h3><img src="cchi_flag_compare_plots/time_reg6_n11_flag_n11_0000_p13_q2.svg" alt="time_reg6_n11_flag_n11_0000_p13_q2" loading="lazy"></div><div class="plot"><h3>time_reg6_n11_flag_n11_0001_p13_q2</h3><img src="cchi_flag_compare_plots/time_reg6_n11_flag_n11_0001_p13_q2.svg" alt="time_reg6_n11_flag_n11_0001_p13_q2" loading="lazy"></div><div class="plot"><h3>time_reg6_n11_flag_n11_0002_p13_q2</h3><img src="cchi_flag_compare_plots/time_reg6_n11_flag_n11_0002_p13_q2.svg" alt="time_reg6_n11_flag_n11_0002_p13_q2" loading="lazy"></div></section>
+<script>
+(function() {
+  const table = document.getElementById('results-table');
+  if (!table) return;
+  const tbody = table.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const headers = Array.from(table.tHead.rows[0].cells);
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const total = rows.length;
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+
+  let filterTimer = null;
+  function applyFilter(q) {
+    let visible = 0;
+    for (const row of rows) {
+      const match = !q || row.dataset.search.includes(q);
+      row.classList.toggle('hidden', !match);
+      if (match) visible++;
+    }
+    updateCount(visible);
+  }
+  filterInput.addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(() => applyFilter(q), 120);
+  });
+
+  let sortState = { col: -1, dir: 1 };
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  headers.forEach((th, i) => {
+    th.addEventListener('click', () => {
+      const dir = (sortState.col === i) ? -sortState.dir : 1;
+      sortState = { col: i, dir };
+      const numeric = th.dataset.numeric === '1';
+      const sorted = rows.slice().sort((a, b) => dir * compare(a, b, i, numeric));
+      for (const r of sorted) tbody.appendChild(r);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      th.classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

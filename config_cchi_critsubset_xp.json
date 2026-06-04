@@ -1,0 +1,196 @@
+{
+ "metrics_measured": {
+  "problem": true,
+  "formulator": true,
+  "breaker": true,
+  "solver": true,
+  "parent_problem": true,
+  "parameters": true,
+  "status": true,
+  "cpu_usage_avg": true,
+  "memory_peak_mb": true,
+  "time": true,
+  "cpu_time": true,
+  "total_time": true,
+  "exit_code": true,
+  "conversion": {
+   "conversion_time": true,
+   "conversion_cpu_time": true,
+   "conversion_memory_mb": true
+  },
+  "breaking": {
+   "break_time": true,
+   "break_cpu_time": true,
+   "break_memory_mb": true
+  },
+  "cores_used": true,
+  "sat": {
+   "restarts": true,
+   "conflicts": true,
+   "decisions": true,
+   "propagations": true
+  },
+  "error": true,
+  "stderr": true,
+  "stdout": false
+ },
+ "formulators": {
+  "circ_edge_pre": {
+   "type": "SAT",
+   "cmd": "../formulator/circular_SAT_s6/circular_SAT",
+   "options": [
+    "--pq={p}/{q}",
+    "--mode=edge",
+    "--precolouring",
+    "{input}",
+    "{output}"
+   ],
+   "output_mode": "directory",
+   "enabled": true
+  },
+  "circ_edge_nopre": {
+   "type": "SAT",
+   "cmd": "../formulator/circular_SAT_s6/circular_SAT",
+   "options": [
+    "--pq={p}/{q}",
+    "--mode=edge",
+    "{input}",
+    "{output}"
+   ],
+   "output_mode": "directory",
+   "enabled": true
+  },
+  "identity_G6": {
+   "type": "G6",
+   "cmd": "/bin/cat",
+   "options": [
+    "{input}"
+   ],
+   "output_mode": "stdout",
+   "enabled": true
+  },
+  "circ_ilp": {
+   "type": "ILP",
+   "cmd": "../formulator/circular_ILP.py",
+   "options": [
+    "{input}",
+    "--pq={p}/{q}"
+   ],
+   "output_mode": "stdout",
+   "enabled": true
+  }
+ },
+ "breakers": {
+  "breakid": {
+   "type": "SAT",
+   "cmd": "solver_exec/breakid",
+   "options": [],
+   "threads": 1,
+   "enabled": true
+  },
+  "satsuma": {
+   "type": "SAT",
+   "cmd": "solver_exec/satsuma",
+   "options": [
+    "fix",
+    "{input}"
+   ],
+   "threads": 1,
+   "enabled": true
+  }
+ },
+ "solvers": {
+  "CaDiCaL-SC2025": {
+   "type": "SAT",
+   "cmd": "solver_exec/cadical_sc2025",
+   "options": [],
+   "parser": "CaDiCaL",
+   "enabled": true
+  },
+  "Kissat-public": {
+   "type": "SAT",
+   "cmd": "solver_exec/kissat_sc2025",
+   "options": [
+    "-n",
+    "{input}"
+   ],
+   "parser": "Kissat",
+   "enabled": true
+  },
+  "Glucose": {
+   "type": "SAT",
+   "cmd": "solver_exec/glucose",
+   "options": [],
+   "parser": "Glucose",
+   "enabled": true
+  },
+  "AE-Kissat-MAB": {
+   "type": "SAT",
+   "cmd": "solver_exec/ae_kissat_mab",
+   "options": [
+    "-n",
+    "{input}"
+   ],
+   "parser": "Kissat",
+   "enabled": true
+  },
+  "CircularCPSAT": {
+   "type": "G6",
+   "cmd": "../formulator/circular_CPSAT_s6/circular_CPSAT",
+   "options": [
+    "--pq={p}/{q}",
+    "--mode=edge",
+    "{input}"
+   ],
+   "parser": "CPSAT",
+   "enabled": true
+  },
+  "HiGHS": {
+   "type": "ILP",
+   "cmd": "solver_exec/highs",
+   "options": [],
+   "parser": "Highs",
+   "enabled": true
+  }
+ },
+ "files": {
+  "cchi_critsub": {
+   "path": "problems/cchi_critical_subset/",
+   "parameters": [
+    {
+     "p": 29,
+     "q": 6
+    }
+   ],
+   "enabled": true
+  }
+ },
+ "triplet_mode": false,
+ "threading": {
+  "max_threads": 6,
+  "allowed_cores": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "ensure_cleanup_on_crash": false,
+  "monitor_poll_interval": 0.5
+ },
+ "timeout": 120,
+ "working_dir": "./cchi_critsub_work",
+ "delete_working_dir": true,
+ "use_hardlink": true,
+ "results_csv": "results/cchi_critsubset_xp.csv",
+ "results_json": "results/cchi_critsubset_xp.json",
+ "results_jsonl": "results/cchi_critsubset_xp.jsonl",
+ "results_html": "results/cchi_critsubset_xp.html",
+ "visualization": {
+  "enabled": false,
+  "output_dir": "./x_cchi_critsub",
+  "per_problem": false,
+  "comparison": false
+ }
+}

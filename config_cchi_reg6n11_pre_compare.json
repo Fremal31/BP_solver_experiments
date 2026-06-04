@@ -1,0 +1,122 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+    "cores_used": true,
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "circ_edge_nopre": {
+      "type": "SAT",
+      "cmd": "../formulator/circular_SAT/circular_SAT",
+      "options": [
+        "--pq={p}/{q}",
+        "--mode=edge",
+        "{input}",
+        "{output}"
+      ],
+      "output_mode": "directory",
+      "enabled": true
+    },
+    "circ_edge_pre": {
+      "type": "SAT",
+      "cmd": "../formulator/circular_SAT/circular_SAT",
+      "options": [
+        "--pq={p}/{q}",
+        "--mode=edge",
+        "--precolouring",
+        "{input}",
+        "{output}"
+      ],
+      "output_mode": "directory",
+      "enabled": true
+    }
+  },
+  "breakers": {
+    "breakid": {
+      "type": "SAT",
+      "cmd": "solver_exec/breakid",
+      "options": [],
+      "threads": 1,
+      "enabled": true
+    }
+  },
+  "solvers": {
+    "CaDiCaL-SC2025": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [
+        "-f"
+      ],
+      "parser": "CaDiCaL",
+      "enabled": true
+    }
+  },
+  "files": {
+    "reg6_n11": {
+      "path": "problems/reg6_n11_pre3/",
+      "parameters": [
+        {
+          "p": 13,
+          "q": 2
+        }
+      ],
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.1
+  },
+  "timeout": 120,
+  "working_dir": "./cchi_work_pre",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  "results_csv": "./results/cchi_reg6n11_pre_compare.csv",
+  "results_json": "./results/cchi_reg6n11_pre_compare.json",
+  "results_jsonl": "./results/cchi_reg6n11_pre_compare.jsonl",
+  "results_html": "./results/cchi_reg6n11_pre_compare.html",
+  "visualization": {
+    "enabled": false,
+    "output_dir": "./results/cchi_reg6n11_pilot_plots"
+  }
+}

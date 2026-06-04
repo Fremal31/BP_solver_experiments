@@ -1,0 +1,170 @@
+{
+  "metrics_measured": {
+    "problem": true,
+    "formulator": true,
+    "breaker": true,
+    "solver": true,
+    "parent_problem": true,
+    "parameters": true,
+    "status": true,
+    "cpu_usage_avg": true,
+    "memory_peak_mb": true,
+    "time": true,
+    "cpu_time": true,
+    "total_time": true,
+    "exit_code": true,
+    "conversion": {
+      "conversion_time": true,
+      "conversion_cpu_time": true,
+      "conversion_memory_mb": true
+    },
+    "breaking": {
+      "break_time": true,
+      "break_cpu_time": true,
+      "break_memory_mb": true
+    },
+    "cores_used": true,
+    "sat": {
+      "restarts": true,
+      "conflicts": true,
+      "decisions": true,
+      "propagations": true
+    },
+    "error": true,
+    "stderr": true,
+    "stdout": false
+  },
+  "formulators": {
+    "circ_edge_pre": {
+      "type": "SAT",
+      "cmd": "../formulator/circular_SAT/circular_SAT",
+      "options": [
+        "--pq={p}/{q}",
+        "--mode=edge",
+        "--precolouring",
+        "{input}",
+        "{output}"
+      ],
+      "output_mode": "directory",
+      "enabled": true
+    }
+  },
+  "breakers": {},
+  "solvers": {
+    "Glucose": {
+      "type": "SAT",
+      "cmd": "solver_exec/glucose",
+      "options": [],
+      "parser": "Glucose",
+      "enabled": true
+    },
+    "CaDiCaL-default": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [
+        "-f"
+      ],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "CaDiCaL-unsat": {
+      "type": "SAT",
+      "cmd": "solver_exec/cadical_sc2025",
+      "options": [
+        "-f",
+        "--unsat"
+      ],
+      "parser": "CaDiCaL",
+      "enabled": true
+    },
+    "Kissat-default": {
+      "type": "SAT",
+      "cmd": "solver_exec/kissat_sc2025",
+      "options": [
+        "-n",
+        "{input}"
+      ],
+      "parser": "Kissat",
+      "enabled": true
+    },
+    "Kissat-unsat": {
+      "type": "SAT",
+      "cmd": "solver_exec/kissat_sc2025",
+      "options": [
+        "--unsat",
+        "-n",
+        "{input}"
+      ],
+      "parser": "Kissat",
+      "enabled": true
+    },
+    "Lingeling": {
+      "type": "SAT",
+      "cmd": "solver_exec/lingeling",
+      "options": [],
+      "parser": "LINGELING",
+      "enabled": true
+    },
+    "MiniSat": {
+      "type": "SAT",
+      "cmd": "solver_exec/minisat",
+      "options": [],
+      "parser": "MINISAT",
+      "enabled": true
+    },
+    "CryptoMiniSat": {
+      "type": "SAT",
+      "cmd": "solver_exec/cryptominisat5",
+      "options": [
+        "--verb=0",
+        "{input}"
+      ],
+      "parser": "SAT",
+      "enabled": true
+    }
+  },
+  "files": {
+    "reg6_n11_flag": {
+      "path": "problems/reg6_n11_flagsample/",
+      "parameters": [
+        {
+          "p": 13,
+          "q": 2
+        }
+      ],
+      "enabled": true
+    }
+  },
+  "triplet_mode": false,
+  "threading": {
+    "max_threads": 12,
+    "allowed_cores": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ensure_cleanup_on_crash": true,
+    "monitor_poll_interval": 0.5
+  },
+  "timeout": 1000,
+  "working_dir": "./cchi_work_flag",
+  "delete_working_dir": true,
+  "use_hardlink": true,
+  "results_csv": "./results/cchi_flag_compare.csv",
+  "results_json": "./results/cchi_flag_compare.json",
+  "results_jsonl": "./results/cchi_flag_compare.jsonl",
+  "results_html": "./results/cchi_flag_compare.html",
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./results/cchi_flag_compare_plots"
+  }
+}

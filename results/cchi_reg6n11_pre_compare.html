@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAT Solver Benchmark Results</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 1.5rem; }
+h1 { margin-top: 0; }
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.controls { margin-bottom: 0.75rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.controls input { padding: 0.4rem 0.6rem; font-size: 0.95rem; min-width: 280px; }
+.controls .count { color: #666; font-size: 0.9rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; cursor: pointer; user-select: none; position: sticky; top: 0; white-space: nowrap; }
+th.sorted-asc::after { content: ' ▲'; color: #555; }
+th.sorted-desc::after { content: ' ▼'; color: #555; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr.hidden { display: none; }
+td { white-space: nowrap; max-width: 30rem; overflow: hidden; text-overflow: ellipsis; }
+td details { white-space: normal; }
+td details pre { background: #f4f4f4; padding: 0.5rem; overflow-x: auto; max-height: 20rem; margin: 0.3rem 0 0; }
+.status-sat { background: #d4edda !important; color: #155724; font-weight: 600; }
+.status-unsat { background: #d1ecf1 !important; color: #0c5460; font-weight: 600; }
+.status-timeout { background: #fff3cd !important; color: #856404; font-weight: 600; }
+.status-error { background: #f8d7da !important; color: #721c24; font-weight: 600; }
+.status-unknown { background: #e2e3e5 !important; color: #383d41; }
+.summary { margin-bottom: 1.5rem; }
+.summary h2 { margin-bottom: 0.5rem; }
+.summary-table { width: auto; min-width: 40%; margin-top: 0.5rem; }
+.banner { padding: 0.6rem 0.9rem; border-radius: 4px; font-weight: 600; margin: 0.5rem 0; }
+.banner-ok { background: #d4edda; color: #155724; }
+.banner-conflict { background: #f8d7da; color: #721c24; }
+.plots { margin-top: 2rem; }
+.plots h2 { margin-bottom: 0.5rem; }
+.plot { margin: 1rem 0; padding: 0.5rem; border: 1px solid #ddd; background: #fff; }
+.plot h3 { margin: 0 0 0.5rem; font-size: 1rem; color: #444; }
+.plot svg { max-width: 100%; height: auto; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  th { background: #2d2d2d; }
+  tbody tr:nth-child(even) { background: #252525; }
+  td details pre { background: #2a2a2a; }
+  .plot { background: #2a2a2a; border-color: #444; }
+  .meta, .controls .count { color: #aaa; }
+}
+</style>
+</head>
+<body>
+<h1>SAT Solver Benchmark Results</h1>
+<div class="meta">Generated 2026-05-20 21:39:37 · 12 results</div>
+<section class="summary"><h2>Summary</h2><div class="banner banner-ok">&#10003; No conflicts: all solvers and encodings agree on every instance</div><table class="summary-table"><thead><tr><th>Problem</th><th>Parameters</th><th>Verdict</th><th>Fastest</th><th>Time&nbsp;s</th><th>Agreeing</th><th>Solvers</th></tr></thead><tbody><tr><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+4 inconclusive)</td><td></td></tr><tr><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+4 inconclusive)</td><td></td></tr><tr><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-unknown">UNKNOWN</td><td>-</td><td>-</td><td>0 (+4 inconclusive)</td><td></td></tr></tbody></table><h3>Leaderboard (by PAR-2, lower is better)</h3><table class="summary-table"><thead><tr><th>Method</th><th>Solved</th><th>Timeouts</th><th>Errors</th><th>PAR-2</th><th>Median&nbsp;s</th></tr></thead><tbody><tr><td>CaDiCaL-SC2025 [circ_edge_nopre]</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr><tr><td>CaDiCaL-SC2025 [circ_edge_nopre] +breakid</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr><tr><td>CaDiCaL-SC2025 [circ_edge_pre]</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr><tr><td>CaDiCaL-SC2025 [circ_edge_pre] +breakid</td><td>0</td><td>3</td><td>0</td><td>240.000</td><td>0.000</td></tr></tbody></table></section>
+<div class="controls">
+<input id="filter" type="search" placeholder="Filter rows (matches any column)…">
+<span id="row-count" class="count"></span>
+</div>
+<table id="results-table">
+<thead><tr><th data-numeric="0">problem</th><th data-numeric="0">formulator</th><th data-numeric="0">breaker</th><th data-numeric="0">solver</th><th data-numeric="0">parent_problem</th><th data-numeric="0">parameters</th><th data-numeric="0">status</th><th data-numeric="1">cpu_usage_avg</th><th data-numeric="1">memory_peak_mb</th><th data-numeric="1">time</th><th data-numeric="1">cpu_time</th><th data-numeric="1">total_time</th><th data-numeric="1">exit_code</th><th data-numeric="1">conversion_time</th><th data-numeric="1">conversion_cpu_time</th><th data-numeric="1">conversion_memory_mb</th><th data-numeric="1">break_time</th><th data-numeric="1">break_cpu_time</th><th data-numeric="1">break_memory_mb</th><th data-numeric="0">cores_used</th><th data-numeric="1">restarts</th><th data-numeric="1">conflicts</th><th data-numeric="1">decisions</th><th data-numeric="1">propagations</th><th data-numeric="0">error</th><th data-numeric="0">stderr</th></tr></thead>
+<tbody>
+<tr data-search="reg6_n11_n11_0000 circ_edge_nopre none cadical-sc2025 reg6_n11_n11_0000 p=13,q=2 timeout 99.26585022845637 34.79296875 120.28305779400034 119.4 120.288720165001 -1 0.005662371000653366 0.0 0.0 0.0 0.0 0.0 [5]"><td>reg6_n11_n11_0000</td><td>circ_edge_nopre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.26585022845637">99.27</td><td data-sort="34.79296875">34.79</td><td data-sort="120.28305779400034">120.2831</td><td data-sort="119.4">119.4000</td><td data-sort="120.288720165001">120.2887</td><td data-sort="-1.0">-1</td><td data-sort="0.005662371000653366">0.0057</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge_nopre breakid cadical-sc2025 reg6_n11_n11_0000 p=13,q=2 timeout 99.15697979979518 34.09765625 120.17308336800124 119.16000000000001 120.26996439400318 -1 0.005662371000653366 0.0 0.0 0.09121865500128479 0.0 0.0 [2]"><td>reg6_n11_n11_0000</td><td>circ_edge_nopre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.15697979979518">99.16</td><td data-sort="34.09765625">34.10</td><td data-sort="120.17308336800124">120.1731</td><td data-sort="119.16000000000001">119.1600</td><td data-sort="120.26996439400318">120.2700</td><td data-sort="-1.0">-1</td><td data-sort="0.005662371000653366">0.0057</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.09121865500128479">0.0912</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge_nopre none cadical-sc2025 reg6_n11_n11_0001 p=13,q=2 timeout 98.98832860070314 36.23046875 120.30711264999991 119.09 120.31327995500033 -1 0.0061673050004174 0.0 0.0 0.0 0.0 0.0 [4]"><td>reg6_n11_n11_0001</td><td>circ_edge_nopre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.98832860070314">98.99</td><td data-sort="36.23046875">36.23</td><td data-sort="120.30711264999991">120.3071</td><td data-sort="119.09">119.0900</td><td data-sort="120.31327995500033">120.3133</td><td data-sort="-1.0">-1</td><td data-sort="0.0061673050004174">0.0062</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge_nopre none cadical-sc2025 reg6_n11_n11_0002 p=13,q=2 timeout 99.2498858918888 35.68359375 120.31248089299697 119.41 120.31740686099874 -1 0.004925968001771253 0.0 0.0 0.0 0.0 0.0 [3]"><td>reg6_n11_n11_0002</td><td>circ_edge_nopre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.2498858918888">99.25</td><td data-sort="35.68359375">35.68</td><td data-sort="120.31248089299697">120.3125</td><td data-sort="119.41">119.4100</td><td data-sort="120.31740686099874">120.3174</td><td data-sort="-1.0">-1</td><td data-sort="0.004925968001771253">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[3]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge_nopre breakid cadical-sc2025 reg6_n11_n11_0001 p=13,q=2 timeout 98.87367716475785 31.98046875 120.20388379199721 118.85000000000001 120.30022456299776 -1 0.0061673050004174 0.0 0.0 0.09017346600012388 0.0 0.0 [1]"><td>reg6_n11_n11_0001</td><td>circ_edge_nopre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.87367716475785">98.87</td><td data-sort="31.98046875">31.98</td><td data-sort="120.20388379199721">120.2039</td><td data-sort="118.85000000000001">118.8500</td><td data-sort="120.30022456299776">120.3002</td><td data-sort="-1.0">-1</td><td data-sort="0.0061673050004174">0.0062</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.09017346600012388">0.0902</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge_nopre breakid cadical-sc2025 reg6_n11_n11_0002 p=13,q=2 timeout 99.22171947910503 35.56640625 120.26600690499981 119.33 120.33716949200243 -1 0.004925968001771253 0.0 0.0 0.06623661900084699 0.0 0.0 [0]"><td>reg6_n11_n11_0002</td><td>circ_edge_nopre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="99.22171947910503">99.22</td><td data-sort="35.56640625">35.57</td><td data-sort="120.26600690499981">120.2660</td><td data-sort="119.33">119.3300</td><td data-sort="120.33716949200243">120.3372</td><td data-sort="-1.0">-1</td><td data-sort="0.004925968001771253">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.06623661900084699">0.0662</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge_pre none cadical-sc2025 reg6_n11_n11_0000 p=13,q=2 timeout 98.84440968120649 33.5 120.22935883099854 118.83999999999999 120.23610541899689 -1 0.006746587998350151 0.0 0.0 0.0 0.0 0.0 [5]"><td>reg6_n11_n11_0000</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.84440968120649">98.84</td><td data-sort="33.5">33.50</td><td data-sort="120.22935883099854">120.2294</td><td data-sort="118.83999999999999">118.8400</td><td data-sort="120.23610541899689">120.2361</td><td data-sort="-1.0">-1</td><td data-sort="0.006746587998350151">0.0067</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[5]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge_pre none cadical-sc2025 reg6_n11_n11_0001 p=13,q=2 timeout 98.86664093335344 32.64453125 120.30347028799952 118.94000000000001 120.30832228600048 -1 0.004851998000958702 0.0 0.0 0.0 0.0 0.0 [2]"><td>reg6_n11_n11_0001</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.86664093335344">98.87</td><td data-sort="32.64453125">32.64</td><td data-sort="120.30347028799952">120.3035</td><td data-sort="118.94000000000001">118.9400</td><td data-sort="120.30832228600048">120.3083</td><td data-sort="-1.0">-1</td><td data-sort="0.004851998000958702">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[2]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge_pre none cadical-sc2025 reg6_n11_n11_0002 p=13,q=2 timeout 98.67571221709812 28.7265625 120.3031600510003 118.71000000000001 120.30810476900297 -1 0.00494471800266183 0.0 0.0 0.0 0.0 0.0 [4]"><td>reg6_n11_n11_0002</td><td>circ_edge_pre</td><td>None</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.67571221709812">98.68</td><td data-sort="28.7265625">28.73</td><td data-sort="120.3031600510003">120.3032</td><td data-sort="118.71000000000001">118.7100</td><td data-sort="120.30810476900297">120.3081</td><td data-sort="-1.0">-1</td><td data-sort="0.00494471800266183">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.0">0.0000</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[4]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0000 circ_edge_pre breakid cadical-sc2025 reg6_n11_n11_0000 p=13,q=2 timeout 98.68761725193129 31.23046875 120.24811552300162 118.67 120.31684056499944 -1 0.006746587998350151 0.0 0.0 0.06197845399947255 0.03 10.5234375 [3]"><td>reg6_n11_n11_0000</td><td>circ_edge_pre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0000</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.68761725193129">98.69</td><td data-sort="31.23046875">31.23</td><td data-sort="120.24811552300162">120.2481</td><td data-sort="118.67">118.6700</td><td data-sort="120.31684056499944">120.3168</td><td data-sort="-1.0">-1</td><td data-sort="0.006746587998350151">0.0067</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.06197845399947255">0.0620</td><td data-sort="0.03">0.03</td><td data-sort="10.5234375">10.52</td><td>[3]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0001 circ_edge_pre breakid cadical-sc2025 reg6_n11_n11_0001 p=13,q=2 timeout 98.47866716239866 28.80078125 120.23923902699971 118.41 120.30937024400191 -1 0.004851998000958702 0.0 0.0 0.06527921900124056 0.0 0.0 [1]"><td>reg6_n11_n11_0001</td><td>circ_edge_pre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0001</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.47866716239866">98.48</td><td data-sort="28.80078125">28.80</td><td data-sort="120.23923902699971">120.2392</td><td data-sort="118.41">118.4100</td><td data-sort="120.30937024400191">120.3094</td><td data-sort="-1.0">-1</td><td data-sort="0.004851998000958702">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.06527921900124056">0.0653</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[1]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+<tr data-search="reg6_n11_n11_0002 circ_edge_pre breakid cadical-sc2025 reg6_n11_n11_0002 p=13,q=2 timeout 98.80169693314767 33.421875 120.23072850699828 118.79 120.29934585100273 -1 0.00494471800266183 0.0 0.0 0.06367262600178947 0.0 0.0 [0]"><td>reg6_n11_n11_0002</td><td>circ_edge_pre</td><td>breakid</td><td>CaDiCaL-SC2025</td><td>reg6_n11_n11_0002</td><td>p=13,q=2</td><td class="status-timeout">TIMEOUT</td><td data-sort="98.80169693314767">98.80</td><td data-sort="33.421875">33.42</td><td data-sort="120.23072850699828">120.2307</td><td data-sort="118.79">118.7900</td><td data-sort="120.29934585100273">120.2993</td><td data-sort="-1.0">-1</td><td data-sort="0.00494471800266183">0.0049</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td data-sort="0.06367262600178947">0.0637</td><td data-sort="0.0">0.0</td><td data-sort="0.0">0.00</td><td>[0]</td><td></td><td></td><td></td><td></td><td>Process killed due to timeout.</td><td></td></tr>
+</tbody>
+</table>
+
+<script>
+(function() {
+  const table = document.getElementById('results-table');
+  if (!table) return;
+  const tbody = table.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const headers = Array.from(table.tHead.rows[0].cells);
+  const filterInput = document.getElementById('filter');
+  const countLabel = document.getElementById('row-count');
+  const total = rows.length;
+
+  function updateCount(visible) {
+    countLabel.textContent = visible === total
+      ? `${total} rows`
+      : `${visible} of ${total} rows`;
+  }
+
+  let filterTimer = null;
+  function applyFilter(q) {
+    let visible = 0;
+    for (const row of rows) {
+      const match = !q || row.dataset.search.includes(q);
+      row.classList.toggle('hidden', !match);
+      if (match) visible++;
+    }
+    updateCount(visible);
+  }
+  filterInput.addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    clearTimeout(filterTimer);
+    filterTimer = setTimeout(() => applyFilter(q), 120);
+  });
+
+  let sortState = { col: -1, dir: 1 };
+  function compare(a, b, col, numeric) {
+    const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
+    const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
+    if (numeric) {
+      const an = parseFloat(av), bn = parseFloat(bv);
+      const aBad = isNaN(an), bBad = isNaN(bn);
+      if (aBad && bBad) return 0;
+      if (aBad) return 1;
+      if (bBad) return -1;
+      return an - bn;
+    }
+    return av.localeCompare(bv);
+  }
+
+  headers.forEach((th, i) => {
+    th.addEventListener('click', () => {
+      const dir = (sortState.col === i) ? -sortState.dir : 1;
+      sortState = { col: i, dir };
+      const numeric = th.dataset.numeric === '1';
+      const sorted = rows.slice().sort((a, b) => dir * compare(a, b, i, numeric));
+      for (const r of sorted) tbody.appendChild(r);
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      th.classList.add(dir === 1 ? 'sorted-asc' : 'sorted-desc');
+    });
+  });
+
+  updateCount(total);
+})();
+</script>
+</body>
+</html>

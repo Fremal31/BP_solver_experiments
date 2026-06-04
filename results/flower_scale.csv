@@ -1,0 +1,13 @@
+problem,formulator,breaker,solver,parent_problem,parameters,status,cpu_usage_avg,memory_peak_mb,time,cpu_time,total_time,exit_code,conversion_time,conversion_cpu_time,conversion_memory_mb,cores_used,error
+flower_scale_flowerJ7_n28,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ7_n28,,UNSAT,73.80448882736215,4.6015625,0.21678898200116237,0.16,0.4860462690012355,20,0.2692572870000731,0.0,0.0,[],
+flower_scale_flowerJ7_n28,ham_g6_split,None,CPSAT,flower_scale_flowerJ7_n28,,UNSAT,55.55328693268768,111.2421875,1.6920690959996136,0.94,1.7687565889991674,0,0.0766874929995538,0.0,0.0,[],
+flower_scale_flowerJ11_n44,ham_g6_split,None,CPSAT,flower_scale_flowerJ11_n44,,UNSAT,77.68674342534612,114.20703125,2.381358669999827,1.85,2.4274586729989096,0,0.04610000299908279,0.0,0.0,[],
+flower_scale_flowerJ15_n60,ham_g6_split,None,CPSAT,flower_scale_flowerJ15_n60,,UNSAT,230.16994501124017,166.2578125,6.934006956998928,15.96,7.007314026997847,0,0.07330706999891845,0.0,0.0,[],
+flower_scale_flowerJ11_n44,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ11_n44,,UNSAT,31.717473261188477,7.9375,8.827941547999217,2.8,9.14075565499843,20,0.3128141069992125,0.0,0.0,[],
+flower_scale_flowerJ19_n76,ham_g6_split,None,CPSAT,flower_scale_flowerJ19_n76,,UNSAT,327.9513923266447,246.890625,99.35618741799954,325.84000000000003,99.40387588399972,0,0.047688466000181506,0.0,0.0,[],
+flower_scale_flowerJ19_n76,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ19_n76,,TIMEOUT,34.43639018968775,17.34375,120.30877734800015,41.43,120.61849487799918,-1,0.309717529999034,0.0,0.0,[],Process killed due to timeout.
+flower_scale_flowerJ23_n92,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ23_n92,,TIMEOUT,24.869348576361823,24.125,120.30874032799875,29.919999999999998,120.66804575399874,-1,0.3593054259999917,0.0,0.0,[],Process killed due to timeout.
+flower_scale_flowerJ25_n100,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ25_n100,,TIMEOUT,31.726564605903203,26.140625,120.30927544199949,38.17,120.69840087699959,-1,0.38912543500009633,0.0,0.0,[],Process killed due to timeout.
+flower_scale_flowerJ23_n92,ham_g6_split,None,CPSAT,flower_scale_flowerJ23_n92,,TIMEOUT,345.3547025045774,260.73046875,120.30819241399877,415.48999999999995,120.37285475699719,-1,0.06466234299841744,0.0,0.0,[],Process killed due to timeout.
+flower_scale_flowerJ15_n60,ham_v2_edge,None,Kissat-public,flower_scale_flowerJ15_n60,,TIMEOUT,26.099142747275543,13.31640625,120.31046499900003,31.4,120.6184703179988,-1,0.3080053189987666,0.0,0.0,[],Process killed due to timeout.
+flower_scale_flowerJ25_n100,ham_g6_split,None,CPSAT,flower_scale_flowerJ25_n100,,TIMEOUT,348.7038452344431,269.28125,120.30839514199943,419.52,120.3614430009984,-1,0.05304785899897979,0.0,0.0,[],Process killed due to timeout.
