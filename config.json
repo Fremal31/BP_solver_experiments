@@ -8,26 +8,28 @@
     
     "status": true,
 
-    "cpu_usage_avg": false,
+    "cpu_usage_avg": true,
     "cpu_usage_max": false,
     "memory_peak_mb": true,
     "time": true,
-    "cpu_time": false,
+    "cpu_time": true,
     "total_time": true,
     "exit_code": false,
 
     "conversion_time": true,
-    "conversion_cpu_time": false,
+    "conversion_cpu_time": true,
     "conversion_memory_mb": false,
 
     "break_time": true,
-    "break_cpu_time": false,
+    "break_cpu_time": true,
     "break_memory_mb": false,
 
-    "restarts": true,
-    "conflicts": true,
-    "decisions": true,
-    "propagations": true,
+    "cores_used": false,
+
+    "restarts": false,
+    "conflicts": false,
+    "decisions": false,
+    "propagations": false,
 
     "nodes": false,
     "iterations": false,
@@ -51,7 +53,7 @@
   "formulators": {
     "hamilton_SAT": {"type": "SAT", "cmd": "./formulators/hamilton_SAT.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
     "hamilton_ILP": {"type": "ILP", "cmd": "./formulators/hamilton_ILP.py", "enabled": true, "options": ["-", "<","{input}"], "output_mode": "stdout"},
-    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": true, "options": ["{input}", "{output}"], "output_mode": "stdout"}
+    "hamilton_SMT": {"type": "SMT", "cmd": "./formulators/dummy_formulator.py", "enabled": false, "options": ["{input}", "{output}"], "output_mode": "stdout"}
   },
   "breakers": {
     "breakid": {"type": "SAT", "cmd": "./breakid/breakid", "enabled": true, "options": []}
@@ -61,15 +63,15 @@
     "cadical_cmd": {"type": "SAT", "cmd": "cadical", "enabled": true, "options": ["-f"]},
     "kissat_cmd": {"type": "SAT", "cmd": "kissat", "enabled": true, "options": ["-n", "{input}"], "parser": "Kissat"},
     "isasat": {"type": "SAT", "cmd": "./solver_exec/isasat", "enabled": true, "options": [], "parser": "Kissat"},
-    "yalsat": {"type": "SAT", "cmd": "./solver_exec/isasat", "enabled": true, "options": [], "parser": "Kissat"},
+    "yalsat": {"type": "SAT", "cmd": "./solver_exec/yalsat", "enabled": false, "options": [], "parser": "Kissat"},
 
     "highs_cmd": {"type": "ILP", "cmd": "highs", "enabled": true, "options": [], "parser": "Highs"},
     "scip_cmd": {"type": "ILP", "cmd": "scip", "enabled": true, "options": ["-f", "{input}"]},
 
-    "z3_cmd": {"type": "SMT", "cmd": "./solver_exec/hamilton_Z3_from_raw.py", "enabled": true, "options": []}
+    "z3_cmd": {"type": "SMT", "cmd": "./solver_exec/hamilton_Z3_from_raw.py", "enabled": false, "options": []}
   },
   "files": {
-    "polyhedral": {"path": "./problems/polyhedral"},
+    "polyhedral": {"path": "./problems/polyhedral_short"},
     "hamilton_2": {"path": "./problems/graph1.g6", "enabled": false},
     "hamilton_multi": {"path": "./problems/graph.g6", "enabled": false}
   },
@@ -78,18 +80,23 @@
   },
   "triplet_mode": false,
   
-  "max_threads": 12,
-  "timeout": 3600,
-  "working_dir": "/tmp/solver_comparison",
+  "threading": {
+    "max_threads": 6,
+    "allowed_cores": [6, 7, 8, 9, 10, 11],
+    "ensure_cleanup_on_crash": false
+  },
+  "timeout": 2000,
+  "working_dir": "/tmp/solver_comparison_hardlink",
   "delete_working_dir": true,
+  "use_hardlink": true,
   
-  "results_csv": "./results/results.csv",
-  "results_json": "./results/results.json",
-  "results_jsonl": "./results/results.jsonl",
+  "results_csv": "./results_short_hardlink_affinity/results.csv",
+  "results_json": "./results_short_hardlink_affinity/results.json",
+  "results_jsonl": "./results_short_hardlink_affinity/results.jsonl",
 
   "visualization": {
     "enabled": true,
-    "output_dir": "./results/plots"
+    "output_dir": "./results_short_hardlink_affinity/plots"
   }
 
 }
